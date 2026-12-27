@@ -70,15 +70,3 @@ python -m pytest tests/test_21_workbooks_and_reports.py
 ```
 
 Tests work on temporary copies. They never change your data. To use a debugger, start `run.py` with the arguments of the command.
-
-## What must stay private
-
-`data`, `outputs`, `review` and `local` hold passages, contexts or personal review data. Do not publish them. `.gitignore` leaves them out, and this command makes a package without any passage of the texts:
-
-```
-python tools/make_package.py --public jinsuoji_public.zip
-```
-
-## Commands of the earlier stages
-
-They still work and write new runs: `verify`, `run`, `prepare-sources`, `segment`, `count`, `dissertation`, `gate4`, `dictionary`, `candidates` and `check-schema`. You do not need them for the annotation. The accepted runs are never overwritten.
