@@ -1,0 +1,7 @@
+﻿record_type,run_id,language,source_record_matches,unique_text_matches,all_source_records,all_textual_positions,entry_level_matches_source_records,entry_level_matches_unique_text
+post_run_calculation,RUN-C006,Chinese,1300,1028,1388,1093,1355,1075
+post_run_calculation,RUN-C006,English,260,260,275,275,270,270
+post_run_calculation,RUN-C007,Chinese,1272,1005,1391,1099,1327,1052
+post_run_calculation,RUN-C007,English,259,259,277,277,269,269
+post_run_calculation,RUN-C008,Chinese,1284,1013,1403,1107,1339,1060
+post_run_calculation,RUN-C008,English,259,259,277,277,269,269

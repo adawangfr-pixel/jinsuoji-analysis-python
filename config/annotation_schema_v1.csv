@@ -1,0 +1,21 @@
+﻿dimension,value,kind,meaning,needs
+lexical_validation,valid,choice,The words stand here and are the listed expression,
+lexical_validation,not_valid,choice,"Rejected candidate: a different word, a reading error or part of another word",
+contextual_sense,,text,What the expression means in this sentence,lexical_validation=valid
+literal_figurative,literal,choice,The ordinary meaning,lexical_validation=valid
+literal_figurative,figurative,choice,The expression works as an image or a transferred meaning here,lexical_validation=valid
+literal_figurative,both,choice,The ordinary meaning holds and an image is present as well,lexical_validation=valid
+figurative_mechanism,metaphor,choice,One thing is presented as another without a comparison word,literal_figurative=figurative|both
+figurative_mechanism,simile,choice,"An open comparison, for example with 像 or like",literal_figurative=figurative|both
+figurative_mechanism,metonymy,choice,Something closely connected stands for the thing,literal_figurative=figurative|both
+figurative_mechanism,synecdoche,choice,"A part stands for the whole, or the whole for a part",literal_figurative=figurative|both
+figurative_mechanism,personification,choice,A thing or an idea is presented as a person,literal_figurative=figurative|both
+figurative_mechanism,symbol,choice,A thing in the story carries a further meaning,literal_figurative=figurative|both
+figurative_mechanism,idiom,choice,A fixed expression with a transferred meaning,literal_figurative=figurative|both
+figurative_mechanism,other,choice,Another mechanism; explain it in the note,literal_figurative=figurative|both
+semantic_category,,category,One of the 12 semantic categories. It is no metaphor type,lexical_validation=valid
+cross_version,corresponds,version,The other version has a corresponding expression here,lexical_validation=valid
+cross_version,modified,version,The other version has a changed expression here,lexical_validation=valid
+cross_version,missing,version,The other version has no corresponding expression here,lexical_validation=valid
+cross_version,not_comparable,version,"The place cannot be compared, for example because the source is damaged",lexical_validation=valid
+theoretical_interpretation,,text,Your interpretation in the named framework,lexical_validation=valid

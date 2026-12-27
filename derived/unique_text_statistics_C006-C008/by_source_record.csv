@@ -1,0 +1,19 @@
+﻿record_type,run_id,source_id,text_version,text_version_ids,language,source_record_matches,all_source_records,contained_source_records,second_form_source_records,entry_level_matches_source_records,shares_text_with
+post_run_calculation,RUN-C006,JSJ-PDF,JSJ text 1,1,Chinese,272,295,23,0,280,JSJ-RTF
+post_run_calculation,RUN-C006,JSJ-RTF,JSJ text 1,1,Chinese,272,295,23,0,280,JSJ-PDF
+post_run_calculation,RUN-C006,JSJ-V2,JSJ text 2 (Wenji vol. 2),1,Chinese,286,309,23,0,294,none
+post_run_calculation,RUN-C006,GC-PDF,GC text,1,English,260,275,15,0,270,none
+post_run_calculation,RUN-C006,YN-DOCX,YN text 1 (Word),15,Chinese,227,236,9,0,242,none
+post_run_calculation,RUN-C006,YN-PDF,YN text 2 (PDF),1,Chinese,243,253,10,0,259,none
+post_run_calculation,RUN-C007,JSJ-PDF,JSJ text 1,1,Chinese,267,292,25,0,275,JSJ-RTF
+post_run_calculation,RUN-C007,JSJ-RTF,JSJ text 1,1,Chinese,267,292,25,0,275,JSJ-PDF
+post_run_calculation,RUN-C007,JSJ-V2,JSJ text 2 (Wenji vol. 2),1,Chinese,281,306,25,0,289,none
+post_run_calculation,RUN-C007,GC-PDF,GC text,1,English,259,277,17,1,269,none
+post_run_calculation,RUN-C007,YN-DOCX,YN text 1 (Word),15,Chinese,221,242,21,0,236,none
+post_run_calculation,RUN-C007,YN-PDF,YN text 2 (PDF),1,Chinese,236,259,23,0,252,none
+post_run_calculation,RUN-C008,JSJ-PDF,JSJ text 1,1,Chinese,271,296,25,0,279,JSJ-RTF
+post_run_calculation,RUN-C008,JSJ-RTF,JSJ text 1,1,Chinese,271,296,25,0,279,JSJ-PDF
+post_run_calculation,RUN-C008,JSJ-V2,JSJ text 2 (Wenji vol. 2),1,Chinese,285,310,25,0,293,none
+post_run_calculation,RUN-C008,GC-PDF,GC text,1,English,259,277,17,1,269,none
+post_run_calculation,RUN-C008,YN-DOCX,YN text 1 (Word),15,Chinese,221,242,21,0,236,none
+post_run_calculation,RUN-C008,YN-PDF,YN text 2 (PDF),1,Chinese,236,259,23,0,252,none

@@ -1,0 +1,16 @@
+# These folders hold literary texts, passages, contexts or personal review data. Never publish them.
+/data/
+/local/
+/outputs/
+/review/
+*.xlsx
+*.pdf
+*.docx
+*.rtf
+# Python
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.venv/
+build/
+dist/

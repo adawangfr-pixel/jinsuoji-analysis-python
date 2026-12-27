@@ -1,0 +1,18 @@
+﻿metric,counts,definition,use,name_in_the_run_reports
+source_record_matches,source records,"The stored matches that count: not inside a longer listed form or compound, and not the second form of one entry on the same words. JSJ-PDF and JSJ-RTF are both counted",Size of the match table; checks of a single file,"Independent matches, in the reports of RUN-C006 to RUN-C008"
+unique_text_matches,unique textual positions,"The same rule, but each position of a text version counts once. JSJ-PDF and JSJ-RTF share the version AT-JSJ-1","Totals for unique texts, for each text version and language",The figure after 'Counted once' in the run reports
+all_source_records,source records,"All stored records, with contained ones",Checks of completeness,Raw matches
+all_textual_positions,unique textual positions,"All positions with a stored record, with contained ones, each once",Checks of completeness,The first figure after 'Counted once' in the run reports
+contained_source_records,source records,Records inside a longer listed form or a listed compound,Checks of overlap,Part of 'contained' in the run reports
+contained_textual_positions,unique textual positions,"The same, each position once",Checks of overlap,none
+second_form_source_records,source records,"Second form of one entry on the same words, as in 'first watch of the night'",Checks of overlap,Part of 'contained' in the run reports
+second_form_textual_positions,unique textual positions,"The same, each position once",Checks of overlap,none
+entry_level_matches_source_records,entry-level matches,Source-record matches counted once for each dictionary entry they belong to,Never as a total,none
+entry_level_matches_unique_text,entry-level matches,Unique-text matches counted once for each dictionary entry they belong to. Equals the sum of the column independent_matches in term_frequency_by_version.csv,Counts for one entry; never as a total,"independent_matches in term_frequency_by_version.csv, added up"
+difference_from_shared_text,source records,source_record_matches minus unique_text_matches. These are the matches of JSJ-RTF,Shows the effect of the shared text,none
+change_in_source_record_matches,source records,Difference from the run before,Effect of the dictionary change on the table,none
+change_in_unique_text_matches,unique textual positions,Difference from the run before,Effect of the dictionary change on unique texts,none
+paired_positions,unique textual positions,Positions where JSJ-PDF and JSJ-RTF agree in all compared fields,Check of the linkage,none
+unmatched_positions,unique textual positions,Positions of the shared text with a record in one file only,Check of the linkage,none
+ambiguous_positions,unlinked records,Rows of the linkage table that could not be linked safely. Each record keeps a row of its own,Check of the linkage,none
+unique_text_matches_chinese / unique_text_matches_english,unique textual positions,unique_text_matches for one language,Report the two languages separately,none

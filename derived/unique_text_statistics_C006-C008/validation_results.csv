@@ -1,0 +1,109 @@
+﻿record_type,run_id,check,calculated,compared_with,basis,result
+post_run_calculation,RUN-C001,JSJ-PDF and JSJ-RTF hold the same literary text,590053ffdc34658371f8443317bfe2c7f498bd24616abb9db4c1192bd12e8231,590053ffdc34658371f8443317bfe2c7f498bd24616abb9db4c1192bd12e8231,duplicate_text_report.csv,agrees
+post_run_calculation,RUN-C006,raw_matches.csv has its original fingerprint,332f1a5778ca04798b3b17727b5ad7777600a804775db64ddeaa941393da8852,332f1a5778ca04798b3b17727b5ad7777600a804775db64ddeaa941393da8852,run_metadata.json,agrees
+post_run_calculation,RUN-C006,Every record is a raw_match,raw_match,raw_match,raw_matches.csv,agrees
+post_run_calculation,RUN-C006,"source_record_matches, JSJ-PDF",272,272,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"all_source_records, JSJ-PDF",295,295,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"source_record_matches, JSJ-RTF",272,272,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"all_source_records, JSJ-RTF",295,295,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"source_record_matches, JSJ-V2",286,286,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"all_source_records, JSJ-V2",309,309,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"source_record_matches, GC-PDF",260,260,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"all_source_records, GC-PDF",275,275,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"source_record_matches, YN-DOCX",227,227,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"all_source_records, YN-DOCX",236,236,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"source_record_matches, YN-PDF",243,243,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"all_source_records, YN-PDF",253,253,source_processing_status.csv,agrees
+post_run_calculation,RUN-C006,"entry_level_matches_unique_text, JSJ text 1",280,280,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C006,"entry_level_matches_unique_text, JSJ text 2 (Wenji vol. 2)",294,294,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C006,"entry_level_matches_unique_text, GC text",270,270,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C006,"entry_level_matches_unique_text, YN text 1 (Word)",242,242,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C006,"entry_level_matches_unique_text, YN text 2 (PDF)",259,259,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C006,all_source_records,1663,1663,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C006,source_record_matches,1560,1560,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C006,contained_source_records + second_form_source_records,103,103,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C006,all_textual_positions,1368,1368,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C006,unique_text_matches,1288,1288,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C006,source_record_matches,1560,1560,figure expected by the author,agrees
+post_run_calculation,RUN-C006,unique_text_matches,1288,1288,figure expected by the author,agrees
+post_run_calculation,RUN-C006,unique_text_matches_chinese,1028,1028,figure expected by the author,agrees
+post_run_calculation,RUN-C006,unique_text_matches_english,260,260,figure expected by the author,agrees
+post_run_calculation,RUN-C006,"unique_text_matches, second method: leave out JSJ-RTF",1288,1288,raw_matches.csv,agrees
+post_run_calculation,RUN-C006,JSJ-PDF records in a pair,295,295,raw_matches.csv,agrees
+post_run_calculation,RUN-C006,JSJ-RTF records in a pair,295,295,raw_matches.csv,agrees
+post_run_calculation,RUN-C006,Unmatched positions,0,0,position linkage,agrees
+post_run_calculation,RUN-C006,Ambiguous positions,0,0,position linkage,agrees
+post_run_calculation,RUN-C006,Every stored record stands in the linkage exactly once,True,True,raw_matches.csv,agrees
+post_run_calculation,RUN-C006,Match IDs that point to another position than in an earlier run,0,0,RUN-C006 to this run,agrees
+post_run_calculation,RUN-C007,raw_matches.csv has its original fingerprint,27961bb76e2c5104878b3f3e91459911b9c30d17ab51844e90d485511435d136,27961bb76e2c5104878b3f3e91459911b9c30d17ab51844e90d485511435d136,run_metadata.json,agrees
+post_run_calculation,RUN-C007,Every record is a raw_match,raw_match,raw_match,raw_matches.csv,agrees
+post_run_calculation,RUN-C007,"source_record_matches, JSJ-PDF",267,267,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"all_source_records, JSJ-PDF",292,292,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"source_record_matches, JSJ-RTF",267,267,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"all_source_records, JSJ-RTF",292,292,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"source_record_matches, JSJ-V2",281,281,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"all_source_records, JSJ-V2",306,306,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"source_record_matches, GC-PDF",259,259,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"all_source_records, GC-PDF",277,277,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"source_record_matches, YN-DOCX",221,221,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"all_source_records, YN-DOCX",242,242,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"source_record_matches, YN-PDF",236,236,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"all_source_records, YN-PDF",259,259,source_processing_status.csv,agrees
+post_run_calculation,RUN-C007,"entry_level_matches_unique_text, JSJ text 1",275,275,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C007,"entry_level_matches_unique_text, JSJ text 2 (Wenji vol. 2)",289,289,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C007,"entry_level_matches_unique_text, GC text",269,269,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C007,"entry_level_matches_unique_text, YN text 1 (Word)",236,236,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C007,"entry_level_matches_unique_text, YN text 2 (PDF)",252,252,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C007,all_source_records,1668,1668,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C007,source_record_matches,1531,1531,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C007,contained_source_records + second_form_source_records,137,137,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C007,all_textual_positions,1376,1376,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C007,unique_text_matches,1264,1264,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C007,source_record_matches,1531,1531,figure expected by the author,agrees
+post_run_calculation,RUN-C007,unique_text_matches,1264,1264,figure expected by the author,agrees
+post_run_calculation,RUN-C007,unique_text_matches_chinese,1005,1005,figure expected by the author,agrees
+post_run_calculation,RUN-C007,unique_text_matches_english,259,259,figure expected by the author,agrees
+post_run_calculation,RUN-C007,"unique_text_matches, second method: leave out JSJ-RTF",1264,1264,raw_matches.csv,agrees
+post_run_calculation,RUN-C007,JSJ-PDF records in a pair,292,292,raw_matches.csv,agrees
+post_run_calculation,RUN-C007,JSJ-RTF records in a pair,292,292,raw_matches.csv,agrees
+post_run_calculation,RUN-C007,Unmatched positions,0,0,position linkage,agrees
+post_run_calculation,RUN-C007,Ambiguous positions,0,0,position linkage,agrees
+post_run_calculation,RUN-C007,Every stored record stands in the linkage exactly once,True,True,raw_matches.csv,agrees
+post_run_calculation,RUN-C007,Match IDs that point to another position than in an earlier run,0,0,RUN-C006 to this run,agrees
+post_run_calculation,RUN-C008,raw_matches.csv has its original fingerprint,26f8af432058a5f17bb45d076e755ce213a6889cfe308c9e20b2dfbedddc5555,26f8af432058a5f17bb45d076e755ce213a6889cfe308c9e20b2dfbedddc5555,run_metadata.json,agrees
+post_run_calculation,RUN-C008,Every record is a raw_match,raw_match,raw_match,raw_matches.csv,agrees
+post_run_calculation,RUN-C008,"source_record_matches, JSJ-PDF",271,271,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"all_source_records, JSJ-PDF",296,296,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"source_record_matches, JSJ-RTF",271,271,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"all_source_records, JSJ-RTF",296,296,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"source_record_matches, JSJ-V2",285,285,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"all_source_records, JSJ-V2",310,310,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"source_record_matches, GC-PDF",259,259,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"all_source_records, GC-PDF",277,277,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"source_record_matches, YN-DOCX",221,221,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"all_source_records, YN-DOCX",242,242,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"source_record_matches, YN-PDF",236,236,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"all_source_records, YN-PDF",259,259,source_processing_status.csv,agrees
+post_run_calculation,RUN-C008,"entry_level_matches_unique_text, JSJ text 1",279,279,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C008,"entry_level_matches_unique_text, JSJ text 2 (Wenji vol. 2)",293,293,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C008,"entry_level_matches_unique_text, GC text",269,269,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C008,"entry_level_matches_unique_text, YN text 1 (Word)",236,236,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C008,"entry_level_matches_unique_text, YN text 2 (PDF)",252,252,sum of term_frequency_by_version.csv,agrees
+post_run_calculation,RUN-C008,all_source_records,1680,1680,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C008,source_record_matches,1543,1543,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C008,contained_source_records + second_form_source_records,137,137,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C008,all_textual_positions,1384,1384,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C008,unique_text_matches,1272,1272,stage5D_run_report.md,agrees
+post_run_calculation,RUN-C008,source_record_matches,1543,1543,figure expected by the author,agrees
+post_run_calculation,RUN-C008,unique_text_matches,1272,1272,figure expected by the author,agrees
+post_run_calculation,RUN-C008,unique_text_matches_chinese,1013,1013,figure expected by the author,agrees
+post_run_calculation,RUN-C008,unique_text_matches_english,259,259,figure expected by the author,agrees
+post_run_calculation,RUN-C008,"unique_text_matches, second method: leave out JSJ-RTF",1272,1272,raw_matches.csv,agrees
+post_run_calculation,RUN-C008,JSJ-PDF records in a pair,296,296,raw_matches.csv,agrees
+post_run_calculation,RUN-C008,JSJ-RTF records in a pair,296,296,raw_matches.csv,agrees
+post_run_calculation,RUN-C008,Unmatched positions,0,0,position linkage,agrees
+post_run_calculation,RUN-C008,Ambiguous positions,0,0,position linkage,agrees
+post_run_calculation,RUN-C008,Every stored record stands in the linkage exactly once,True,True,raw_matches.csv,agrees
+post_run_calculation,RUN-C008,Match IDs that point to another position than in an earlier run,0,0,RUN-C006 to this run,agrees
+post_run_calculation,all,Run folders unchanged by this calculation,True,True,SHA-256 before and after,agrees
+post_run_calculation,RUN-C008,Dictionary V1.2 is the version that was used,c7a6933b5bed59c1d2be36f77b2ed0d57da5097c4488d8a3ff2bfc929598ec5e,c7a6933b5bed59c1d2be36f77b2ed0d57da5097c4488d8a3ff2bfc929598ec5e,run_metadata.json,agrees

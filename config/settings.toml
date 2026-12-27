@@ -1,0 +1,148 @@
+# Settings for the Jinsuo Ji programme. Research content lives in the CSV files, not here.
+[project]
+version = "1.0.0"
+scope = "sample"            # for `run`: the validation sample only. Any other value stops the run.
+
+[chinese]
+tokeniser = "jieba"
+hmm = false                 # false: only dictionary words, so results are reproducible
+dictionary = "names_zh.txt"
+fold_variants = true        # match 陽 and 阳 alike; the source text itself is never changed
+
+[english]
+token_pattern = "[A-Za-zÀ-ÿ]+(?:['’-][A-Za-zÀ-ÿ]+)*"
+ignore_case = true
+
+[frequency]
+rate_base = 10000
+context_chars_zh = 20
+context_chars_en = 50
+
+[comparison]
+expansion_ratio = 1.5       # replacement at least this much longer is listed as an expansion candidate
+
+[annotations]
+# Rule PL-01: these batches were entered before the author confirmed individual decisions.
+batches_counted_as_unverified = ["IMP-001"]
+
+[stages]
+# Approval gates. A stage is added here only after the author approves it.
+# 5F, 5H and the annotation workflow: author, master task of 2026-12-27. 5E (automatic search for figure markers) stays closed.
+approved = ["4.1", "5A", "5B", "5C", "5D", "5F", "5G", "5H", "annotation"]
+
+[candidates]
+# Stage 5D. Context kept beside each match in the shareable tables. The full sentences stay in full_text.
+context_zh = 12             # Chinese characters on each side
+context_en = 40             # characters on each side
+
+[track_a]
+# Additions the author has approved. Nothing else can enter Track A.
+approved_additions = ["TA-001", "TA-002"]
+
+[segmentation]
+# How paragraphs are recognised in the complete texts. The sample keeps its own rule in extraction_rules.csv.
+paragraphs = { "JSJ-PDF" = "indented_line", "JSJ-RTF" = "every_line", "JSJ-V2" = "line_starts_with_space", "GC-PDF" = "indented_line", "YN-DOCX" = "every_line", "YN-PDF" = "indented_line" }
+# In these files a layout break is ignored when the text before it does not end a sentence, a speech or a clause with a colon.
+check_layout_breaks = ["JSJ-PDF", "JSJ-V2", "GC-PDF"]
+indent_share = { "JSJ-PDF" = 0.01, "GC-PDF" = 0.01, "YN-PDF" = 0.03 }   # of the page width; more for a page image, which is not quite straight
+abbreviations_en = ["Mr", "Mrs", "Dr"]
+printed_page_offset = { "YN-PDF" = 8 }          # PDF page 9 is printed page 1
+
+[segmentation.yn_pdf_chapters]
+# Chapter numbers that the page image shows but the recognised text does not contain. Checked by eye on 2026-12-26.
+"一" = "上海那时候睡得早"
+"二" = "大饼摊上只有一个男孩子"
+"三" = "三朝回门那天"
+"八" = "绿竹帘子映在梳妆台镜子里"
+"十一" = "越是没事干的人"
+
+# Search variants. They create a second, normalised count. The text, its positions and the raw counts never change.
+[[search_variants]]
+variant_id = "SV-01"
+sources = ["YN-PDF"]
+raw = "银梯"
+normalised = "银娣"
+expected = 107
+kind = "OCR/search variant"
+cause = "recognition of the page image"
+approved = "Author, 2026-12-26"
+
+[[search_variants]]
+variant_id = "SV-02"
+sources = ["JSJ-PDF", "JSJ-RTF"]
+raw = "包皮"
+normalised = "包"
+expected = 8
+kind = "possible normalised form"
+cause = "unresolved"
+approved = "Author, 2026-12-26: count separately"
+
+[[search_variants]]
+variant_id = "SV-03"
+sources = ["YN-PDF"]
+raw = "银涕"
+normalised = "银娣"
+expected = 8
+kind = "OCR/search variant"
+cause = "recognition of the page image; the printed page shows 银娣"
+approved = "Author, 2026-12-27"
+
+[[search_variants]]
+variant_id = "SV-04"
+sources = ["YN-PDF"]
+raw = "银蝉"
+normalised = "银娣"
+expected = 2
+kind = "OCR/search variant"
+cause = "recognition of the page image; the printed page shows 银娣"
+approved = "Author, 2026-12-27"
+
+[[search_variants]]
+variant_id = "SV-05"
+sources = ["YN-PDF"]
+raw = "银婥"
+normalised = "银娣"
+expected = 2
+kind = "OCR/search variant"
+cause = "recognition of the page image; the printed page shows 银娣"
+approved = "Author, 2026-12-27"
+
+[[search_variants]]
+variant_id = "SV-06"
+sources = ["YN-PDF"]
+raw = "银姚"
+normalised = "银娣"
+expected = 1
+kind = "OCR/search variant"
+cause = "recognition of the page image; the printed page shows 银娣"
+approved = "Author, 2026-12-27"
+
+[[search_variants]]
+variant_id = "SV-07"
+sources = ["YN-PDF"]
+raw = "银姊"
+normalised = "银娣"
+expected = 1
+kind = "OCR/search variant"
+cause = "recognition of the page image; the printed page shows 银娣"
+approved = "Author, 2026-12-27"
+
+[[search_variants]]
+variant_id = "SV-08"
+sources = ["GC-PDF"]
+raw = "Ch'i-chlao"
+normalised = "Ch'i-ch'iao"
+expected = 8
+kind = "OCR/search variant"
+cause = "reading error in the text layer; no page image to check"
+approved = "Author, 2026-12-27"
+
+[[search_variants]]
+variant_id = "SV-09"
+sources = ["GC-PDF"]
+raw = "Chl-ch'iao"
+normalised = "Ch'i-ch'iao"
+expected = 2
+kind = "OCR/search variant"
+cause = "reading error in the text layer; no page image to check"
+approved = "Author, 2026-12-27"

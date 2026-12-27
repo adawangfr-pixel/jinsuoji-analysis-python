@@ -1,0 +1,24 @@
+﻿file_id,source_id,source_title,eligibility,reason,text_group,count_in_totals,included_part,excluded_material,author_review,reviewed_on
+F-01,JSJ-PDF,《金锁记》 (Jinsuo ji),eligible,Complete literary text of the story with a text layer; carries the original markings,AT-JSJ-1,yes,"All 21 pages, from 三十年前的上海 to 完不了。",Title and author line; page numbers; note text of the markings,approved,2026-12-26
+F-02,JSJ-RTF,《金锁记》 (Jinsuo ji),eligible,Separate file with the same literary text as JSJ-PDF,AT-JSJ-1,no,"Whole file, from 三十年前的上海 to 完不了。",Title and author line,approved,2026-12-26
+F-03,JSJ-V2,"《张爱玲文集卷二》, containing 《金锁记》",eligible_with_warning,Contains the story among other works; some characters are damaged,AT-JSJ-2,yes,"PDF pages 168-249, from 三十年前的上海 to 完不了。",The other works in the volume; title; page headers and numbers; date line; beginning of the next story on page 249,approved,2026-12-26
+F-04,GC-PDF,The Golden Cangue,eligible_with_warning,"Complete English literary text; carries the original markings. Reading errors in the text layer, for example f10m, witb, Ch'i-chlao and Chl-ch'iao",AT-GC-1,yes,From Shanghai thirty years ago to can have no ending.,"Title and translator line; page numbers; THE END; later Chinese comment signed yokosuke, 2010; note text of the markings",approved,2026-12-26
+F-05,YN-DOCX,《怨女》 第一章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第一章,yes,Whole file,None,approved,2026-12-26
+F-06,YN-DOCX,《怨女》 第二章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第二章,yes,Whole file,None,approved,2026-12-26
+F-07,YN-DOCX,《怨女》 第三章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第三章,yes,Whole file,None,approved,2026-12-26
+F-08,YN-DOCX,《怨女》 第四章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第四章,yes,Whole file,None,approved,2026-12-26
+F-09,YN-DOCX,《怨女》 第五章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第五章,yes,Whole file,None,approved,2026-12-26
+F-10,YN-DOCX,《怨女》 第六章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第六章,yes,Whole file,None,approved,2026-12-26
+F-11,YN-DOCX,《怨女》 第七章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第七章,yes,Whole file,None,approved,2026-12-26
+F-12,YN-DOCX,《怨女》 第八章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第八章,yes,Whole file,None,approved,2026-12-26
+F-13,YN-DOCX,《怨女》 第九章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第九章,yes,Whole file,None,approved,2026-12-26
+F-14,YN-DOCX,《怨女》 第十章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第十章,yes,Whole file,None,approved,2026-12-26
+F-15,YN-DOCX,《怨女》 第十一章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第十一章,yes,Whole file,None,approved,2026-12-26
+F-16,YN-DOCX,《怨女》 第十二章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第十二章,yes,Whole file,None,approved,2026-12-26
+F-17,YN-DOCX,《怨女》 第十三章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第十三章,yes,Whole file,None,approved,2026-12-26
+F-18,YN-DOCX,《怨女》 第十四章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第十四章,yes,Whole file,None,approved,2026-12-26
+F-19,YN-DOCX,《怨女》 第十五章,eligible_with_warning,Chapter text; phrases found in the PDF and all quotation marks are absent,AT-YN-第十五章,yes,Whole file,None,approved,2026-12-26
+F-20,YN-PDF,《怨女》,eligible_with_warning,Complete novel; the text layer was made by recognition software and has errors,AT-YN-PDF,yes,"PDF pages 9-195 (printed pages 1-187), from 上海那时候睡得早 to 他在门外叫她。",Cover; title page; imprint; preface by 费勇; page headers and numbers; chapter numbers; date line; back matter,approved,2026-12-26
+F-21,REF-HSIA,《中国现代小说史》 (C. T. Hsia),not_eligible,"Literary history, not one of the three works; no text layer",not_available,no,None,Whole file,approved,2026-12-26
+F-22,REF-IMG,Stage-production image,not_eligible,"Image, not a text",not_available,no,None,Whole file,approved,2026-12-26
+F-23,DISS,Translation of Authority: Feminist Translation in Eileen Chang's Jinsuo Ji,track_a_only,Authority for Track A; never part of the literary corpus,not_available,no,None,"Whole file, for corpus statistics",approved,2026-12-26

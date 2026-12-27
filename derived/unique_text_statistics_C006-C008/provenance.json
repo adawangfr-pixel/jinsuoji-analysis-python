@@ -1,0 +1,61 @@
+{
+ "record_type": "post_run_calculation",
+ "statement": "Calculated after the runs from stored files. These are no original search outputs.",
+ "search_was_run": false,
+ "runs": [
+  "RUN-C006",
+  "RUN-C007",
+  "RUN-C008"
+ ],
+ "script": {
+  "name": "derive_unique_text_statistics.py",
+  "sha256": "5d6893c1b32956c3d3f7217d039bbcdb4c4b6f4280d37b93bd55dd63294b10e6"
+ },
+ "python_version": "3.13.18",
+ "packages": "Python standard library only",
+ "inputs": {
+  "outputs/RUN-C001/duplicate_text_report.csv": "f18c7911aa58b7c3a0cb01c474b56999cbf912797ea2dca399d75f9847d38e98",
+  "config/dictionary_v1_2.json": "c7a6933b5bed59c1d2be36f77b2ed0d57da5097c4488d8a3ff2bfc929598ec5e",
+  "outputs/RUN-C006/raw_matches.csv": "332f1a5778ca04798b3b17727b5ad7777600a804775db64ddeaa941393da8852",
+  "outputs/RUN-C006/run_metadata.json": "ea5f3d1f91bed3468137e395d4f173ef4c6ccbcc6aa3191060cc50236f6298fc",
+  "outputs/RUN-C006/source_processing_status.csv": "0432b664b5414df29d2f0a5fedf7b0abbc20d09bad2c9b655fc2964f3a90dce1",
+  "outputs/RUN-C006/term_frequency_by_version.csv": "ebb7d10d5d305fa65114c17d5fe354468364617f82bac33376a514610c175ed9",
+  "outputs/RUN-C006/stage5D_run_report.md": "5662dab48f56d9084c9ab9e04af6e603f0824f0a26ee06ce34ef38f2bb2e0b4a",
+  "outputs/RUN-C007/raw_matches.csv": "27961bb76e2c5104878b3f3e91459911b9c30d17ab51844e90d485511435d136",
+  "outputs/RUN-C007/run_metadata.json": "356f90af56193a7c7e8b514bee3ac311f56e1a499b2894aa8abc35a14d8e8bae",
+  "outputs/RUN-C007/source_processing_status.csv": "aa2304a7cbf7f08b021de507256ffbdc612a3fdc919d2b53b474b7295c615a53",
+  "outputs/RUN-C007/term_frequency_by_version.csv": "4f619c0f74853aef7a66e88a933ea6bb770259bb8926c8a4694a3fd806e27408",
+  "outputs/RUN-C007/stage5D_run_report.md": "8d4887c5398defc19ff863686ec5219a0e09697088e363148599d1701363113c",
+  "outputs/RUN-C008/raw_matches.csv": "26f8af432058a5f17bb45d076e755ce213a6889cfe308c9e20b2dfbedddc5555",
+  "outputs/RUN-C008/run_metadata.json": "6e4e4ab5d6ae285e59c11f164a604433d2cbe45d35ab8c96197fb466466ce82d",
+  "outputs/RUN-C008/source_processing_status.csv": "270f7706e9a0f357265209bad53fb8776f305854397b169d08097df82c5295db",
+  "outputs/RUN-C008/term_frequency_by_version.csv": "37315241e79fcb3efb9813280e49c20df35ba30ec55060506f1cbd079a58f0a0",
+  "outputs/RUN-C008/stage5D_run_report.md": "5cae8d2df08af552dc9aa276620c8c4dcc5872133ddf8cf269c37ce9fb099eeb"
+ },
+ "run_folders": {
+  "RUN-C006": {
+   "files": 19,
+   "sha256_of_all": "f2d6e4857094b7d2d238b45f47763d7bcd7b833fde3447a7ede220cfd5b7d680"
+  },
+  "RUN-C007": {
+   "files": 25,
+   "sha256_of_all": "56b630ee83eae82432db7ce3f6405b5c8068edda1259f0093dd026b16c74c861"
+  },
+  "RUN-C008": {
+   "files": 27,
+   "sha256_of_all": "0796ddcd6c621cbb7081fdd4e2f5321f4d5554e1a8c844a26ca50095692e978b"
+  }
+ },
+ "run_folders_note": "Includes the local full_text folders where present, so this value differs in the shareable package",
+ "results": {
+  "cross_run_summary.csv": "fac5ace79318885f758525f51a2f55f5114132137e47e8de855c5f091c8906e1",
+  "by_source_record.csv": "adb1e55cf941ec269006efcf56d581a27cc1773f2465b239d5e9e9d47a753d8f",
+  "by_unique_text_version.csv": "92fbb4ac10cc08d8d72fef52e24942f26cca4c478d817bda80df02f7514d7a5b",
+  "by_registered_text_version_id.csv": "36673cd58deeafd173dd601f2058479d04afbee585355e4ed2182df09270fc26",
+  "by_language.csv": "9df6361691d05afffda7fc41d36d7fd38b3fe1f24fca571fc284aabc4d318d52",
+  "position_linkage.csv": "ce8c124b884e4ba4313f16bfea3114d494b65b946abbca6917f8dcd0d6bcc38b",
+  "validation_results.csv": "2ef704a74a8a422140e65e9c3ba1f845a28e1d4ecd47e7cc9d355a1928e00c55"
+ },
+ "checks": 108,
+ "checks_that_differ": 0
+}

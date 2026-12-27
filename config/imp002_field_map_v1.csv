@@ -1,0 +1,76 @@
+﻿sheet,column,role,target
+Start Here,B5,answer,decided_by
+Start Here,B6,answer,decided_on
+Start Here,B7,answer,imports.submission_note
+Start Here,B8,control,"must be yes, otherwise nothing is imported"
+Flagged Metaphors,Expression ID,key,metaphor_decisions.expression_id; review_progress.expression_id
+Flagged Metaphors,Expression,evidence,not imported; shown for reading
+Flagged Metaphors,Source,evidence,not imported; shown for reading
+Flagged Metaphors,Page or paragraph,evidence,not imported; shown for reading
+Flagged Metaphors,Context,evidence,not imported; shown for reading
+Flagged Metaphors,Current status,evidence,not imported; shown for reading
+Flagged Metaphors,Current reason,evidence,not imported; shown for reading
+Flagged Metaphors,Why the reason does not support the status,evidence,not imported; shown for reading
+Flagged Metaphors,Dissertation page and wording,evidence,"event_evidence.evidence_ids, if a registered wording stands in the cell"
+Flagged Metaphors,Revised status,answer,metaphor_decisions.use
+Flagged Metaphors,Verification,answer,metaphor_decisions.verification
+Flagged Metaphors,Revised reason,answer,metaphor_decisions.reason
+Flagged Metaphors,Review state,answer,review_progress.state
+Flagged Metaphors,Evidence still needed,answer,review_progress.evidence_needed
+Flagged Metaphors,Check,check,not imported; calculated by Excel
+Flagged Metaphors,Check also,evidence,not imported; shown for reading
+Flagged Metaphors,Priority,evidence,not imported; shown for reading
+Flagged Metaphors,Case,evidence,not imported; shown for reading
+Flagged Metaphors,Scope,evidence,not imported; shown for reading
+Flagged Metaphors,File,evidence,not imported; shown for reading
+Flagged Metaphors,Based on decision,reference,metaphor_decisions.decision_id
+Categories,Expression ID,key,semantic_tags.target_id
+Categories,Expression,evidence,not imported; shown for reading
+Categories,Source,evidence,not imported; shown for reading
+Categories,Category,key,semantic_tags.category_code
+Categories,Your instruction,evidence,not imported; shown for reading
+Categories,Current decision,evidence,not imported; shown for reading
+Categories,Current reason,evidence,not imported; shown for reading
+Categories,Dissertation page and wording,evidence,"event_evidence.evidence_ids, if a registered wording stands in the cell"
+Categories,What the page shows,evidence,not imported; shown for reading
+Categories,Revised decision,answer,semantic_tags.action; keep_open becomes propose
+Categories,Revised reason,answer,semantic_tags.reason
+Categories,Check,check,not imported; calculated by Excel
+Categories,Based on tag,reference,semantic_tags.tag_event_id
+Reading Links,Expression ID,key,interpretations.target_id
+Reading Links,Expression,evidence,not imported; shown for reading
+Reading Links,Source,evidence,not imported; shown for reading
+Reading Links,Reading ID,key,interpretations.reading_id
+Reading Links,Dissertation reading,evidence,not imported; shown for reading
+Reading Links,Your instruction,evidence,not imported; shown for reading
+Reading Links,Current decision,evidence,not imported; shown for reading
+Reading Links,Current note,evidence,not imported; shown for reading
+Reading Links,Dissertation page and wording,evidence,"event_evidence.evidence_ids, if a registered wording stands in the cell"
+Reading Links,Revised decision,answer,interpretations.action
+Reading Links,Revised note,answer,interpretations.note
+Reading Links,Check,check,not imported; calculated by Excel
+Reading Links,Framework,key,interpretations.framework
+Reading Links,Based on link,reference,interpretations.interpretation_event_id
+Other Metaphors,Expression ID,key,metaphor_decisions.expression_id
+Other Metaphors,Expression,evidence,not imported; shown for reading
+Other Metaphors,Source,evidence,not imported; shown for reading
+Other Metaphors,Page or paragraph,evidence,not imported; shown for reading
+Other Metaphors,Context,evidence,not imported; shown for reading
+Other Metaphors,Current status,evidence,not imported; shown for reading
+Other Metaphors,Current reason,evidence,not imported; shown for reading
+Other Metaphors,Your action,answer,confirm_current keeps status and reason and sets verified_by_author
+Other Metaphors,Revised status,answer,metaphor_decisions.use
+Other Metaphors,Verification,answer,metaphor_decisions.verification
+Other Metaphors,Revised reason,answer,metaphor_decisions.reason
+Other Metaphors,Check,check,not imported; calculated by Excel
+Other Metaphors,Related flagged rows,evidence,not imported; shown for reading
+Other Metaphors,Case,evidence,not imported; shown for reading
+Other Metaphors,Scope,evidence,not imported; shown for reading
+Other Metaphors,File,evidence,not imported; shown for reading
+Other Metaphors,Based on decision,reference,metaphor_decisions.decision_id
+Unresolved Cases,No.,evidence,not imported; overview only
+Unresolved Cases,Case,evidence,not imported; overview only
+Unresolved Cases,Expressions,evidence,not imported; overview only
+Unresolved Cases,What is open,evidence,not imported; overview only
+Unresolved Cases,Where to answer,evidence,not imported; overview only
+Lists,(hidden sheet),control,not imported; values for the drop-down lists

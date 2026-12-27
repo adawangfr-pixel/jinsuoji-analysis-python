@@ -1,0 +1,7 @@
+﻿source_id,page_from,page_to,drop_line_pattern,paragraph_rule,text_start,text_end
+JSJ-PDF,1,,\s*[\d０-９]+\s*,line_ends_with_space,三十年前的上海,完不了。
+JSJ-RTF,,,,every_line,三十年前的上海,完不了。
+JSJ-V2,168,249,\s*[\d０-９]+\s*|.*张爱玲文集第二卷.*,line_starts_with_space,三十年前的上海,完不了。
+GC-PDF,1,,\s*[\d０-９]+\s*,line_starts_with_space,Shanghai thirty years ago,can have no ending.
+YN-DOCX,,,,every_paragraph,,
+YN-PDF,9,195,"(?P<page_header>张爱玲.{0,4}品集.{0,6}|喊~ \.\. .*夕)\s*|(?P<page_number>\d+|S2|1S0|12Z)\s*|(?P<chapter_number>[一二三四五六七八九十]{1,2})\s*|(?P<date_line>1966 年)\s*",not_detected,上海那时候睡得早,他在门外叫她。

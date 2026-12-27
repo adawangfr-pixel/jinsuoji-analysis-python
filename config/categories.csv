@@ -1,0 +1,13 @@
+﻿category_code,label,category_kind,basis_pages,basis_status,is_metaphor_type,active
+SPACE,Space and boundary,semantic,22-24,inferred,no,yes
+SENSE,Sensory texture,semantic,"21, 30",inferred,no,yes
+COLOUR,Light and colour,semantic,24-25,inferred,no,yes
+MEMORY,Memory and retrospection,semantic,20-22,inferred,no,yes
+TIME,Time and life cycle,semantic,26-30,inferred,no,yes
+FRAGILE,Fragility and loss,semantic,23-26,inferred,no,yes
+DESOLATE,Desolation and sadness,semantic,28-29,inferred,no,yes
+GRIEVANCE,Jealousy and grievance,semantic,32-34,inferred,no,yes
+PAIN,Pain and release,semantic,34-36,inferred,no,yes
+CONTROL,Maternal domination,semantic,36-39,inferred,no,yes
+AMBIVALENCE,Mother-daughter ambivalence,semantic,38-40,inferred,no,yes
+NAMING,Gendered naming,interpretive,42,inferred,no,yes

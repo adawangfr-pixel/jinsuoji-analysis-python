@@ -1,0 +1,18 @@
+﻿issue_id,source_id,kind,before,after,note
+KI-01,JSJ-PDF,suspected_gap,凤箫恍惚听见大床背后有,人。小双脱下了鞋,Text breaks off; the passage is present in JSJ-V2 (Examples 24 and 25)
+KI-02,JSJ-PDF,suspected_gap,天底下黑,粜什么了不得的心事,Text breaks off; the passage is present in JSJ-V2 (Example 26)
+KI-03,JSJ-PDF,suspected_gap,银筷子头上的细银链条,响。兰仙坐着磕核桃,Text breaks off; the passage is present in JSJ-V2 (Example 27)
+KI-04,JSJ-PDF,suspected_gap,她扯着衫袖里的手帕子,锬人，哪禁得,Text breaks off; the passage is present in JSJ-V2 (Example 28)
+KI-05,JSJ-PDF,suspected_gap,前年把它翻造了,*虽然,Text breaks off; the passage is present in JSJ-V2; not cited in the dissertation
+KI-06,JSJ-RTF,suspected_gap,凤箫恍惚听见大床背后有,人。小双脱下了鞋,Text breaks off; the passage is present in JSJ-V2 (Examples 24 and 25)
+KI-07,JSJ-RTF,suspected_gap,天底下黑,粜什么了不得的心事,Text breaks off; the passage is present in JSJ-V2 (Example 26)
+KI-08,JSJ-RTF,suspected_gap,银筷子头上的细银链条,响。兰仙坐着磕核桃,Text breaks off; the passage is present in JSJ-V2 (Example 27)
+KI-09,JSJ-RTF,suspected_gap,她扯着衫袖里的手帕子,锬人，哪禁得,Text breaks off; the passage is present in JSJ-V2 (Example 28)
+KI-10,JSJ-RTF,suspected_gap,前年把它翻造了,*虽然,Text breaks off; the passage is present in JSJ-V2; not cited in the dissertation
+KI-11,JSJ-V2,garbled,听见大床背后有,赶赶咐咐的声音,Unclear characters
+KI-12,JSJ-V2,garbled,银筷子头上的细银链条,赶咐颤动,Unclear characters
+KI-13,JSJ-V2,garbled,轮到我*,峭飞稀！逼咔裳,Encoding damage; several unreadable characters
+KI-14,JSJ-PDF,suspected_missing_words,见了做官的就魂都没有了，头一缩，,死不迟。”七巧道,Reads as if words are missing in every supplied copy
+KI-15,JSJ-RTF,suspected_missing_words,见了做官的就魂都没有了，头一缩，,死不迟。”七巧道,Reads as if words are missing in every supplied copy
+KI-16,JSJ-V2,suspected_missing_words,见了做官的就魂都没有了，头一缩，,死不迟。”七巧道,Reads as if words are missing in every supplied copy
+KI-17,JSJ-V2,garbled,道：“姑娘急着要*,蓿,Encoding damage; one speech unreadable. Found in Stage 5A by comparison with JSJ-PDF

@@ -1,0 +1,9 @@
+# Versions used for the Stage 4 sample run
+jieba==0.42.1
+setuptools
+matplotlib==3.11.2
+openpyxl==3.1.5
+PyMuPDF==2.3
+python-docx==1.2.0
+striprtf==0.0.35
+pytest==9.1.1

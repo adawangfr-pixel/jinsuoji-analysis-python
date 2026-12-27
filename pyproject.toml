@@ -1,0 +1,16 @@
+[project]
+name = "jinsuoji"
+version = "1.0.0"
+description = "Jinsuo Ji: dissertation reconstruction (Track A) and computational extension (Track B)"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

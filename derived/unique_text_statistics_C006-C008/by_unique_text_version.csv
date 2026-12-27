@@ -1,0 +1,16 @@
+﻿record_type,run_id,text_version,text_version_ids,source_ids,language,unique_text_matches,all_textual_positions,contained_textual_positions,second_form_textual_positions,entry_level_matches_unique_text
+post_run_calculation,RUN-C006,JSJ text 1,AT-JSJ-1,JSJ-PDF; JSJ-RTF,Chinese,272,295,23,0,280
+post_run_calculation,RUN-C006,JSJ text 2 (Wenji vol. 2),AT-JSJ-2,JSJ-V2,Chinese,286,309,23,0,294
+post_run_calculation,RUN-C006,GC text,AT-GC-1,GC-PDF,English,260,275,15,0,270
+post_run_calculation,RUN-C006,YN text 1 (Word),AT-YN-第一章; AT-YN-第七章; AT-YN-第三章; AT-YN-第九章; AT-YN-第二章; AT-YN-第五章; AT-YN-第八章; AT-YN-第六章; AT-YN-第十一章; AT-YN-第十三章; AT-YN-第十二章; AT-YN-第十五章; AT-YN-第十四章; AT-YN-第十章; AT-YN-第四章,YN-DOCX,Chinese,227,236,9,0,242
+post_run_calculation,RUN-C006,YN text 2 (PDF),AT-YN-PDF,YN-PDF,Chinese,243,253,10,0,259
+post_run_calculation,RUN-C007,JSJ text 1,AT-JSJ-1,JSJ-PDF; JSJ-RTF,Chinese,267,292,25,0,275
+post_run_calculation,RUN-C007,JSJ text 2 (Wenji vol. 2),AT-JSJ-2,JSJ-V2,Chinese,281,306,25,0,289
+post_run_calculation,RUN-C007,GC text,AT-GC-1,GC-PDF,English,259,277,17,1,269
+post_run_calculation,RUN-C007,YN text 1 (Word),AT-YN-第一章; AT-YN-第七章; AT-YN-第三章; AT-YN-第九章; AT-YN-第二章; AT-YN-第五章; AT-YN-第八章; AT-YN-第六章; AT-YN-第十一章; AT-YN-第十三章; AT-YN-第十二章; AT-YN-第十五章; AT-YN-第十四章; AT-YN-第十章; AT-YN-第四章,YN-DOCX,Chinese,221,242,21,0,236
+post_run_calculation,RUN-C007,YN text 2 (PDF),AT-YN-PDF,YN-PDF,Chinese,236,259,23,0,252
+post_run_calculation,RUN-C008,JSJ text 1,AT-JSJ-1,JSJ-PDF; JSJ-RTF,Chinese,271,296,25,0,279
+post_run_calculation,RUN-C008,JSJ text 2 (Wenji vol. 2),AT-JSJ-2,JSJ-V2,Chinese,285,310,25,0,293
+post_run_calculation,RUN-C008,GC text,AT-GC-1,GC-PDF,English,259,277,17,1,269
+post_run_calculation,RUN-C008,YN text 1 (Word),AT-YN-第一章; AT-YN-第七章; AT-YN-第三章; AT-YN-第九章; AT-YN-第二章; AT-YN-第五章; AT-YN-第八章; AT-YN-第六章; AT-YN-第十一章; AT-YN-第十三章; AT-YN-第十二章; AT-YN-第十五章; AT-YN-第十四章; AT-YN-第十章; AT-YN-第四章,YN-DOCX,Chinese,221,242,21,0,236
+post_run_calculation,RUN-C008,YN text 2 (PDF),AT-YN-PDF,YN-PDF,Chinese,236,259,23,0,252

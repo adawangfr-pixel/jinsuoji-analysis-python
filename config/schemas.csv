@@ -1,0 +1,1598 @@
+﻿table,position,column,required,allowed_values,description
+config/categories,1,category_code,yes,,Semantic category
+config/categories,2,label,yes,,Name of the category
+config/categories,3,category_kind,yes,semantic; interpretive,Semantic or interpretive
+config/categories,4,basis_pages,yes,,Dissertation pages the category comes from
+config/categories,5,basis_status,yes,,Kind of support for the category
+config/categories,6,is_metaphor_type,yes,no,Always no: categories are not metaphor types
+config/categories,7,active,yes,,Whether the search form is used
+config/cited_editions,1,source_id,yes,,ID of the exact source
+config/cited_editions,2,version,yes,,"Textual version: JSJ, YN or GC"
+config/cited_editions,3,edition,yes,,"Edition, if known"
+config/cited_editions,4,language,yes,,Language: zh or en
+config/cited_editions,5,availability,yes,,Whether the edition was supplied
+config/cited_editions,6,note,no,,Free note
+config/extraction_rules,1,source_id,yes,,ID of the exact source
+config/extraction_rules,2,page_from,no,,First page read
+config/extraction_rules,3,page_to,no,,Last page read; blank means the end
+config/extraction_rules,4,drop_line_pattern,no,,Lines treated as page numbers or headers
+config/extraction_rules,5,paragraph_rule,yes,,Layout rule that detects paragraphs
+config/extraction_rules,6,text_start,no,,First words of the literary text
+config/extraction_rules,7,text_end,no,,Last words of the literary text
+config/known_issues,1,issue_id,yes,,ID of the known problem
+config/known_issues,2,source_id,yes,,ID of the exact source
+config/known_issues,3,kind,yes,,Kind of record or problem
+config/known_issues,4,before,yes,,Text directly before the problem place
+config/known_issues,5,after,yes,,Text directly after the problem place
+config/known_issues,6,note,no,,Free note
+config/lexicon,1,lexicon_id,yes,,ID of the search form
+config/lexicon,2,group,yes,,"Keyword group, or not_available for manual entries"
+config/lexicon,3,language,yes,,Language: zh or en
+config/lexicon,4,form,yes,,Search form
+config/lexicon,5,basis,yes,,What the entry rests on
+config/lexicon,6,dissertation_page,yes,,Printed dissertation page
+config/lexicon,7,active,yes,,Whether the search form is used
+config/lexicon,8,note,no,,Free note
+config/review_policy,1,policy_id,yes,,ID of the rule
+config/review_policy,2,rule,yes,,The rule
+config/review_policy,3,applies_to,yes,,What the rule covers
+config/review_policy,4,set_by,yes,,Who set the rule
+config/review_policy,5,set_on,yes,,Date the rule was set
+config/reviewers,1,reviewer,yes,,"Person, or the label of a proposal"
+config/reviewers,2,other_name,yes,,Other form of the name
+config/reviewers,3,role,yes,,Role of the reviewer
+config/reviewers,4,identity_basis,yes,,How the identity is known
+config/reviewers,5,recorded_on,yes,,Date of the record
+config/reviewers,6,note,no,,Free note
+config/sources,1,file_id,yes,,ID of the file record
+config/sources,2,source_id,yes,,ID of the exact source
+config/sources,3,relative_path,yes,,Path below data/originals
+config/sources,4,format,yes,,File format
+config/sources,5,language,yes,,Language: zh or en
+config/sources,6,version,yes,,"Textual version: JSJ, YN or GC"
+config/sources,7,edition,yes,,"Edition, if known"
+config/sources,8,research_role,yes,,What the source is used for
+config/sources,9,analytical_text_id,yes,,ID of the text; files with the same ID hold the same text
+config/sources,10,use_in_stage4,yes,text; register_only,"Whether the text is read, or the file only registered"
+config/sources,11,sha256,yes,,SHA-256 fingerprint
+config/sources,12,access,yes,,How the programme may use the file; always read only
+config/variants_zh,1,variant,yes,,Character form that may appear in a source
+config/variants_zh,2,standard,yes,,Form used for matching
+config/variants_zh,3,note,no,,Free note
+data/track_a/additions_log,1,addition_id,yes,,ID of an approved addition to Track A
+data/track_a/additions_log,2,file,yes,,File name
+data/track_a/additions_log,3,record_id,yes,,ID of the added record
+data/track_a/additions_log,4,change,yes,,What was added
+data/track_a/additions_log,5,approved_by,yes,,Who approved the addition
+data/track_a/additions_log,6,approved_on,yes,,Date of approval
+data/track_a/additions_log,7,sha256_before,yes,,Fingerprint before the addition
+data/track_a/additions_log,8,sha256_after,yes,,Fingerprint after the addition
+data/track_a/claims,1,claim_id,yes,,ID of the published claim
+data/track_a/claims,2,track,yes,A; B,Research track: A or B
+data/track_a/claims,3,claim_text,yes,,The claim as published
+data/track_a/claims,4,dissertation_page,yes,,Printed dissertation page
+data/track_a/claims,5,example_id,yes,,"Dissertation example, with letter"
+data/track_a/claims,6,evidence_status,yes,documented; original_marking; author_recalled; inferred; new; unresolved,"Documented, original marking, recalled, inferred, new or unresolved"
+data/track_a/examples,1,example_id,yes,,"Dissertation example, with letter"
+data/track_a/examples,2,track,yes,A; B,Research track: A or B
+data/track_a/examples,3,chapter,yes,,"Chapter, or not_available"
+data/track_a/examples,4,dissertation_topic,yes,,Topic under which the example appears
+data/track_a/examples,5,version,yes,,"Textual version: JSJ, YN or GC"
+data/track_a/examples,6,cited_edition,yes,,Edition cited in the dissertation
+data/track_a/examples,7,cited_page,yes,,Page cited in the dissertation
+data/track_a/examples,8,dissertation_page,yes,,Printed dissertation page
+data/track_a/examples,9,sample_extract,yes,,Which part of the quotation is in the sample
+data/track_a/examples,10,quoted_text,yes,,Text as quoted in the dissertation
+data/track_a/examples,11,evidence_status,yes,documented; original_marking; author_recalled; inferred; new; unresolved,"Documented, original marking, recalled, inferred, new or unresolved"
+data/track_a/original_markings,1,marking_id,yes,,ID of the original marking
+data/track_a/original_markings,2,track,yes,A; B,Research track: A or B
+data/track_a/original_markings,3,source_id,yes,,ID of the exact source
+data/track_a/original_markings,4,file_name,yes,,Name of the supplied file
+data/track_a/original_markings,5,scene_label,yes,,Scene label
+data/track_a/original_markings,6,location,yes,,Page or paragraph in the marked file
+data/track_a/original_markings,7,marking_type,yes,,"Highlight, underline, line, note or red text"
+data/track_a/original_markings,8,colour,no,,Colour of the mark
+data/track_a/original_markings,9,date_in_file,no,,Date stored in the marked file
+data/track_a/original_markings,10,user_in_file,no,,User name stored in the marked file
+data/track_a/original_markings,11,original_note,no,,Note as written in the file
+data/track_a/original_markings,12,char_start,yes,,"First position in the normalised text, counted from 0"
+data/track_a/original_markings,13,char_end,yes,,Position after the last character in the normalised text
+data/track_a/original_markings,14,authorship_status,yes,awaiting_confirmation; confirmed; rejected,Whether the author has confirmed who made the mark
+data/track_a/original_markings,15,evidence_status,yes,documented; original_marking; author_recalled; inferred; new; unresolved,"Documented, original marking, recalled, inferred, new or unresolved"
+data/track_a/original_markings_register,1,marking_id,yes,,ID of the original marking
+data/track_a/original_markings_register,2,source_file,yes,,File that holds the mark
+data/track_a/original_markings_register,3,sha256_prefix,yes,,First characters of the fingerprint
+data/track_a/original_markings_register,4,version,yes,,"Textual version: JSJ, YN or GC"
+data/track_a/original_markings_register,5,scene_folder,no,,Original scene folder
+data/track_a/original_markings_register,6,location,yes,,Page or paragraph in the marked file
+data/track_a/original_markings_register,7,marking_type,yes,,"Highlight, underline, line, note or red text"
+data/track_a/original_markings_register,8,colour,no,,Colour of the mark
+data/track_a/original_markings_register,9,date_in_file,no,,Date stored in the marked file
+data/track_a/original_markings_register,10,user_in_file,no,,User name stored in the marked file
+data/track_a/original_markings_register,11,original_note,no,,Note as written in the file
+data/track_a/original_markings_register,12,marked_text_start,no,,"First words of the marked text, from the register"
+data/track_a/original_markings_register,13,marked_text_end,no,,"Last words of the marked text, from the register"
+data/track_a/original_markings_register,14,marked_text_length,yes,,Length of the marked text
+data/track_a/reading_quotations,1,reading_id,yes,,ID of the dissertation reading
+data/track_a/reading_quotations,2,track,yes,A; B,Research track: A or B
+data/track_a/reading_quotations,3,dissertation_page,yes,,Printed dissertation page
+data/track_a/reading_quotations,4,section,yes,,Dissertation section
+data/track_a/reading_quotations,5,original_wording,yes,,Exact wording in the dissertation
+data/track_a/reading_quotations,6,wording_note,yes,,How the wording was copied
+data/track_a/reading_quotations,7,evidence_status,yes,,"Documented, original marking, recalled, inferred, new or unresolved"
+data/track_a/readings,1,reading_id,yes,,ID of the dissertation reading
+data/track_a/readings,2,track,yes,A; B,Research track: A or B
+data/track_a/readings,3,example_id,yes,,"Dissertation example, with letter"
+data/track_a/readings,4,framework,yes,,Theoretical framework
+data/track_a/readings,5,concept,yes,,Concept named in the dissertation
+data/track_a/readings,6,reading_paraphrase,yes,,The reading in short
+data/track_a/readings,7,dissertation_page,yes,,Printed dissertation page
+data/track_a/readings,8,evidence_status,yes,documented; original_marking; author_recalled; inferred; new; unresolved,"Documented, original marking, recalled, inferred, new or unresolved"
+data/track_b/alignments,1,alignment_event_id,yes,,ID of the alignment record
+data/track_b/alignments,2,track,yes,A; B,Research track: A or B
+data/track_b/alignments,3,passage_a,yes,,Passage in source A
+data/track_b/alignments,4,passage_b,yes,,Passage in source B
+data/track_b/alignments,5,source_a,yes,,Source A
+data/track_b/alignments,6,source_b,yes,,Source B
+data/track_b/alignments,7,alignment_result,yes,matched; partial; no_match_in_this_source; candidate_addition; candidate_omission; not_comparable,Result for the two named sources only
+data/track_b/alignments,8,source_condition,yes,no_problem_seen; minor_garbling; source_gap_suspected,State of the text at this place
+data/track_b/alignments,9,action,yes,propose; confirm; withdraw,"What the event does: propose, confirm or withdraw"
+data/track_b/alignments,10,decided_by,yes,,"Person, or the label of a proposal"
+data/track_b/alignments,11,decided_on,yes,,"Date of the decision, YYYY-MM-DD"
+data/track_b/alignments,12,note,no,,Free note
+data/track_b/alignments,13,supersedes,no,,Earlier row that this one replaces
+data/track_b/claim_tests,1,test_id,yes,,ID of the re-test
+data/track_b/claim_tests,2,track,yes,A; B,Research track: A or B
+data/track_b/claim_tests,3,claim_id,yes,,ID of the published claim
+data/track_b/claim_tests,4,source_id,yes,,ID of the exact source
+data/track_b/claim_tests,5,finding,yes,,What the re-test found
+data/track_b/claim_tests,6,status,yes,,Current status
+data/track_b/claim_tests,7,passage_id,yes,,ID of the passage
+data/track_b/claim_tests,8,revision_of,no,,Earlier test that this one revises
+data/track_b/claim_tests,9,date,yes,,"Date, YYYY-MM-DD"
+data/track_b/consistency_flags,1,flag_id,yes,,ID of the flag
+data/track_b/consistency_flags,2,track,yes,B,Research track: A or B
+data/track_b/consistency_flags,3,dimension,yes,,"Metaphor, category, interpretation, progress or span"
+data/track_b/consistency_flags,4,expression_id,yes,,ID of the expression
+data/track_b/consistency_flags,5,expression,no,,The word or phrase
+data/track_b/consistency_flags,6,source_id,no,,ID of the exact source
+data/track_b/consistency_flags,7,kind,yes,,Kind of record or problem
+data/track_b/consistency_flags,8,detail,yes,,What does not agree
+data/track_b/consistency_flags,9,dissertation_evidence,no,,What the dissertation says
+data/track_b/consistency_flags,10,raised_by,yes,,Who raised the flag
+data/track_b/consistency_flags,11,decision_changed,yes,,Whether the flag changed the decision; always no
+data/track_b/event_evidence,1,event_id,yes,,ID of the decision event
+data/track_b/event_evidence,2,evidence_ids,yes,,Evidence notes behind the event
+data/track_b/evidence_links,1,link_id,yes,,ID of the link
+data/track_b/evidence_links,2,target_id,yes,,What the decision is about
+data/track_b/evidence_links,3,dimension,yes,,"Metaphor, category, interpretation, progress or span"
+data/track_b/evidence_links,4,value,yes,,Value of the event or link
+data/track_b/evidence_links,5,evidence_id,yes,,ID of the evidence note
+data/track_b/evidence_notes,1,evidence_id,yes,,ID of the evidence note
+data/track_b/evidence_notes,2,track,yes,A; B,Research track: A or B
+data/track_b/evidence_notes,3,evidence_key,yes,,Short name of the evidence note
+data/track_b/evidence_notes,4,dissertation_page,yes,,Printed dissertation page
+data/track_b/evidence_notes,5,wording,yes,,Exact wording in the dissertation
+data/track_b/evidence_notes,6,level,yes,expression; passage; general,"What the evidence is about: expression, passage or general"
+data/track_b/evidence_notes,7,note,no,,Free note
+data/track_b/example_passages,1,link_id,yes,,ID of the link
+data/track_b/example_passages,2,track,yes,A; B,Research track: A or B
+data/track_b/example_passages,3,example_id,yes,,"Dissertation example, with letter"
+data/track_b/example_passages,4,passage_id,yes,,ID of the passage
+data/track_b/example_passages,5,comparison,yes,exact_letters; passage_within_quote; quote_within_passage; differs,How the quotation and passage agree
+data/track_b/example_passages,6,comparison_rule,yes,,What the comparison ignores
+data/track_b/example_passages,7,run_id,yes,,ID of the run
+data/track_b/expressions,1,expression_id,yes,,ID of the expression
+data/track_b/expressions,2,track,yes,A; B,Research track: A or B
+data/track_b/expressions,3,passage_id,yes,,ID of the passage
+data/track_b/expressions,4,source_id,yes,,ID of the exact source
+data/track_b/expressions,5,lexicon_id,yes,,ID of the search form
+data/track_b/expressions,6,group,yes,,"Keyword group, or not_available for manual entries"
+data/track_b/expressions,7,surface_form,yes,,The word as printed
+data/track_b/expressions,8,start_in_passage,yes,,Start position inside the passage
+data/track_b/expressions,9,end_in_passage,yes,,End position inside the passage
+data/track_b/expressions,10,char_start,yes,,"First position in the normalised text, counted from 0"
+data/track_b/expressions,11,char_end,yes,,Position after the last character in the normalised text
+data/track_b/expressions,12,extraction_method,yes,dictionary_search; passage_entry,Found by dictionary search or entered by passage
+data/track_b/expressions,13,scope,yes,dissertation_explicit; quoted_not_analysed; reconstruction_candidate,Research scope of the row
+data/track_b/expressions,14,suggested_use,yes,literal; false_match; not_available,Programme hint; never counted
+data/track_b/expressions,15,run_id,yes,,ID of the run
+data/track_b/figurative_spans,1,span_id,yes,,ID of the figurative span
+data/track_b/figurative_spans,2,track,yes,A; B,Research track: A or B
+data/track_b/figurative_spans,3,passage_id,yes,,ID of the passage
+data/track_b/figurative_spans,4,source_id,yes,,ID of the exact source
+data/track_b/figurative_spans,5,target_type,yes,expression; phrase; passage,"Expression, phrase or passage"
+data/track_b/figurative_spans,6,span_text,yes,,Text of the span
+data/track_b/figurative_spans,7,start_in_passage,yes,,Start position inside the passage
+data/track_b/figurative_spans,8,end_in_passage,yes,,End position inside the passage
+data/track_b/figurative_spans,9,char_start,yes,,"First position in the normalised text, counted from 0"
+data/track_b/figurative_spans,10,char_end,yes,,Position after the last character in the normalised text
+data/track_b/figurative_spans,11,figure_type,yes,,"Simile or metaphor, as proposed"
+data/track_b/figurative_spans,12,figure_type_status,yes,proposed; confirmed,Whether a person has confirmed the figure type
+data/track_b/figurative_spans,13,figure_marker,yes,,Word that signals the figure
+data/track_b/figurative_spans,14,related_expression_ids,no,,Expressions inside the span
+data/track_b/figurative_spans,15,scope,yes,,Research scope of the row
+data/track_b/figurative_spans,16,created_by,yes,,Who proposed the record
+data/track_b/figurative_spans,17,created_on,yes,,Date the record was made
+data/track_b/figurative_spans,18,evidence,no,,Evidence for the record
+data/track_b/figurative_spans,19,notes,no,,Free notes
+data/track_b/interpretations,1,interpretation_event_id,yes,,ID of the interpretation event
+data/track_b/interpretations,2,track,yes,A; B,Research track: A or B
+data/track_b/interpretations,3,target_type,yes,expression; phrase; passage,"Expression, phrase or passage"
+data/track_b/interpretations,4,target_id,yes,,What the decision is about
+data/track_b/interpretations,5,reading_id,yes,,ID of the dissertation reading
+data/track_b/interpretations,6,interpretation_type,yes,link_to_dissertation_reading; new_interpretation,"Link to a dissertation reading, or a new interpretation"
+data/track_b/interpretations,7,framework,yes,,Theoretical framework
+data/track_b/interpretations,8,action,yes,propose; confirm; withdraw,"What the event does: propose, confirm or withdraw"
+data/track_b/interpretations,9,decided_by,yes,,"Person, or the label of a proposal"
+data/track_b/interpretations,10,decided_on,yes,,"Date of the decision, YYYY-MM-DD"
+data/track_b/interpretations,11,note,no,,Free note
+data/track_b/interpretations,12,supersedes,no,,Earlier row that this one replaces
+data/track_b/marking_passages,1,link_id,yes,,ID of the link
+data/track_b/marking_passages,2,track,yes,A; B,Research track: A or B
+data/track_b/marking_passages,3,marking_id,yes,,ID of the original marking
+data/track_b/marking_passages,4,passage_id,yes,,ID of the passage
+data/track_b/marking_passages,5,overlap_start,yes,,Start of the shared stretch
+data/track_b/marking_passages,6,overlap_end,yes,,End of the shared stretch
+data/track_b/marking_passages,7,relation,yes,marking_contains_passage; passage_contains_marking; partial_overlap,How the marking and the passage overlap
+data/track_b/marking_passages,8,run_id,yes,,ID of the run
+data/track_b/metaphor_decisions,1,decision_id,yes,,ID of the metaphor decision
+data/track_b/metaphor_decisions,2,track,yes,A; B,Research track: A or B
+data/track_b/metaphor_decisions,3,expression_id,yes,,ID of the expression
+data/track_b/metaphor_decisions,4,sequence,yes,,Order of decisions for one target
+data/track_b/metaphor_decisions,5,use,yes,metaphorical; literal; false_match; undecided,Metaphor status
+data/track_b/metaphor_decisions,6,verification,yes,unverified; verified_by_author; verified_by_second_reader,Verification as entered
+data/track_b/metaphor_decisions,7,decided_by,yes,,"Person, or the label of a proposal"
+data/track_b/metaphor_decisions,8,decided_on,yes,,"Date of the decision, YYYY-MM-DD"
+data/track_b/metaphor_decisions,9,reason,no,,Reason given for the decision
+data/track_b/metaphor_decisions,10,supersedes,no,,Earlier row that this one replaces
+data/track_b/passages,1,passage_id,yes,,ID of the passage
+data/track_b/passages,2,track,yes,A; B,Research track: A or B
+data/track_b/passages,3,source_id,yes,,ID of the exact source
+data/track_b/passages,4,file_name,yes,,Name of the supplied file
+data/track_b/passages,5,version,yes,,"Textual version: JSJ, YN or GC"
+data/track_b/passages,6,language,yes,,Language: zh or en
+data/track_b/passages,7,scene_label,yes,,Scene label
+data/track_b/passages,8,scene_status,yes,,Where the scene label comes from
+data/track_b/passages,9,chapter,yes,,"Chapter, or not_available"
+data/track_b/passages,10,paragraph,yes,,Paragraph in the chapter file
+data/track_b/passages,11,page_start,yes,,First page
+data/track_b/passages,12,page_end,yes,,Last page
+data/track_b/passages,13,page_scheme,yes,pdf_page; book_page; not_available,What the page numbers refer to
+data/track_b/passages,14,char_start,yes,,"First position in the normalised text, counted from 0"
+data/track_b/passages,15,char_end,yes,,Position after the last character in the normalised text
+data/track_b/passages,16,offset_base,yes,whole_source_normalised; chapter_paragraph,What the positions are counted from
+data/track_b/passages,17,normalisation,yes,,How whitespace was treated
+data/track_b/passages,18,text,yes,,Text
+data/track_b/passages,19,evidence_status,yes,documented; original_marking; author_recalled; inferred; new; unresolved,"Documented, original marking, recalled, inferred, new or unresolved"
+data/track_b/passages,20,run_id,yes,,ID of the run
+data/track_b/passages,21,note,no,,Free note
+data/track_b/record_corrections,1,correction_id,yes,,ID of the correction
+data/track_b/record_corrections,2,track,yes,A; B,Research track: A or B
+data/track_b/record_corrections,3,table_name,yes,,Table that holds the record
+data/track_b/record_corrections,4,row_id,yes,,Corrected row
+data/track_b/record_corrections,5,column_name,yes,,Corrected column
+data/track_b/record_corrections,6,old_value,yes,,Value before the correction
+data/track_b/record_corrections,7,new_value,yes,,Value after the correction
+data/track_b/record_corrections,8,reason,no,,Reason given for the decision
+data/track_b/record_corrections,9,requested_by,yes,,Who asked for the correction
+data/track_b/record_corrections,10,corrected_on,yes,,Date of the correction
+data/track_b/record_corrections,11,previous_run_id,yes,,Run that held the old value
+data/track_b/record_corrections,12,run_id,yes,,ID of the run
+data/track_b/review_progress,1,review_event_id,yes,,ID of the review-state event
+data/track_b/review_progress,2,track,yes,A; B,Research track: A or B
+data/track_b/review_progress,3,expression_id,yes,,ID of the expression
+data/track_b/review_progress,4,state,yes,pending; reviewed; requires_further_evidence,Review state
+data/track_b/review_progress,5,evidence_needed,no,,What is still needed
+data/track_b/review_progress,6,decided_by,yes,,"Person, or the label of a proposal"
+data/track_b/review_progress,7,decided_on,yes,,"Date of the decision, YYYY-MM-DD"
+data/track_b/review_progress,8,supersedes,no,,Earlier row that this one replaces
+data/track_b/semantic_tags,1,tag_event_id,yes,,ID of the category event
+data/track_b/semantic_tags,2,track,yes,A; B,Research track: A or B
+data/track_b/semantic_tags,3,target_type,yes,expression; phrase; passage,"Expression, phrase or passage"
+data/track_b/semantic_tags,4,target_id,yes,,What the decision is about
+data/track_b/semantic_tags,5,category_code,yes,,Semantic category
+data/track_b/semantic_tags,6,action,yes,propose; confirm; withdraw,"What the event does: propose, confirm or withdraw"
+data/track_b/semantic_tags,7,decided_by,yes,,"Person, or the label of a proposal"
+data/track_b/semantic_tags,8,decided_on,yes,,"Date of the decision, YYYY-MM-DD"
+data/track_b/semantic_tags,9,basis,yes,,What the entry rests on
+data/track_b/semantic_tags,10,reason,no,,Reason given for the decision
+data/track_b/semantic_tags,11,supersedes,no,,Earlier row that this one replaces
+data/track_b/span_decisions,1,span_decision_id,yes,,ID of the span decision
+data/track_b/span_decisions,2,track,yes,A; B,Research track: A or B
+data/track_b/span_decisions,3,span_id,yes,,ID of the figurative span
+data/track_b/span_decisions,4,sequence,yes,,Order of decisions for one target
+data/track_b/span_decisions,5,status,yes,figurative; not_figurative; undecided,Current status
+data/track_b/span_decisions,6,verification,yes,unverified; verified_by_author; verified_by_second_reader,Verification as entered
+data/track_b/span_decisions,7,decided_by,yes,,"Person, or the label of a proposal"
+data/track_b/span_decisions,8,decided_on,yes,,"Date of the decision, YYYY-MM-DD"
+data/track_b/span_decisions,9,reason,no,,Reason given for the decision
+data/track_b/span_decisions,10,supersedes,no,,Earlier row that this one replaces
+data/runs/import_events,1,import_id,yes,,ID of the workbook import
+data/runs/import_events,2,dimension,yes,,"Metaphor, category, interpretation, progress or span"
+data/runs/import_events,3,table_name,yes,,Table that holds the record
+data/runs/import_events,4,event_id,yes,,ID of the decision event
+data/runs/import_events,5,expression_id,yes,,ID of the expression
+data/runs/import_events,6,value,yes,,Value of the event or link
+data/runs/import_events,7,decided_by,yes,,"Person, or the label of a proposal"
+data/runs/import_events,8,decided_on,yes,,"Date of the decision, YYYY-MM-DD"
+data/runs/import_events,9,supersedes,no,,Earlier row that this one replaces
+data/runs/imports,1,import_id,yes,,ID of the workbook import
+data/runs/imports,2,workbook_name,yes,,Name of the submitted workbook
+data/runs/imports,3,workbook_sha256,yes,,Fingerprint of the submitted workbook
+data/runs/imports,4,reviewer,yes,,"Person, or the label of a proposal"
+data/runs/imports,5,submission_date,yes,,Date of the workbook
+data/runs/imports,6,date_cell,yes,,How the workbook stored the date
+data/runs/imports,7,submission_note,no,,Note on the workbook
+data/runs/imports,8,events_added,yes,,Events added by the import
+data/runs/imports,9,rows_with_problems,yes,,Rows reported and not saved
+data/runs/imports,10,importer_version,yes,,Version of the import step
+data/runs/imports,11,events_metaphor,yes,,Metaphor events added
+data/runs/imports,12,events_category,yes,,Category events added
+data/runs/imports,13,events_interpretation,yes,,Interpretation events added
+data/runs/imports,14,events_progress,yes,,Review-state events added
+data/runs/runs,1,run_id,yes,,ID of the run
+data/runs/runs,2,run_type,yes,,Kind of run
+data/runs/runs,3,date,yes,,"Date, YYYY-MM-DD"
+data/runs/runs,4,programme_name,yes,,Name of the programme
+data/runs/runs,5,programme_version,yes,,Version of the programme
+data/runs/runs,6,python_version,yes,,Version of Python
+data/runs/runs,7,pdf_library,yes,,Library that read PDF files
+data/runs/runs,8,docx_library,yes,,Library that read Word files
+data/runs/runs,9,segmenter,yes,,Word segmentation tool
+data/runs/runs,10,segmenter_mode,yes,,Mode of the tool
+data/runs/runs,11,custom_dictionary,yes,,Word list used for segmentation
+data/runs/runs,12,custom_dictionary_sha256,yes,,Fingerprint of the word list
+data/runs/runs,13,lexicon_version,yes,,Version or fingerprint of the search forms
+data/runs/runs,14,parameters,yes,,Settings of the run
+data/runs/runs,15,random_seed,yes,,"Random seed, if any"
+outputs/annotation_status,1,expression_id,yes,,ID of the expression
+outputs/annotation_status,2,track,yes,A; B,Research track: A or B
+outputs/annotation_status,3,source_id,yes,,ID of the exact source
+outputs/annotation_status,4,expression,yes,,The word or phrase
+outputs/annotation_status,5,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/annotation_status,6,extraction_method,yes,,Found by dictionary search or entered by passage
+outputs/annotation_status,7,scope,yes,,Research scope of the row
+outputs/annotation_status,8,status,yes,metaphorical; literal; false_match; undecided,Current status
+outputs/annotation_status,9,verification_as_entered,yes,,Verification as entered in the workbook
+outputs/annotation_status,10,verification_counted,yes,unverified; verified_by_author; verified_by_second_reader,Verification after rule PL-01
+outputs/annotation_status,11,result,yes,verified; provisional; undecided,Outcome
+outputs/annotation_status,12,decision_id,yes,,ID of the metaphor decision
+outputs/category_status,1,tag_event_id,yes,,ID of the category event
+outputs/category_status,2,track,yes,A; B,Research track: A or B
+outputs/category_status,3,target_type,yes,expression; phrase; passage,"Expression, phrase or passage"
+outputs/category_status,4,target_id,yes,,What the decision is about
+outputs/category_status,5,category_code,yes,,Semantic category
+outputs/category_status,6,action,yes,,"What the event does: propose, confirm or withdraw"
+outputs/category_status,7,decided_by,yes,,"Person, or the label of a proposal"
+outputs/category_status,8,decided_on,yes,,"Date of the decision, YYYY-MM-DD"
+outputs/category_status,9,basis,yes,,What the entry rests on
+outputs/category_status,10,reason,no,,Reason given for the decision
+outputs/category_status,11,supersedes,no,,Earlier row that this one replaces
+outputs/category_status,12,evidence_levels,yes,,"Level of the dissertation evidence: expression, passage or general"
+outputs/category_status,13,result,yes,,Outcome
+outputs/concordance,1,source_id,yes,,ID of the exact source
+outputs/concordance,2,relative_path,yes,,Path below data/originals
+outputs/concordance,3,page,yes,,Page in the file
+outputs/concordance,4,paragraph_index,yes,,"Paragraph number, counted from 1"
+outputs/concordance,5,scene,yes,,Scene label from the original folders or notes
+outputs/concordance,6,passage_id,yes,,ID of the passage
+outputs/concordance,7,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/concordance,8,left,no,,Text before the match
+outputs/concordance,9,match,yes,,"The text found, as printed"
+outputs/concordance,10,right,no,,Text after the match
+outputs/concordance,11,char_start,yes,,"First position in the normalised text, counted from 0"
+outputs/concordance,12,char_end,yes,,Position after the last character in the normalised text
+outputs/copy_comparison,1,source_a,yes,,Source A
+outputs/copy_comparison,2,passage_a,yes,,Passage in source A
+outputs/copy_comparison,3,source_b,yes,,Source B
+outputs/copy_comparison,4,passage_b,yes,,Passage in source B
+outputs/copy_comparison,5,identical,yes,yes; no,Whether the two passages are identical
+outputs/copy_comparison,6,similarity,yes,,Character similarity from 0 to 1
+outputs/copy_comparison,7,differences,yes,,Number of differences
+outputs/copy_comparison,8,needing_review,yes,,Differences a person should look at
+outputs/copy_differences,1,source_a,yes,,Source A
+outputs/copy_differences,2,passage_a,yes,,Passage in source A
+outputs/copy_differences,3,source_b,yes,,Source B
+outputs/copy_differences,4,passage_b,yes,,Passage in source B
+outputs/copy_differences,5,difference,yes,punctuation; orthographic_variant; only_in_a; only_in_b; longer_in_a; longer_in_b; wording,Neutral label of the difference between A and B
+outputs/copy_differences,6,text_a,no,,Text in source A
+outputs/copy_differences,7,text_b,no,,Text in source B
+outputs/copy_differences,8,context,yes,,Surrounding text
+outputs/copy_differences,9,char_start_a,yes,,Position of the difference in source A
+outputs/copy_differences,10,char_start_b,yes,,Position of the difference in source B
+outputs/copy_differences,11,source_condition,yes,,State of the text at this place
+outputs/copy_differences,12,review,yes,,Whether a person must look at the difference
+outputs/decision_events,1,event_id,yes,,ID of the decision event
+outputs/decision_events,2,track,yes,A; B,Research track: A or B
+outputs/decision_events,3,dimension,yes,,"Metaphor, category, interpretation, progress or span"
+outputs/decision_events,4,target_type,yes,expression; phrase; passage,"Expression, phrase or passage"
+outputs/decision_events,5,target_id,yes,,What the decision is about
+outputs/decision_events,6,previous_decision,yes,,Decision before the event
+outputs/decision_events,7,new_decision,yes,,Decision after the event
+outputs/decision_events,8,reviewer,yes,,"Person, or the label of a proposal"
+outputs/decision_events,9,date,yes,,"Date, YYYY-MM-DD"
+outputs/decision_events,10,reason,no,,Reason given for the decision
+outputs/decision_events,11,evidence_reference,yes,,Evidence notes or page behind the event
+outputs/decision_events,12,verification_as_entered,yes,,Verification as entered in the workbook
+outputs/decision_events,13,verification_counted,yes,unverified; verified_by_author; verified_by_second_reader,Verification after rule PL-01
+outputs/decision_events,14,import_batch,yes,,Workbook import that added the event
+outputs/decision_events,15,supersedes,no,,Earlier row that this one replaces
+outputs/excluded_page_furniture,1,relative_path,yes,,Path below data/originals
+outputs/excluded_page_furniture,2,unit,yes,,Unit or place that is counted
+outputs/excluded_page_furniture,3,raw_start,yes,,Page or paragraph and position of the first raw character
+outputs/excluded_page_furniture,4,raw_end,yes,,Page or paragraph and position after the last raw character
+outputs/excluded_page_furniture,5,kind,yes,,Kind of record or problem
+outputs/excluded_page_furniture,6,text,yes,,Text
+outputs/extraction_report,1,source_id,yes,,ID of the exact source
+outputs/extraction_report,2,relative_path,yes,,Path below data/originals
+outputs/extraction_report,3,units,yes,,Number of pages or paragraphs read
+outputs/extraction_report,4,unit_kind,yes,,"Page, paragraph or file"
+outputs/extraction_report,5,raw_characters,yes,,Characters before normalisation
+outputs/extraction_report,6,normalised_characters,yes,,Characters after normalisation
+outputs/extraction_report,7,literary_text_start,yes,,Where the literary text starts in the normalised text
+outputs/extraction_report,8,literary_text_end,yes,,Where the literary text ends in the normalised text
+outputs/extraction_report,9,outside_literary_text,yes,,Characters before or after the literary text
+outputs/extraction_report,10,page_furniture_lines,yes,,Page numbers and headers left out
+outputs/extraction_report,11,page_notes_kept_apart,yes,,Page notes kept out of the text
+outputs/extraction_report,12,paragraphs_detected,yes,,Number of paragraphs found
+outputs/extraction_report,13,unusual_characters,yes,,Characters that do not belong in running text
+outputs/extraction_report,14,known_issues,yes,,Number of known problems in the file
+outputs/extraction_report,15,errors,yes,,Extraction errors
+outputs/extraction_uncertainties,1,kind,yes,,Kind of record or problem
+outputs/extraction_uncertainties,2,source_id,yes,,ID of the exact source
+outputs/extraction_uncertainties,3,relative_path,yes,,Path below data/originals
+outputs/extraction_uncertainties,4,unit,yes,,Unit or place that is counted
+outputs/extraction_uncertainties,5,char_position,yes,,Position in the normalised text
+outputs/extraction_uncertainties,6,character,no,,The unusual character
+outputs/extraction_uncertainties,7,context,yes,,Surrounding text
+outputs/extraction_uncertainties,8,note,no,,Free note
+outputs/figurative_spans,1,span_id,yes,,ID of the figurative span
+outputs/figurative_spans,2,track,yes,A; B,Research track: A or B
+outputs/figurative_spans,3,passage_id,yes,,ID of the passage
+outputs/figurative_spans,4,source_id,yes,,ID of the exact source
+outputs/figurative_spans,5,target_type,yes,expression; phrase; passage,"Expression, phrase or passage"
+outputs/figurative_spans,6,span_text,yes,,Text of the span
+outputs/figurative_spans,7,char_start,yes,,"First position in the normalised text, counted from 0"
+outputs/figurative_spans,8,char_end,yes,,Position after the last character in the normalised text
+outputs/figurative_spans,9,figure_type,yes,,"Simile or metaphor, as proposed"
+outputs/figurative_spans,10,figure_marker,yes,,Word that signals the figure
+outputs/figurative_spans,11,related_expression_ids,no,,Expressions inside the span
+outputs/figurative_spans,12,annotation_status,yes,figurative; not_figurative; undecided,Current status of the span as a whole
+outputs/figurative_spans,13,verification,yes,,Verification as entered
+outputs/figurative_spans,14,reviewer,yes,,"Person, or the label of a proposal"
+outputs/figurative_spans,15,words_inside,yes,,Status of each word inside the span
+outputs/figurative_spans,16,evidence,no,,Evidence for the record
+outputs/figurative_spans,17,notes,no,,Free notes
+outputs/integrity_originals,1,file_id,yes,,ID of the file record
+outputs/integrity_originals,2,source_id,yes,,ID of the exact source
+outputs/integrity_originals,3,relative_path,yes,,Path below data/originals
+outputs/integrity_originals,4,registered_sha256,yes,,Fingerprint at registration
+outputs/integrity_originals,5,current_sha256,yes,,Fingerprint now
+outputs/integrity_originals,6,read_only,yes,,Whether the file is write-protected
+outputs/integrity_originals,7,result,yes,,Outcome
+outputs/integrity_originals,8,sha256_after_run,yes,,Fingerprint after the run
+outputs/integrity_originals,9,result_after_run,yes,,Outcome of the check after the run
+outputs/keyword_by_scene,1,scope,yes,,Research scope of the row
+outputs/keyword_by_scene,2,source_id,yes,,ID of the exact source
+outputs/keyword_by_scene,3,chapter,yes,,"Chapter, or not_available"
+outputs/keyword_by_scene,4,scene,yes,,Scene label from the original folders or notes
+outputs/keyword_by_scene,5,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/keyword_by_scene,6,raw_matches,yes,,Dictionary matches; not metaphors
+outputs/keyword_by_scene,7,text_size,yes,,Characters or words in the sample passages
+outputs/keyword_by_scene,8,unit,yes,,Unit or place that is counted
+outputs/keyword_by_scene,9,rate_per_10000,no,,"Raw matches per 10,000 units of the sample passages"
+outputs/keyword_by_source,1,scope,yes,,Research scope of the row
+outputs/keyword_by_source,2,source_id,yes,,ID of the exact source
+outputs/keyword_by_source,3,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/keyword_by_source,4,raw_matches,yes,,Dictionary matches; not metaphors
+outputs/keyword_by_source,5,text_size,yes,,Characters or words in the sample passages
+outputs/keyword_by_source,6,unit,yes,,Unit or place that is counted
+outputs/keyword_by_source,7,rate_per_10000,no,,"Raw matches per 10,000 units of the sample passages"
+outputs/keyword_forms_by_source,1,scope,yes,,Research scope of the row
+outputs/keyword_forms_by_source,2,source_id,yes,,ID of the exact source
+outputs/keyword_forms_by_source,3,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/keyword_forms_by_source,4,form,yes,,Search form
+outputs/keyword_forms_by_source,5,raw_matches,yes,,Dictionary matches; not metaphors
+outputs/keyword_forms_by_source,6,text_size,yes,,Characters or words in the sample passages
+outputs/keyword_forms_by_source,7,unit,yes,,Unit or place that is counted
+outputs/keyword_forms_by_source,8,rate_per_10000,no,,"Raw matches per 10,000 units of the sample passages"
+outputs/keyword_matches,1,passage_id,yes,,ID of the passage
+outputs/keyword_matches,2,source_id,yes,,ID of the exact source
+outputs/keyword_matches,3,relative_path,yes,,Path below data/originals
+outputs/keyword_matches,4,scene,yes,,Scene label from the original folders or notes
+outputs/keyword_matches,5,chapter,yes,,"Chapter, or not_available"
+outputs/keyword_matches,6,page,yes,,Page in the file
+outputs/keyword_matches,7,paragraph_index,yes,,"Paragraph number, counted from 1"
+outputs/keyword_matches,8,language,yes,,Language: zh or en
+outputs/keyword_matches,9,lexicon_id,yes,,ID of the search form
+outputs/keyword_matches,10,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/keyword_matches,11,form,yes,,Search form
+outputs/keyword_matches,12,match,yes,,"The text found, as printed"
+outputs/keyword_matches,13,start_in_passage,yes,,Start position inside the passage
+outputs/keyword_matches,14,end_in_passage,yes,,End position inside the passage
+outputs/keyword_matches,15,char_start,yes,,"First position in the normalised text, counted from 0"
+outputs/keyword_matches,16,char_end,yes,,Position after the last character in the normalised text
+outputs/marking_inventory,1,marking_id,yes,,ID of the original marking
+outputs/marking_inventory,2,source_file,yes,,File that holds the mark
+outputs/marking_inventory,3,sha256_prefix,yes,,First characters of the fingerprint
+outputs/marking_inventory,4,version,yes,,"Textual version: JSJ, YN or GC"
+outputs/marking_inventory,5,scene_folder,no,,Original scene folder
+outputs/marking_inventory,6,location,yes,,Page or paragraph in the marked file
+outputs/marking_inventory,7,marking_type,yes,,"Highlight, underline, line, note or red text"
+outputs/marking_inventory,8,colour,no,,Colour of the mark
+outputs/marking_inventory,9,date_in_file,no,,Date stored in the marked file
+outputs/marking_inventory,10,user_in_file,no,,User name stored in the marked file
+outputs/marking_inventory,11,original_note,no,,Note as written in the file
+outputs/marking_inventory,12,marked_text_start,no,,"First words of the marked text, from the register"
+outputs/marking_inventory,13,marked_text_end,no,,"Last words of the marked text, from the register"
+outputs/marking_inventory,14,marked_text_length,yes,,Length of the marked text
+outputs/marking_inventory,15,track,yes,A; B,Research track: A or B
+outputs/marking_inventory,16,source_id,yes,,ID of the exact source
+outputs/marking_inventory,17,marked_text_full,no,,"Complete marked text, read from the file"
+outputs/marking_inventory,18,agrees_with_register,yes,yes; no,Whether the mark read from the file equals the register
+outputs/marking_inventory,19,char_start,no,,"First position in the normalised text, counted from 0"
+outputs/marking_inventory,20,char_end,no,,Position after the last character in the normalised text
+outputs/marking_inventory,21,location_status,yes,,Whether the marked text was found at one place
+outputs/marking_inventory,22,authorship_status,yes,,Whether the author has confirmed who made the mark
+outputs/marking_passage_links,1,marking_id,yes,,ID of the original marking
+outputs/marking_passage_links,2,passage_id,yes,,ID of the passage
+outputs/marking_passage_links,3,overlap_start,yes,,Start of the shared stretch
+outputs/marking_passage_links,4,overlap_end,yes,,End of the shared stretch
+outputs/marking_passage_links,5,relation,yes,marking_contains_passage; passage_contains_marking; partial_overlap,How the marking and the passage overlap
+outputs/marking_segment_links,1,marking_id,yes,,ID of the original marking
+outputs/marking_segment_links,2,segment_id,yes,,ID of the sentence segment
+outputs/marking_segment_links,3,overlap_start,yes,,Start of the shared stretch
+outputs/marking_segment_links,4,overlap_end,yes,,End of the shared stretch
+outputs/marking_segment_links,5,relation,yes,marking_contains_passage; passage_contains_marking; partial_overlap,How the marking and the passage overlap
+outputs/passage_inventory,1,passage_id,yes,,ID of the passage
+outputs/passage_inventory,2,track,yes,A; B,Research track: A or B
+outputs/passage_inventory,3,source_id,yes,,ID of the exact source
+outputs/passage_inventory,4,relative_path,yes,,Path below data/originals
+outputs/passage_inventory,5,analytical_text_id,yes,,ID of the text; files with the same ID hold the same text
+outputs/passage_inventory,6,version,yes,,"Textual version: JSJ, YN or GC"
+outputs/passage_inventory,7,language,yes,,Language: zh or en
+outputs/passage_inventory,8,chapter,yes,,"Chapter, or not_available"
+outputs/passage_inventory,9,scene,yes,,Scene label from the original folders or notes
+outputs/passage_inventory,10,page_start,yes,,First page
+outputs/passage_inventory,11,page_end,yes,,Last page
+outputs/passage_inventory,12,paragraph_index,yes,,"Paragraph number, counted from 1"
+outputs/passage_inventory,13,paragraph_basis,yes,,How the paragraph was found
+outputs/passage_inventory,14,char_start,yes,,"First position in the normalised text, counted from 0"
+outputs/passage_inventory,15,char_end,yes,,Position after the last character in the normalised text
+outputs/passage_inventory,16,raw_start,yes,,Page or paragraph and position of the first raw character
+outputs/passage_inventory,17,raw_end,yes,,Page or paragraph and position after the last raw character
+outputs/passage_inventory,18,original_text,yes,,"Untouched text, with line breaks"
+outputs/passage_inventory,19,normalised_text,yes,,Text without whitespace (zh) or with single spaces (en)
+outputs/passage_inventory,20,extraction_status,yes,,"ok, or the known problem at this place"
+outputs/passage_inventory,21,note,no,,Free note
+outputs/segment_inventory,1,segment_id,yes,,ID of the sentence segment
+outputs/segment_inventory,2,passage_id,yes,,ID of the passage
+outputs/segment_inventory,3,source_id,yes,,ID of the exact source
+outputs/segment_inventory,4,relative_path,yes,,Path below data/originals
+outputs/segment_inventory,5,char_start,yes,,"First position in the normalised text, counted from 0"
+outputs/segment_inventory,6,char_end,yes,,Position after the last character in the normalised text
+outputs/segment_inventory,7,text,yes,,Text
+outputs/source_inventory,1,file_id,yes,,ID of the file record
+outputs/source_inventory,2,source_id,yes,,ID of the exact source
+outputs/source_inventory,3,relative_path,yes,,Path below data/originals
+outputs/source_inventory,4,format,yes,,File format
+outputs/source_inventory,5,language,yes,,Language: zh or en
+outputs/source_inventory,6,version,yes,,"Textual version: JSJ, YN or GC"
+outputs/source_inventory,7,edition,yes,,"Edition, if known"
+outputs/source_inventory,8,research_role,yes,,What the source is used for
+outputs/source_inventory,9,analytical_text_id,yes,,ID of the text; files with the same ID hold the same text
+outputs/source_inventory,10,use_in_stage4,yes,text; register_only,"Whether the text is read, or the file only registered"
+outputs/source_inventory,11,sha256,yes,,SHA-256 fingerprint
+outputs/source_inventory,12,analytical_text_sha256,yes,,Fingerprint of the literary text without whitespace
+outputs/source_inventory,13,identical_text_in,yes,,Other files with the same literary text
+outputs/unresolved_cases,1,case_id,yes,,ID of the open case
+outputs/unresolved_cases,2,kind,yes,,Kind of record or problem
+outputs/unresolved_cases,3,target_id,yes,,What the decision is about
+outputs/unresolved_cases,4,item,yes,,What the case is about
+outputs/unresolved_cases,5,question,yes,,What a person needs to decide
+outputs/unresolved_cases,6,evidence,no,,Evidence for the record
+outputs/verified_metaphor_counts,1,scope,yes,,Research scope of the row
+outputs/verified_metaphor_counts,2,source_id,yes,,ID of the exact source
+outputs/verified_metaphor_counts,3,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/verified_metaphor_counts,4,expressions,yes,,Number of expressions
+outputs/verified_metaphor_counts,5,verified_metaphorical,yes,,Verified metaphorical uses
+outputs/verified_metaphor_counts,6,verified_literal,yes,,Verified literal uses
+outputs/verified_metaphor_counts,7,verified_false_match,yes,,Verified false matches
+outputs/verified_metaphor_counts,8,provisional,yes,,Coded but not verified
+outputs/verified_metaphor_counts,9,undecided,yes,,Undecided decisions
+outputs/version_alignment,1,alignment_event_id,yes,,ID of the alignment record
+outputs/version_alignment,2,track,yes,A; B,Research track: A or B
+outputs/version_alignment,3,source_a,yes,,Source A
+outputs/version_alignment,4,passage_a,yes,,Passage in source A
+outputs/version_alignment,5,source_b,yes,,Source B
+outputs/version_alignment,6,passage_b,yes,,Passage in source B
+outputs/version_alignment,7,alignment_result,yes,,Result for the two named sources only
+outputs/version_alignment,8,source_condition,yes,,State of the text at this place
+outputs/version_alignment,9,length_a,yes,,Characters in passage A
+outputs/version_alignment,10,length_b,no,,Characters in passage B
+outputs/version_alignment,11,languages,yes,,Languages of the two passages
+outputs/version_alignment,12,status,yes,,Current status
+outputs/version_alignment,13,unresolved,yes,yes; no,Whether a person still has to decide
+outputs/version_alignment,14,note,no,,Free note
+outputs/word_frequency,1,scope,yes,,Research scope of the row
+outputs/word_frequency,2,source_id,yes,,ID of the exact source
+outputs/word_frequency,3,language,yes,,Language: zh or en
+outputs/word_frequency,4,word,yes,,Word
+outputs/word_frequency,5,count,yes,,Occurrences in the sample passages
+outputs/word_frequency,6,words_in_sample,yes,,All words in the sample passages of this source
+config/corpus_sources,1,file_id,yes,,ID of the file record
+config/corpus_sources,2,source_id,yes,,ID of the exact source
+config/corpus_sources,3,source_title,yes,,Title of the source
+config/corpus_sources,4,eligibility,yes,eligible; eligible_with_warning; not_eligible; track_a_only; unresolved,Proposed use in the literary corpus
+config/corpus_sources,5,reason,yes,,Reason
+config/corpus_sources,6,text_group,yes,,Files with the same literary text share a group
+config/corpus_sources,7,count_in_totals,yes,yes; no,Whether the text counts in corpus totals
+config/corpus_sources,8,included_part,yes,,Part used as literary text
+config/corpus_sources,9,excluded_material,yes,,Material left out of literary statistics
+config/corpus_sources,10,author_review,yes,awaiting_review; approved; rejected,State of the author review
+config/corpus_sources,11,reviewed_on,no,,Date of the author review
+config/candidate_terms,1,term_id,yes,,ID of the search term
+config/candidate_terms,2,term,yes,,Search term
+config/candidate_terms,3,language,yes,,Language: zh or en
+config/candidate_terms,4,category_code,yes,,Possible semantic or interpretive category; not a metaphor type
+config/candidate_terms,5,term_origin,yes,existing_keyword; newly_proposed,Existing keyword or newly proposed
+config/candidate_terms,6,lexicon_id,no,,ID of the search form
+config/candidate_terms,7,dissertation_page,yes,,Printed dissertation page
+config/candidate_terms,8,supporting_quotation,no,,Exact passage of the dissertation
+config/candidate_terms,9,reason,yes,,Reason
+config/candidate_terms,10,approval,yes,proposed; approved; rejected,State of approval
+config/candidate_terms,11,approved_by,no,,Who approved
+config/candidate_terms,12,approved_on,no,,Date of approval
+config/figure_markers,1,marker_id,yes,,ID of the marker
+config/figure_markers,2,marker,yes,,Word or phrase that may introduce a figure
+config/figure_markers,3,language,yes,,Language: zh or en
+config/figure_markers,4,pattern,yes,,Search pattern
+config/figure_markers,5,usual_figure,yes,,Figure it often introduces
+config/figure_markers,6,known_false_uses,no,,Literal uses
+config/figure_markers,7,active,yes,,Whether it is used
+config/name_pairs,1,pair_id,yes,,ID of the name pair
+config/name_pairs,2,name_zh,yes,,Chinese name
+config/name_pairs,3,name_en,yes,,English name
+config/name_pairs,4,basis,yes,,Basis of the entry
+config/name_pairs,5,note,no,,Note
+data/track_b/corpus_ids,1,corpus_id,yes,,Permanent ID; never reused
+data/track_b/corpus_ids,2,record_type,yes,passage; candidate; span; alignment,Kind of record
+data/track_b/corpus_ids,3,natural_key,yes,,What makes it the same record in a later run
+data/track_b/corpus_ids,4,file_id,no,,ID of the file record
+data/track_b/corpus_ids,5,char_start,no,,"First position in the normalised text, counted from 0"
+data/track_b/corpus_ids,6,char_end,no,,Position after the last character in the normalised text
+data/track_b/corpus_ids,7,text_sha256,no,,Fingerprint of the text
+data/track_b/corpus_ids,8,first_run_id,yes,,Run that first produced it
+data/track_b/corpus_ids,9,created_on,yes,,Date added
+data/track_b/corpus_links,1,link_id,yes,,ID of the link
+data/track_b/corpus_links,2,from_type,yes,,Kind of the first record
+data/track_b/corpus_links,3,from_id,yes,,ID of the first record
+data/track_b/corpus_links,4,to_type,yes,,Kind of the second record
+data/track_b/corpus_links,5,to_id,yes,,ID of the second record
+data/track_b/corpus_links,6,relation,yes,,Relation between them
+data/track_b/corpus_links,7,basis,yes,,Basis of the entry
+data/track_b/corpus_links,8,run_id,yes,,Run that made the row
+data/track_b/corpus_links,9,created_on,yes,,Date added
+data/track_b/span_reviews,1,span_review_id,yes,,ID of the review event
+data/track_b/span_reviews,2,span_id,yes,,Span under review
+data/track_b/span_reviews,3,sequence,yes,,Order of reviews of one record
+data/track_b/span_reviews,4,import_id,yes,,Import that brought the review in
+data/track_b/span_reviews,5,reviewer_decision,yes,confirm; revise; reject; undecided,Decision of the reviewer
+data/track_b/span_reviews,6,revised_span_text,no,,Revised text
+data/track_b/span_reviews,7,revised_start,no,,Revised first position in the passage
+data/track_b/span_reviews,8,revised_end,no,,Revised end position in the passage
+data/track_b/span_reviews,9,figurative_target,no,,What is described
+data/track_b/span_reviews,10,source_image,no,,What it is seen as
+data/track_b/span_reviews,11,figurative_relation,no,,Relation in the words of the reviewer
+data/track_b/span_reviews,12,lexical_items_that_remain_literal,no,,Words that keep their ordinary meaning
+data/track_b/span_reviews,13,evidence,no,,Evidence
+data/track_b/span_reviews,14,reviewer_reason,yes,,Reason given by the reviewer
+data/track_b/span_reviews,15,reviewer,yes,,Reviewer
+data/track_b/span_reviews,16,review_date,yes,,Date of the review
+data/track_b/span_reviews,17,supersedes,no,,Earlier review this one replaces
+data/track_b/alignment_reviews,1,alignment_review_id,yes,,ID of the review event
+data/track_b/alignment_reviews,2,alignment_id,yes,,Alignment under review
+data/track_b/alignment_reviews,3,sequence,yes,,Order of reviews of one record
+data/track_b/alignment_reviews,4,import_id,yes,,Import that brought the review in
+data/track_b/alignment_reviews,5,reviewer_decision,yes,confirm; revise; reject; undecided,Decision of the reviewer
+data/track_b/alignment_reviews,6,alignment_result,yes,confirmed_match; partial_match; no_match; undecided,Reviewed relation between the passages
+data/track_b/alignment_reviews,7,source_condition,yes,normal; source_gap; source_garbling; other_issue; unknown,"Condition of the sources, separate from the result"
+data/track_b/alignment_reviews,8,evidence,no,,Evidence
+data/track_b/alignment_reviews,9,reviewer_notes,no,,Notes of the reviewer
+data/track_b/alignment_reviews,10,reviewer,yes,,Reviewer
+data/track_b/alignment_reviews,11,review_date,yes,,Date of the review
+data/track_b/alignment_reviews,12,supersedes,no,,Earlier review this one replaces
+data/track_a/example_records,1,example_record_id,yes,,ID of the record
+data/track_a/example_records,2,example_number,yes,,"Number of the example in the dissertation, 1 to 32"
+data/track_a/example_records,3,sequence,yes,,Order of reviews of one record
+data/track_a/example_records,4,dissertation_page,yes,,Printed dissertation page
+data/track_a/example_records,5,quoted_zh,no,,Chinese text as the dissertation quotes it
+data/track_a/example_records,6,quoted_en,no,,English text as the dissertation quotes it
+data/track_a/example_records,7,explicit_observation,no,,What the dissertation says about the wording
+data/track_a/example_records,8,explicit_interpretation,no,,What the dissertation concludes
+data/track_a/example_records,9,theoretical_framework,no,,Theory the dissertation names here
+data/track_a/example_records,10,evidence_location,yes,,Where in the dissertation this is stated
+data/track_a/example_records,11,reconstruction_status,yes,,How far the dissertation supports the record
+data/track_a/example_records,12,addition_id,yes,,ID of an approved addition to Track A
+data/track_a/example_records,13,supersedes,no,,Earlier review this one replaces
+outputs/marking_validation,1,marking_id,yes,,ID of the original marking
+outputs/marking_validation,2,source_file,yes,,File that holds the mark
+outputs/marking_validation,3,sha256_prefix,yes,,First characters of the fingerprint
+outputs/marking_validation,4,version,yes,,"Textual version: JSJ, YN or GC"
+outputs/marking_validation,5,scene_folder,no,,Original scene folder
+outputs/marking_validation,6,location,yes,,Page or paragraph in the marked file
+outputs/marking_validation,7,marking_type,yes,,"Highlight, underline, line, note or red text"
+outputs/marking_validation,8,colour,yes,,Colour of the mark
+outputs/marking_validation,9,date_in_file,no,,Date stored in the marked file
+outputs/marking_validation,10,user_in_file,no,,User name stored in the marked file
+outputs/marking_validation,11,original_note,no,,Note as written in the file
+outputs/marking_validation,12,marked_text_start,no,,"First words of the marked text, from the register"
+outputs/marking_validation,13,marked_text_end,no,,"Last words of the marked text, from the register"
+outputs/marking_validation,14,marked_text_length,yes,,Length of the marked text
+outputs/marking_validation,15,track,yes,A,Research track: A or B
+outputs/marking_validation,16,source_id,yes,,ID of the exact source
+outputs/marking_validation,17,marked_text_full,no,,"Complete marked text, read from the file"
+outputs/marking_validation,18,register_match,yes,yes; no,"Whether page, type, colour, date, user and note of the mark equal the register entry"
+outputs/marking_validation,19,register_fields_different,yes,,"Register fields that differ, or none"
+outputs/marking_validation,20,text_match,yes,exact_match; partial_match; no_comparable_text; mismatch,How far the marked text agrees with the register
+outputs/marking_validation,21,text_match_basis,yes,,What could be compared
+outputs/marking_validation,22,location_status,yes,unique_document_location; unique_page_location; ambiguous_on_page; unlocated,Whether the marked text has one known place
+outputs/marking_validation,23,location_basis,yes,,"How the place was found, or why it is open"
+outputs/marking_validation,24,char_start,no,,"First position in the normalised text, counted from 0"
+outputs/marking_validation,25,char_end,no,,Position after the last character in the normalised text
+outputs/marking_validation,26,authorship_status,yes,,Whether the author has confirmed who made the mark
+outputs/marking_validation,27,validation_sample,yes,,Whether the mark touches a validation passage
+outputs/marking_validation_summary,1,question,yes,,Which of the separate checks
+outputs/marking_validation_summary,2,result,yes,,Outcome of that check
+outputs/marking_validation_summary,3,JSJ-PDF,yes,,Number of markings in JSJ-PDF
+outputs/marking_validation_summary,4,GC-PDF,yes,,Number of markings in GC-PDF
+outputs/marking_validation_summary,5,YN-DOCX,yes,,Number of markings in YN-DOCX
+outputs/marking_validation_summary,6,all_markings,yes,,Number of markings
+outputs/sample_keywords_zh,1,scope,yes,,Research scope of the row
+outputs/sample_keywords_zh,2,source_id,yes,,ID of the exact source
+outputs/sample_keywords_zh,3,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/sample_keywords_zh,4,raw_matches,yes,,Dictionary matches; not metaphors
+outputs/sample_keywords_zh,5,denominator,yes,,Size the rate is divided by
+outputs/sample_keywords_zh,6,denominator_unit,yes,,Unit of the denominator
+outputs/sample_keywords_zh,7,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/sample_keywords_zh,8,passages_counted,yes,,Number of passages in the denominator
+outputs/sample_keywords_zh,9,sample_passage_rate,yes,,"Matches per 10,000 units of the selected passages; not a rate for the complete text"
+outputs/sample_keywords_zh,10,rate_unit,yes,,Unit of the rate
+outputs/sample_keywords_en,1,scope,yes,,Research scope of the row
+outputs/sample_keywords_en,2,source_id,yes,,ID of the exact source
+outputs/sample_keywords_en,3,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/sample_keywords_en,4,raw_matches,yes,,Dictionary matches; not metaphors
+outputs/sample_keywords_en,5,denominator,yes,,Size the rate is divided by
+outputs/sample_keywords_en,6,denominator_unit,yes,,Unit of the denominator
+outputs/sample_keywords_en,7,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/sample_keywords_en,8,passages_counted,yes,,Number of passages in the denominator
+outputs/sample_keywords_en,9,sample_passage_rate,yes,,"Matches per 10,000 units of the selected passages; not a rate for the complete text"
+outputs/sample_keywords_en,10,rate_unit,yes,,Unit of the rate
+outputs/sample_keyword_forms_zh,1,scope,yes,,Research scope of the row
+outputs/sample_keyword_forms_zh,2,source_id,yes,,ID of the exact source
+outputs/sample_keyword_forms_zh,3,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/sample_keyword_forms_zh,4,form,yes,,Search form
+outputs/sample_keyword_forms_zh,5,raw_matches,yes,,Dictionary matches; not metaphors
+outputs/sample_keyword_forms_zh,6,denominator,yes,,Size the rate is divided by
+outputs/sample_keyword_forms_zh,7,denominator_unit,yes,,Unit of the denominator
+outputs/sample_keyword_forms_zh,8,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/sample_keyword_forms_zh,9,passages_counted,yes,,Number of passages in the denominator
+outputs/sample_keyword_forms_zh,10,sample_passage_rate,yes,,"Matches per 10,000 units of the selected passages; not a rate for the complete text"
+outputs/sample_keyword_forms_zh,11,rate_unit,yes,,Unit of the rate
+outputs/sample_keyword_forms_en,1,scope,yes,,Research scope of the row
+outputs/sample_keyword_forms_en,2,source_id,yes,,ID of the exact source
+outputs/sample_keyword_forms_en,3,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/sample_keyword_forms_en,4,form,yes,,Search form
+outputs/sample_keyword_forms_en,5,raw_matches,yes,,Dictionary matches; not metaphors
+outputs/sample_keyword_forms_en,6,denominator,yes,,Size the rate is divided by
+outputs/sample_keyword_forms_en,7,denominator_unit,yes,,Unit of the denominator
+outputs/sample_keyword_forms_en,8,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/sample_keyword_forms_en,9,passages_counted,yes,,Number of passages in the denominator
+outputs/sample_keyword_forms_en,10,sample_passage_rate,yes,,"Matches per 10,000 units of the selected passages; not a rate for the complete text"
+outputs/sample_keyword_forms_en,11,rate_unit,yes,,Unit of the rate
+outputs/sample_keywords_by_scene_zh,1,scope,yes,,Research scope of the row
+outputs/sample_keywords_by_scene_zh,2,source_id,yes,,ID of the exact source
+outputs/sample_keywords_by_scene_zh,3,chapter,yes,,Chapter file
+outputs/sample_keywords_by_scene_zh,4,scene,yes,,Scene label from the original folders or notes
+outputs/sample_keywords_by_scene_zh,5,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/sample_keywords_by_scene_zh,6,raw_matches,yes,,Dictionary matches; not metaphors
+outputs/sample_keywords_by_scene_zh,7,denominator,yes,,Size the rate is divided by
+outputs/sample_keywords_by_scene_zh,8,denominator_unit,yes,,Unit of the denominator
+outputs/sample_keywords_by_scene_zh,9,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/sample_keywords_by_scene_zh,10,passages_counted,yes,,Number of passages in the denominator
+outputs/sample_keywords_by_scene_zh,11,sample_passage_rate,yes,,"Matches per 10,000 units of the selected passages; not a rate for the complete text"
+outputs/sample_keywords_by_scene_zh,12,rate_unit,yes,,Unit of the rate
+outputs/sample_keywords_by_scene_en,1,scope,yes,,Research scope of the row
+outputs/sample_keywords_by_scene_en,2,source_id,yes,,ID of the exact source
+outputs/sample_keywords_by_scene_en,3,chapter,yes,,Chapter file
+outputs/sample_keywords_by_scene_en,4,scene,yes,,Scene label from the original folders or notes
+outputs/sample_keywords_by_scene_en,5,group,yes,,"Keyword group, or not_available for manual entries"
+outputs/sample_keywords_by_scene_en,6,raw_matches,yes,,Dictionary matches; not metaphors
+outputs/sample_keywords_by_scene_en,7,denominator,yes,,Size the rate is divided by
+outputs/sample_keywords_by_scene_en,8,denominator_unit,yes,,Unit of the denominator
+outputs/sample_keywords_by_scene_en,9,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/sample_keywords_by_scene_en,10,passages_counted,yes,,Number of passages in the denominator
+outputs/sample_keywords_by_scene_en,11,sample_passage_rate,yes,,"Matches per 10,000 units of the selected passages; not a rate for the complete text"
+outputs/sample_keywords_by_scene_en,12,rate_unit,yes,,Unit of the rate
+outputs/sample_words_zh,1,scope,yes,,Research scope of the row
+outputs/sample_words_zh,2,source_id,yes,,ID of the exact source
+outputs/sample_words_zh,3,word,yes,,Word as segmented
+outputs/sample_words_zh,4,count,yes,,Occurrences in the selected passages
+outputs/sample_words_zh,5,denominator,yes,,Size the rate is divided by
+outputs/sample_words_zh,6,denominator_unit,yes,,Unit of the denominator
+outputs/sample_words_zh,7,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/sample_words_en,1,scope,yes,,Research scope of the row
+outputs/sample_words_en,2,source_id,yes,,ID of the exact source
+outputs/sample_words_en,3,word,yes,,Word as segmented
+outputs/sample_words_en,4,count,yes,,Occurrences in the selected passages
+outputs/sample_words_en,5,denominator,yes,,Size the rate is divided by
+outputs/sample_words_en,6,denominator_unit,yes,,Unit of the denominator
+outputs/sample_words_en,7,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/source_inventory_full,1,file_id,yes,,ID of the file record
+outputs/source_inventory_full,2,source_id,yes,,ID of the exact source
+outputs/source_inventory_full,3,source_title,yes,,Title of the source
+outputs/source_inventory_full,4,relative_path,yes,,Path below data/originals
+outputs/source_inventory_full,5,edition,yes,,"Edition, if known"
+outputs/source_inventory_full,6,language,yes,,Language: zh or en
+outputs/source_inventory_full,7,file_format,yes,,File format
+outputs/source_inventory_full,8,research_role,yes,,What the source is used for
+outputs/source_inventory_full,9,extraction_method,yes,,Programme used to read the file
+outputs/source_inventory_full,10,text_layer,yes,,Origin of the machine-readable text
+outputs/source_inventory_full,11,file_made_with,yes,,Programme named in the file
+outputs/source_inventory_full,12,chinese_characters,yes,,Chinese characters without punctuation
+outputs/source_inventory_full,13,english_words,yes,,English words
+outputs/source_inventory_full,14,excluded_material,yes,,Material left out of literary statistics
+outputs/source_inventory_full,15,extraction_warnings,yes,,Doubtful places by kind
+outputs/source_inventory_full,16,sha256,yes,,Fingerprint of the file
+outputs/source_inventory_full,17,processing_status,yes,,Whether the text was extracted
+outputs/source_eligibility,1,file_id,yes,,ID of the file record
+outputs/source_eligibility,2,source_id,yes,,ID of the exact source
+outputs/source_eligibility,3,source_title,yes,,Title of the source
+outputs/source_eligibility,4,eligibility,yes,eligible; eligible_with_warning; not_eligible; track_a_only; unresolved,Proposed use in the literary corpus
+outputs/source_eligibility,5,reason,yes,,Reason
+outputs/source_eligibility,6,text_group,yes,,Files with the same literary text share a group
+outputs/source_eligibility,7,count_in_totals,yes,yes; no,Whether the text counts in corpus totals
+outputs/source_eligibility,8,included_part,yes,,Part used as literary text
+outputs/source_eligibility,9,excluded_material,yes,,Material left out of literary statistics
+outputs/source_eligibility,10,author_review,yes,awaiting_review; approved; rejected,State of the author review
+outputs/source_eligibility,11,reviewed_on,no,,Date of the author review
+outputs/source_eligibility,12,relative_path,yes,,Path below data/originals
+outputs/corpus_size,1,source_id,yes,,ID of the exact source
+outputs/corpus_size,2,files,yes,,Number of files
+outputs/corpus_size,3,literary_characters,yes,,"Characters of the literary text, blanks not counted"
+outputs/corpus_size,4,size,yes,,Size in the unit named
+outputs/corpus_size,5,unit,yes,,Unit
+outputs/corpus_size,6,quotation_marks,yes,,Quotation marks in the text
+outputs/corpus_size,7,excluded_characters,yes,,"Characters left out, listed in exclusions"
+outputs/corpus_size,8,unaccounted_characters,yes,,Characters neither used nor listed as left out; must be 0
+outputs/corpus_size,9,counted_in_totals,yes,,Whether the source counts in corpus totals
+outputs/corpus_size,10,note,yes,,Note
+outputs/extraction_statistics,1,file_id,yes,,ID of the file record
+outputs/extraction_statistics,2,source_id,yes,,ID of the exact source
+outputs/extraction_statistics,3,relative_path,yes,,Path below data/originals
+outputs/extraction_statistics,4,unit_kind,yes,,"Page, paragraph or file"
+outputs/extraction_statistics,5,units_used,yes,,Pages or paragraphs used
+outputs/extraction_statistics,6,all_characters,yes,,All non-blank characters in the file
+outputs/extraction_statistics,7,literary_characters,yes,,"Characters of the literary text, blanks not counted"
+outputs/extraction_statistics,8,excluded_characters,yes,,"Characters left out, listed in exclusions"
+outputs/extraction_statistics,9,unaccounted_characters,yes,,Characters neither used nor listed as left out; must be 0
+outputs/extraction_statistics,10,chinese_characters,yes,,Chinese characters without punctuation
+outputs/extraction_statistics,11,punctuation_and_other,yes,,Characters that are not Chinese characters
+outputs/extraction_statistics,12,english_words,yes,,English words
+outputs/extraction_statistics,13,quotation_marks,yes,,Quotation marks in the text
+outputs/extraction_statistics,14,size_for_later_rates,yes,,Denominator for Stage 5C
+outputs/extraction_statistics,15,unit,yes,,Unit
+outputs/exclusions,1,source_id,yes,,ID of the exact source
+outputs/exclusions,2,relative_path,yes,,Path below data/originals
+outputs/exclusions,3,kind,yes,,Kind
+outputs/exclusions,4,unit,yes,,Unit
+outputs/exclusions,5,raw_start,no,,Position in the raw text of the unit
+outputs/exclusions,6,characters,yes,,"Number of characters, or the character itself"
+outputs/exclusions,7,chinese_characters,yes,,Chinese characters without punctuation
+outputs/exclusions,8,text_begins,yes,,First words
+outputs/exclusions,9,text_ends,yes,,Last words
+outputs/exclusions,10,reason,yes,,Reason
+outputs/extraction_doubts,1,source_id,yes,,ID of the exact source
+outputs/extraction_doubts,2,relative_path,yes,,Path below data/originals
+outputs/extraction_doubts,3,kind,yes,,Kind
+outputs/extraction_doubts,4,unit,yes,,Unit
+outputs/extraction_doubts,5,position,yes,,Position in the normalised text
+outputs/extraction_doubts,6,characters,no,,"Number of characters, or the character itself"
+outputs/extraction_doubts,7,context,no,,Surrounding text
+outputs/extraction_doubts,8,action,yes,,What was done
+outputs/duplicate_text_report,1,measure,yes,,What is measured
+outputs/duplicate_text_report,2,jsj_pdf,yes,,Value for JSJ-PDF
+outputs/duplicate_text_report,3,jsj_rtf,yes,,Value for JSJ-RTF
+outputs/duplicate_text_report,4,identical,yes,,Whether both are the same
+outputs/copy_comparison_summary,1,comparison,yes,,Copies compared
+outputs/copy_comparison_summary,2,measure,yes,,What is measured
+outputs/copy_comparison_summary,3,value,yes,,Value
+outputs/copy_comparison_summary,4,note,no,,Note
+outputs/jsj_pdf_and_v2_differences,1,difference,yes,,Neutral kind of difference
+outputs/jsj_pdf_and_v2_differences,2,text_jsj_pdf,no,,Text in JSJ-PDF
+outputs/jsj_pdf_and_v2_differences,3,text_jsj_v2,no,,Text in JSJ-V2
+outputs/jsj_pdf_and_v2_differences,4,context_before,yes,,Characters before
+outputs/jsj_pdf_and_v2_differences,5,context_after,yes,,Characters after
+outputs/jsj_pdf_and_v2_differences,6,characters_jsj_pdf,yes,,Length in characters in JSJ-PDF
+outputs/jsj_pdf_and_v2_differences,7,characters_jsj_v2,yes,,Length in characters in JSJ-V2
+outputs/jsj_pdf_and_v2_differences,8,file_jsj_pdf,yes,,File of JSJ-PDF
+outputs/jsj_pdf_and_v2_differences,9,unit_jsj_pdf,yes,,Page or paragraph in JSJ-PDF
+outputs/jsj_pdf_and_v2_differences,10,position_jsj_pdf,yes,,Position in the normalised text of JSJ-PDF
+outputs/jsj_pdf_and_v2_differences,11,unit_jsj_v2,yes,,Page or paragraph in JSJ-V2
+outputs/jsj_pdf_and_v2_differences,12,position_jsj_v2,yes,,Position in the normalised text of JSJ-V2
+outputs/jsj_pdf_and_v2_differences,13,cause,yes,,Cause of the difference; not decided
+outputs/yuannu_differences,1,chapter,yes,,Chapter file
+outputs/yuannu_differences,2,difference,yes,,Neutral kind of difference
+outputs/yuannu_differences,3,text_word,no,,Text in YN-DOCX
+outputs/yuannu_differences,4,text_pdf,no,,Text in YN-PDF
+outputs/yuannu_differences,5,context_before,yes,,Characters before
+outputs/yuannu_differences,6,context_after,yes,,Characters after
+outputs/yuannu_differences,7,characters_word,yes,,Length in characters in YN-DOCX
+outputs/yuannu_differences,8,characters_pdf,yes,,Length in characters in YN-PDF
+outputs/yuannu_differences,9,file_word,yes,,File of YN-DOCX
+outputs/yuannu_differences,10,unit_word,yes,,Page or paragraph in YN-DOCX
+outputs/yuannu_differences,11,position_word,yes,,Position in the normalised text of YN-DOCX
+outputs/yuannu_differences,12,unit_pdf,yes,,Page or paragraph in YN-PDF
+outputs/yuannu_differences,13,position_pdf,yes,,Position in the normalised text of YN-PDF
+outputs/yuannu_differences,14,cause,yes,,Cause of the difference; not decided
+outputs/yuannu_differences,15,pdf_printed_page,yes,,Page number printed in the 1997 edition
+outputs/yuannu_differences,16,next_to_quotation_mark_in_pdf,yes,,Whether a longer stretch stands within three characters of a quotation mark
+outputs/yuannu_by_chapter,1,chapter,yes,,Chapter file
+outputs/yuannu_by_chapter,2,pdf_page_start,yes,,PDF page where the text of the Word chapter begins
+outputs/yuannu_by_chapter,3,printed_page_start,yes,,Printed page where it begins
+outputs/yuannu_by_chapter,4,chinese_characters_word,yes,,Chinese characters in YN-DOCX
+outputs/yuannu_by_chapter,5,chinese_characters_pdf,yes,,Chinese characters in YN-PDF
+outputs/yuannu_by_chapter,6,chapter_number_printed_on_pdf_page,yes,,"PDF page that prints this chapter number, if recognised"
+outputs/yuannu_by_chapter,7,stretches_only_in_pdf,yes,,Stretches of six or more characters only in YN-PDF
+outputs/yuannu_by_chapter,8,characters_only_in_pdf,yes,,Characters in those stretches
+outputs/yuannu_by_chapter,9,stretches_only_in_word,yes,,Stretches of six or more characters only in YN-DOCX
+outputs/yuannu_by_chapter,10,characters_only_in_word,yes,,Characters in those stretches
+outputs/yuannu_by_chapter,11,places_with_different_characters,yes,,Places of equal length with different characters
+outputs/yuannu_by_chapter,12,quotation_marks_word,yes,,Quotation marks in YN-DOCX
+outputs/yuannu_by_chapter,13,quotation_marks_pdf,yes,,Quotation marks in YN-PDF
+outputs/yuannu_character_pairs,1,character_word,yes,,Character in YN-DOCX
+outputs/yuannu_character_pairs,2,character_pdf,yes,,Character in YN-PDF
+outputs/yuannu_character_pairs,3,places,yes,,Number of places
+outputs/yuannu_character_pairs,4,cause,yes,,Cause of the difference; not decided
+outputs/unresolved_source_risks,1,risk_id,yes,,ID of the risk
+outputs/unresolved_source_risks,2,source_id,yes,,ID of the exact source
+outputs/unresolved_source_risks,3,risk,yes,,What is uncertain
+outputs/unresolved_source_risks,4,effect,yes,,Effect on later work
+outputs/unresolved_source_risks,5,question_for_author,yes,,Question for the author
+outputs/unresolved_source_risks,6,status,yes,,State
+outputs/source_segmentation_statistics,1,source_id,yes,,ID of the exact source
+outputs/source_segmentation_statistics,2,text_version,yes,,"Work, text group and edition"
+outputs/source_segmentation_statistics,3,files,yes,,Number of files
+outputs/source_segmentation_statistics,4,chapters,yes,,Number of chapters
+outputs/source_segmentation_statistics,5,research_scenes,yes,,"Number of scenes, or the scenes"
+outputs/source_segmentation_statistics,6,paragraphs,yes,,Number of paragraphs
+outputs/source_segmentation_statistics,7,sentences,yes,,Number of sentences
+outputs/source_segmentation_statistics,8,all_characters,yes,,All non-blank characters in the file
+outputs/source_segmentation_statistics,9,excluded_characters,yes,,"Characters left out, listed in exclusions"
+outputs/source_segmentation_statistics,10,included_characters,yes,,Characters of the literary text without doubtful ones
+outputs/source_segmentation_statistics,11,unresolved_characters,yes,,Characters in the text that cannot be trusted
+outputs/source_segmentation_statistics,12,unaccounted_characters,yes,,Characters neither used nor listed as left out; must be 0
+outputs/source_segmentation_statistics,13,characters_in_paragraphs,yes,,Characters covered by paragraphs
+outputs/source_segmentation_statistics,14,characters_in_sentences,yes,,Characters covered by sentences
+outputs/source_segmentation_statistics,15,size,yes,,Size in the unit named
+outputs/source_segmentation_statistics,16,unit,yes,,Unit or place that is counted
+outputs/source_segmentation_statistics,17,longest_paragraph,yes,,Length of the longest paragraph
+outputs/source_segmentation_statistics,18,longest_sentence,yes,,Length of the longest sentence
+outputs/source_segmentation_statistics,19,sentences_with_warning,yes,,Sentences with an extraction warning
+outputs/source_segmentation_statistics,20,counted_in_unique_text,yes,,Whether the text counts among the unique texts
+outputs/segmentation_checks,1,check,yes,,What was checked
+outputs/segmentation_checks,2,cases,yes,,Number of cases checked
+outputs/segmentation_checks,3,failures,yes,,Number of failures
+outputs/segmentation_checks,4,result,yes,,Outcome
+outputs/segmentation_checks,5,note,no,,Free note
+outputs/refused_paragraph_breaks,1,source_id,yes,,ID of the exact source
+outputs/refused_paragraph_breaks,2,relative_path,yes,,Path below data/originals
+outputs/refused_paragraph_breaks,3,position,yes,,Position in the normalised text
+outputs/refused_paragraph_breaks,4,unit,yes,,Unit or place that is counted
+outputs/refused_paragraph_breaks,5,text_before,yes,,Text before the break
+outputs/refused_paragraph_breaks,6,text_after,yes,,Text after the break
+outputs/refused_paragraph_breaks,7,reason,yes,,Reason given for the decision
+outputs/scene_mapping,1,research_scene,yes,,Original scene folder
+outputs/scene_mapping,2,word_chapters,yes,,Word chapters of the scene
+outputs/scene_mapping,3,chinese_characters_word,yes,,Chinese characters in YN-DOCX
+outputs/scene_mapping,4,pdf_pages,yes,,PDF pages of the scene
+outputs/scene_mapping,5,printed_pages,yes,,Printed pages of the scene
+outputs/scene_mapping,6,chinese_characters_pdf,yes,,Chinese characters in YN-PDF
+outputs/scene_mapping,7,definition,yes,,What defines the scene
+outputs/word_chapter_mapping,1,research_scene,yes,,Original scene folder
+outputs/word_chapter_mapping,2,word_chapter,yes,,Word chapter file
+outputs/word_chapter_mapping,3,chinese_characters_word,yes,,Chinese characters in YN-DOCX
+outputs/word_chapter_mapping,4,begins_on_pdf_page,yes,,PDF page where it begins
+outputs/word_chapter_mapping,5,begins_on_printed_page,yes,,Printed page where it begins
+outputs/word_chapter_mapping,6,position_in_pdf_text,yes,,Position in the normalised text of YN-PDF
+outputs/word_chapter_mapping,7,pdf_chapter_begins_on_pdf_page,yes,,PDF page where the chapter of the same number begins in the PDF
+outputs/word_chapter_mapping,8,same_beginning,yes,,Whether both chapters begin at the same place
+outputs/pdf_chapter_mapping,1,pdf_chapter,yes,,Chapter as printed in the 1997 edition
+outputs/pdf_chapter_mapping,2,basis,yes,,Basis of the entry
+outputs/pdf_chapter_mapping,3,begins_on_pdf_page,yes,,PDF page where it begins
+outputs/pdf_chapter_mapping,4,begins_on_printed_page,yes,,Printed page where it begins
+outputs/pdf_chapter_mapping,5,position_in_pdf_text,yes,,Position in the normalised text of YN-PDF
+outputs/pdf_chapter_mapping,6,chinese_characters_pdf,yes,,Chinese characters in YN-PDF
+outputs/pdf_chapter_mapping,7,word_chapters_with_this_text,yes,,Word chapters that hold text of this PDF chapter
+outputs/pdf_chapter_mapping,8,research_scenes,yes,,"Number of scenes, or the scenes"
+outputs/chapter_differences,1,chapter,yes,,"Chapter, or not_available"
+outputs/chapter_differences,2,pdf_chapter_begins,yes,,Beginning of the PDF chapter
+outputs/chapter_differences,3,word_chapter_begins,yes,,Beginning of the Word chapter
+outputs/chapter_differences,4,chinese_characters_between,yes,,Chinese characters between the two beginnings
+outputs/chapter_differences,5,text_between_belongs_to,yes,,"Chapter of the text in between, in each copy"
+outputs/chapter_differences,6,scene_kept,yes,,Scene of that text; follows the Word files
+outputs/chapter_differences,7,scene_if_pdf_chapters_were_used,yes,,Scene it would have by PDF chapters
+outputs/chapter_differences,8,effect_on_scene,yes,,Whether the choice changes the scene
+outputs/sample_passage_links,1,sample_passage_id,yes,,ID of the sample passage; unchanged
+outputs/sample_passage_links,2,source_id,yes,,ID of the exact source
+outputs/sample_passage_links,3,relative_path,yes,,Path below data/originals
+outputs/sample_passage_links,4,start_offset,yes,,"First position in the normalised text, counted from 0"
+outputs/sample_passage_links,5,end_offset,yes,,Position after the last character
+outputs/sample_passage_links,6,paragraph_ids,yes,,Permanent IDs of the paragraphs
+outputs/sample_passage_links,7,sentence_ids,yes,,Permanent IDs of the sentences
+outputs/sample_passage_links,8,sentences,yes,,Number of sentences
+outputs/sample_passage_links,9,correspondence,yes,,How the sample passage lies on the sentences
+outputs/sample_passage_links,10,reason,yes,,Reason given for the decision
+outputs/sample_passage_links,11,basis,yes,,Basis of the entry
+outputs/expression_and_span_links,1,record_type,yes,,Kind of record
+outputs/expression_and_span_links,2,record_id,yes,,ID of the existing record
+outputs/expression_and_span_links,3,sample_passage_id,yes,,ID of the sample passage; unchanged
+outputs/expression_and_span_links,4,source_id,yes,,ID of the exact source
+outputs/expression_and_span_links,5,text,yes,,Text of the record
+outputs/expression_and_span_links,6,start_offset,yes,,"First position in the normalised text, counted from 0"
+outputs/expression_and_span_links,7,end_offset,yes,,Position after the last character
+outputs/expression_and_span_links,8,sentence_ids,yes,,Permanent IDs of the sentences
+outputs/marking_links,1,marking_id,yes,,ID of the original marking
+outputs/marking_links,2,source_file,yes,,File that holds the mark
+outputs/marking_links,3,location,yes,,Page or paragraph in the marked file
+outputs/marking_links,4,sentence_ids,yes,,Permanent IDs of the sentences
+outputs/marking_links,5,reason,yes,,Reason given for the decision
+outputs/name_variant_groups,1,group,yes,,Group
+outputs/name_variant_groups,2,occurrences,yes,,Number of places
+outputs/name_variant_places,1,position,yes,,Position in the normalised text
+outputs/name_variant_places,2,pdf_page,yes,,Page of the PDF
+outputs/name_variant_places,3,printed_page,yes,,Printed page
+outputs/name_variant_places,4,relation_to_word_text,yes,,What the Word text has at this place
+outputs/name_variant_places,5,context,yes,,Surrounding text
+outputs/other_name_forms,1,form,yes,,Form as written
+outputs/other_name_forms,2,position,yes,,Position in the normalised text
+outputs/other_name_forms,3,pdf_page,yes,,Page of the PDF
+outputs/other_name_forms,4,printed_page,yes,,Printed page
+outputs/other_name_forms,5,word_text_here,yes,,What the Word text has here
+outputs/other_name_forms,6,context,yes,,Surrounding text
+outputs/other_name_forms,7,treatment,yes,,How the case is treated
+outputs/source_exclusions,1,source_id,yes,,ID of the exact source
+outputs/source_exclusions,2,relative_path,yes,,Path below data/originals
+outputs/source_exclusions,3,kind,yes,,Kind of record or problem
+outputs/source_exclusions,4,unit,yes,,Unit or place that is counted
+outputs/source_exclusions,5,raw_start,no,,Page or paragraph and position of the first raw character
+outputs/source_exclusions,6,characters,yes,,"Number of characters, or the character itself"
+outputs/source_exclusions,7,chinese_characters,yes,,Chinese characters without punctuation
+outputs/source_exclusions,8,text_begins,yes,,First words
+outputs/source_exclusions,9,text_ends,yes,,Last words
+outputs/source_exclusions,10,reason,yes,,Reason given for the decision
+outputs/chinese_characters,1,source_id,yes,,ID of the exact source
+outputs/chinese_characters,2,form,yes,,Form as written
+outputs/chinese_characters,3,normalised_form,yes,,Form under which it is counted
+outputs/chinese_characters,4,raw_count,yes,,Occurrences in the text as it stands
+outputs/chinese_characters,5,normalised_count,yes,,Occurrences after the listed variants are applied; 0 when counted under another form
+outputs/chinese_characters,6,unit,yes,,Unit or place that is counted
+outputs/chinese_characters,7,raw_denominator,yes,,"Size of the source in the unit, from the text as it stands"
+outputs/chinese_characters,8,raw_rate_per_10000,yes,,"Raw count per 10,000 units of the complete text of this source"
+outputs/chinese_characters,9,normalised_denominator,yes,,Size after the listed variants are applied
+outputs/chinese_characters,10,normalised_rate_per_10000,yes,,"Normalised count per 10,000 units"
+outputs/chinese_words,1,source_id,yes,,ID of the exact source
+outputs/chinese_words,2,form,yes,,Form as written
+outputs/chinese_words,3,normalised_form,yes,,Form under which it is counted
+outputs/chinese_words,4,raw_count,yes,,Occurrences in the text as it stands
+outputs/chinese_words,5,normalised_count,yes,,Occurrences after the listed variants are applied; 0 when counted under another form
+outputs/chinese_words,6,unit,yes,,Unit or place that is counted
+outputs/chinese_words,7,raw_denominator,yes,,"Size of the source in the unit, from the text as it stands"
+outputs/chinese_words,8,raw_rate_per_10000,yes,,"Raw count per 10,000 units of the complete text of this source"
+outputs/chinese_words,9,normalised_denominator,yes,,Size after the listed variants are applied
+outputs/chinese_words,10,normalised_rate_per_10000,yes,,"Normalised count per 10,000 units"
+outputs/english_words,1,source_id,yes,,ID of the exact source
+outputs/english_words,2,normalised_form,yes,,Form under which it is counted
+outputs/english_words,3,surface_forms,yes,,Written forms with their counts
+outputs/english_words,4,count,yes,,Occurrences
+outputs/english_words,5,unit,yes,,Unit or place that is counted
+outputs/english_words,6,denominator,yes,,Size the rate is divided by
+outputs/english_words,7,rate_per_10000,yes,,"Count per 10,000 English words of the complete text"
+outputs/keywords_zh_per_characters,1,keyword_id,yes,,ID in the existing dictionary
+outputs/keywords_zh_per_characters,2,group,yes,,Group
+outputs/keywords_zh_per_characters,3,source_id,yes,,ID of the exact source
+outputs/keywords_zh_per_characters,4,source_version,yes,,"Work, text group and edition"
+outputs/keywords_zh_per_characters,5,original_form,yes,,Form in the dictionary
+outputs/keywords_zh_per_characters,6,normalised_form,yes,,Form under which it is counted
+outputs/keywords_zh_per_characters,7,raw_count,yes,,Occurrences in the text as it stands
+outputs/keywords_zh_per_characters,8,normalised_count,yes,,Occurrences after the listed variants are applied; 0 when counted under another form
+outputs/keywords_zh_per_characters,9,unit,yes,,Unit or place that is counted
+outputs/keywords_zh_per_characters,10,raw_denominator,yes,,"Size of the source in the unit, from the text as it stands"
+outputs/keywords_zh_per_characters,11,raw_rate_per_10000,yes,,"Raw count per 10,000 units of the complete text of this source"
+outputs/keywords_zh_per_characters,12,normalised_denominator,yes,,Size after the listed variants are applied
+outputs/keywords_zh_per_characters,13,normalised_rate_per_10000,yes,,"Normalised count per 10,000 units"
+outputs/keywords_zh_per_characters,14,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/keywords_zh_per_characters,15,occurrence_positions,yes,,Positions in the source text
+outputs/keywords_zh_per_characters,16,run_id,yes,,ID of the run
+outputs/keywords_zh_per_words,1,keyword_id,yes,,ID in the existing dictionary
+outputs/keywords_zh_per_words,2,group,yes,,Group
+outputs/keywords_zh_per_words,3,source_id,yes,,ID of the exact source
+outputs/keywords_zh_per_words,4,source_version,yes,,"Work, text group and edition"
+outputs/keywords_zh_per_words,5,original_form,yes,,Form in the dictionary
+outputs/keywords_zh_per_words,6,normalised_form,yes,,Form under which it is counted
+outputs/keywords_zh_per_words,7,raw_count,yes,,Occurrences in the text as it stands
+outputs/keywords_zh_per_words,8,normalised_count,yes,,Occurrences after the listed variants are applied; 0 when counted under another form
+outputs/keywords_zh_per_words,9,unit,yes,,Unit or place that is counted
+outputs/keywords_zh_per_words,10,raw_denominator,yes,,"Size of the source in the unit, from the text as it stands"
+outputs/keywords_zh_per_words,11,raw_rate_per_10000,yes,,"Raw count per 10,000 units of the complete text of this source"
+outputs/keywords_zh_per_words,12,normalised_denominator,yes,,Size after the listed variants are applied
+outputs/keywords_zh_per_words,13,normalised_rate_per_10000,yes,,"Normalised count per 10,000 units"
+outputs/keywords_zh_per_words,14,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/keywords_zh_per_words,15,occurrence_positions,yes,,Positions in the source text
+outputs/keywords_zh_per_words,16,run_id,yes,,ID of the run
+outputs/keywords_en_per_words,1,keyword_id,yes,,ID in the existing dictionary
+outputs/keywords_en_per_words,2,group,yes,,Group
+outputs/keywords_en_per_words,3,source_id,yes,,ID of the exact source
+outputs/keywords_en_per_words,4,source_version,yes,,"Work, text group and edition"
+outputs/keywords_en_per_words,5,original_form,yes,,Form in the dictionary
+outputs/keywords_en_per_words,6,normalised_form,yes,,Form under which it is counted
+outputs/keywords_en_per_words,7,raw_count,yes,,Occurrences in the text as it stands
+outputs/keywords_en_per_words,8,normalised_count,yes,,Occurrences after the listed variants are applied; 0 when counted under another form
+outputs/keywords_en_per_words,9,unit,yes,,Unit or place that is counted
+outputs/keywords_en_per_words,10,raw_denominator,yes,,"Size of the source in the unit, from the text as it stands"
+outputs/keywords_en_per_words,11,raw_rate_per_10000,yes,,"Raw count per 10,000 units of the complete text of this source"
+outputs/keywords_en_per_words,12,normalised_denominator,yes,,Size after the listed variants are applied
+outputs/keywords_en_per_words,13,normalised_rate_per_10000,yes,,"Normalised count per 10,000 units"
+outputs/keywords_en_per_words,14,denominator_type,yes,,Whether the denominator is selected passages or a complete text
+outputs/keywords_en_per_words,15,occurrence_positions,yes,,Positions in the source text
+outputs/keywords_en_per_words,16,run_id,yes,,ID of the run
+outputs/corpus_totals,1,view,yes,,"Source, unique text or edition"
+outputs/corpus_totals,2,name,yes,,Name
+outputs/corpus_totals,3,members,yes,,Sources included
+outputs/corpus_totals,4,unit,yes,,Unit or place that is counted
+outputs/corpus_totals,5,size,yes,,Size in the unit named
+outputs/corpus_totals,6,note,yes,,Free note
+outputs/variant_rules,1,rule_id,yes,,ID of the rule
+outputs/variant_rules,2,raw_form,yes,,Form in the text
+outputs/variant_rules,3,normalised_form,yes,,Form under which it is counted
+outputs/variant_rules,4,sources,yes,,Sources where the rule applies
+outputs/variant_rules,5,kind,yes,,Kind of record or problem
+outputs/variant_rules,6,cause,yes,,"Cause, or unresolved"
+outputs/variant_rules,7,approved,yes,,Approval
+outputs/variant_rules,8,effect,yes,,Effect
+outputs/variant_places,1,rule_id,yes,,ID of the rule
+outputs/variant_places,2,source_id,yes,,ID of the exact source
+outputs/variant_places,3,passage_id,yes,,ID of the passage
+outputs/variant_places,4,position,yes,,Position in the normalised text
+outputs/variant_places,5,page_reference,yes,,"Page in the source file, where available"
+outputs/variant_places,6,raw_form,yes,,Form in the text
+outputs/variant_places,7,normalised_form,yes,,Form under which it is counted
+outputs/variant_places,8,raw_words,yes,,Words as segmented from the raw text
+outputs/variant_places,9,normalised_words,yes,,Words as segmented after normalisation
+outputs/variant_places,10,context,yes,,Surrounding text
+outputs/variant_places,11,cause,yes,,"Cause, or unresolved"
+outputs/variant_effects,1,source_id,yes,,ID of the exact source
+outputs/variant_effects,2,unit,yes,,Unit or place that is counted
+outputs/variant_effects,3,form,yes,,Form as written
+outputs/variant_effects,4,normalised_form,yes,,Form under which it is counted
+outputs/variant_effects,5,raw_count,yes,,Occurrences in the text as it stands
+outputs/variant_effects,6,normalised_count,yes,,Occurrences after the listed variants are applied; 0 when counted under another form
+outputs/variant_effects,7,difference,yes,,Neutral label of the difference between A and B
+outputs/variant_effects,8,raw_denominator,yes,,"Size of the source in the unit, from the text as it stands"
+outputs/variant_effects,9,normalised_denominator,yes,,Size after the listed variants are applied
+outputs/signs_not_counted,1,source_id,yes,,ID of the exact source
+outputs/signs_not_counted,2,kind,yes,,Kind of record or problem
+outputs/signs_not_counted,3,occurrences,yes,,Number of places
+outputs/signs_not_counted,4,most_frequent,yes,,Most frequent signs
+outputs/signs_not_counted,5,treatment,yes,,How the case is treated
+outputs/english_forms_and_damage,1,kind,yes,,Kind of record or problem
+outputs/english_forms_and_damage,2,occurrences,yes,,Number of places
+outputs/english_forms_and_damage,3,different_forms,yes,,Number of different forms
+outputs/english_forms_and_damage,4,examples,yes,,Examples with counts
+outputs/english_forms_and_damage,5,treatment,yes,,How the case is treated
+outputs/dissertation_evidence_register,1,evidence_id,yes,,ID of the evidence
+outputs/dissertation_evidence_register,2,example_numbers,yes,,Examples the wording is about
+outputs/dissertation_evidence_register,3,scope,yes,,"One example, a group or a whole chapter"
+outputs/dissertation_evidence_register,4,kind,yes,,"Quotation, introduction, observation, interpretation or framework; in review lists the kind"
+outputs/dissertation_evidence_register,5,part,no,,"Part of the example: a, b or c"
+outputs/dissertation_evidence_register,6,printed_pages,yes,,Printed page of the dissertation
+outputs/dissertation_evidence_register,7,pdf_pages,yes,,Page of the PDF
+outputs/dissertation_evidence_register,8,section,yes,,Section of the dissertation
+outputs/dissertation_evidence_register,9,wording,yes,,"Exact wording, line breaks joined"
+outputs/dissertation_evidence_register,10,language,yes,,zh or en
+outputs/dissertation_evidence_register,11,literary_source,no,,Literary work quoted
+outputs/dissertation_evidence_register,12,cited_as,no,,Reference as printed
+outputs/dissertation_evidence_register,13,cited_edition,no,,Edition named in the references
+outputs/dissertation_evidence_register,14,edition_status,no,,Whether the edition is available
+outputs/dissertation_evidence_register,15,framework,no,,Theory named
+outputs/dissertation_evidence_register,16,note,no,,Note
+outputs/dissertation_examples,1,example_id,yes,,ID of the example
+outputs/dissertation_examples,2,example_number,yes,,Number in the dissertation
+outputs/dissertation_examples,3,section,yes,,Section of the dissertation
+outputs/dissertation_examples,4,dissertation_pages,yes,,Printed pages with the example and what is said about it
+outputs/dissertation_examples,5,quotation_pages,yes,,Printed page of the quotation
+outputs/dissertation_examples,6,quoted_zh,yes,,Chinese text as the dissertation prints it
+outputs/dissertation_examples,7,quoted_en,no,,English text as the dissertation prints it
+outputs/dissertation_examples,8,literary_source,yes,,Literary work quoted
+outputs/dissertation_examples,9,cited_as,yes,,Reference as printed
+outputs/dissertation_examples,10,cited_edition,yes,,Edition named in the references
+outputs/dissertation_examples,11,explicit_observation,yes,,What the dissertation says about the wording or the added text
+outputs/dissertation_examples,12,observation_about,yes,,"Wording of the translation, or added plot or text"
+outputs/dissertation_examples,13,observation_status,yes,,Whether the observation is explicit
+outputs/dissertation_examples,14,explicit_interpretation,yes,,What the dissertation concludes
+outputs/dissertation_examples,15,interpretation_status,yes,,Whether the interpretation is explicit
+outputs/dissertation_examples,16,framework_named_here,yes,,Theory named with the example
+outputs/dissertation_examples,17,chapter_framework,yes,,Theory of the chapter
+outputs/dissertation_examples,18,evidence_location,yes,,"IDs of the evidence, or references"
+outputs/dissertation_examples,19,reconstruction_status,yes,dissertation_explicit; quoted_not_analysed; reconstruction_candidate; not_discussed; unresolved,Status of the reconstruction
+outputs/dissertation_examples,20,status_reason,yes,,Reason for the status
+outputs/dissertation_examples,21,open_points,yes,,Open points
+outputs/example_records_proposed,1,example_record_id,yes,,ID of the record
+outputs/example_records_proposed,2,example_number,yes,,Number in the dissertation
+outputs/example_records_proposed,3,sequence,yes,,Order of the records of one example
+outputs/example_records_proposed,4,dissertation_page,yes,,Printed page
+outputs/example_records_proposed,5,quoted_zh,yes,,Chinese text as the dissertation prints it
+outputs/example_records_proposed,6,quoted_en,no,,English text as the dissertation prints it
+outputs/example_records_proposed,7,explicit_observation,yes,,What the dissertation says about the wording or the added text
+outputs/example_records_proposed,8,explicit_interpretation,yes,,What the dissertation concludes
+outputs/example_records_proposed,9,theoretical_framework,yes,,Theory named here and in the chapter
+outputs/example_records_proposed,10,evidence_location,yes,,"IDs of the evidence, or references"
+outputs/example_records_proposed,11,reconstruction_status,yes,dissertation_explicit; quoted_not_analysed; reconstruction_candidate; not_discussed; unresolved,Status of the reconstruction
+outputs/example_records_proposed,12,addition_id,yes,,"ID in the additions log, given when the record is added"
+outputs/example_records_proposed,13,supersedes,no,,Earlier record it replaces
+outputs/example_summary,1,question,yes,,Question
+outputs/example_summary,2,answer,yes,,Answer
+outputs/example_summary,3,examples,yes,,"Number of examples, or their numbers"
+outputs/example_summary,4,numbers,yes,,Numbers of the examples
+outputs/unresolved_dissertation_examples,1,issue_id,yes,,ID of the point
+outputs/unresolved_dissertation_examples,2,example_id,yes,,ID of the example
+outputs/unresolved_dissertation_examples,3,level,yes,,How far the point reaches
+outputs/unresolved_dissertation_examples,4,printed_pages,yes,,Printed page of the dissertation
+outputs/unresolved_dissertation_examples,5,field,yes,,Field concerned
+outputs/unresolved_dissertation_examples,6,issue,yes,,What is open
+outputs/unresolved_dissertation_examples,7,question_for_author,yes,,Question for the author
+outputs/proposed_search_terms,1,term_id,yes,,ID of the proposed term
+outputs/proposed_search_terms,2,term,yes,,Proposed term
+outputs/proposed_search_terms,3,language,yes,,zh or en
+outputs/proposed_search_terms,4,category_code,yes,,Possible category; not a metaphor type
+outputs/proposed_search_terms,5,category,yes,,Name of the category
+outputs/proposed_search_terms,6,evidence_class,yes,explicitly_discussed; quoted_not_analysed; new_proposal,"Discussed, quoted only, or new"
+outputs/proposed_search_terms,7,keyword_status,yes,existing_keyword; new_candidate,Existing keyword or new candidate
+outputs/proposed_search_terms,8,lexicon_id,yes,,ID in the present dictionary
+outputs/proposed_search_terms,9,dissertation_page,yes,,Printed page
+outputs/proposed_search_terms,10,supporting_quotation,yes,,Exact wording of the dissertation
+outputs/proposed_search_terms,11,term_stands_in_support,yes,,Whether the form itself is in the supporting wording
+outputs/proposed_search_terms,12,term_in_dissertation,yes,,Where the form stands in the dissertation
+outputs/proposed_search_terms,13,source_version,yes,,Literary source of the quotation with the term
+outputs/proposed_search_terms,14,examples,yes,,"Number of examples, or their numbers"
+outputs/proposed_search_terms,15,reason,yes,,Reason for inclusion
+outputs/proposed_search_terms,16,proposed_variants,yes,,Forms that could be searched as well
+outputs/proposed_search_terms,17,unresolved_issues,yes,,Open points
+outputs/proposed_search_terms,18,approval,yes,,State of approval
+outputs/search_dictionary_evidence,1,term_id,yes,,ID of the proposed term
+outputs/search_dictionary_evidence,2,term,yes,,Proposed term
+outputs/search_dictionary_evidence,3,language,yes,,zh or en
+outputs/search_dictionary_evidence,4,category_code,yes,,Possible category; not a metaphor type
+outputs/search_dictionary_evidence,5,evidence_class,yes,explicitly_discussed; quoted_not_analysed; new_proposal,"Discussed, quoted only, or new"
+outputs/search_dictionary_evidence,6,dissertation_page,yes,,Printed page
+outputs/search_dictionary_evidence,7,pdf_page,yes,,Page of the PDF
+outputs/search_dictionary_evidence,8,supporting_quotation,yes,,Exact wording of the dissertation
+outputs/search_dictionary_evidence,9,term_stands_in_support,yes,,Whether the form itself is in the supporting wording
+outputs/search_dictionary_evidence,10,examples,yes,,"Number of examples, or their numbers"
+outputs/search_dictionary_evidence,11,source_version,yes,,Literary source of the quotation with the term
+outputs/dictionary_summary,1,category_code,yes,,Possible category; not a metaphor type
+outputs/dictionary_summary,2,category,yes,,Name of the category
+outputs/dictionary_summary,3,language,yes,,zh or en
+outputs/dictionary_summary,4,terms,yes,,Number of terms
+outputs/dictionary_summary,5,explicitly_discussed,yes,,Terms discussed
+outputs/dictionary_summary,6,quoted_not_analysed,yes,,Terms quoted only
+outputs/dictionary_summary,7,new_proposal,yes,,New terms
+outputs/dictionary_summary,8,existing_keywords,yes,,Terms already in the dictionary
+outputs/dictionary_summary,9,new_candidates,yes,,New terms
+outputs/terms_not_proposed,1,form,yes,,Form
+outputs/terms_not_proposed,2,nearest_category,yes,,Nearest category
+outputs/terms_not_proposed,3,place_in_dissertation,yes,,Place in the dissertation
+outputs/terms_not_proposed,4,reason_not_proposed,yes,,Why it is not proposed
+outputs/quotations_in_files,1,track,yes,,Research track
+outputs/quotations_in_files,2,example_number,yes,,Number in the dissertation
+outputs/quotations_in_files,3,part,yes,,"Part of the example: a, b or c"
+outputs/quotations_in_files,4,source_id,yes,,ID of the exact source
+outputs/quotations_in_files,5,pieces,yes,,Pieces of the quotation between omission marks
+outputs/quotations_in_files,6,pieces_found_letter_for_letter,yes,,Pieces found with the same letters
+outputs/quotations_in_files,7,result,yes,,Result
+outputs/quotations_in_files,8,differences,yes,,Differences: quotation / file
+outputs/quotations_in_files,9,sentence_ids,yes,,Permanent IDs of the sentences
+outputs/quotations_in_files,10,note,yes,,Note
+outputs/name_variant_review,1,review_id,yes,,ID in the review list
+outputs/name_variant_review,2,original_form,yes,,Form in the text layer
+outputs/name_variant_review,3,pdf_page,yes,,Page of the PDF
+outputs/name_variant_review,4,printed_page,yes,,Printed page
+outputs/name_variant_review,5,character_offset,yes,,Position in the normalised text
+outputs/name_variant_review,6,context,yes,,Surrounding text
+outputs/name_variant_review,7,word_text_at_this_place,yes,,Text of the Word files here
+outputs/name_variant_review,8,word_text_has_yindi,yes,,Whether the Word text has 银娣 here
+outputs/name_variant_review,9,page_image_shows,yes,,What the printed page shows
+outputs/name_variant_review,10,proposed_interpretation,yes,,Proposed reading
+outputs/name_variant_review,11,evidence_status,yes,,State of the evidence
+outputs/name_variant_review,12,evidence_basis,yes,,Basis of the evidence
+outputs/name_variant_review,13,effect_on_text,yes,,Effect on the text
+outputs/english_variant_review,1,review_id,yes,,ID in the review list
+outputs/english_variant_review,2,original_form,yes,,Form in the text layer
+outputs/english_variant_review,3,candidate_form,yes,,Form it may stand for
+outputs/english_variant_review,4,page_reference,yes,,Page in the source file
+outputs/english_variant_review,5,character_offset,yes,,Position in the normalised text
+outputs/english_variant_review,6,passage_id,yes,,ID of the sentence
+outputs/english_variant_review,7,context,yes,,Surrounding text
+outputs/english_variant_review,8,evidence_status,yes,,State of the evidence
+outputs/english_variant_review,9,evidence_basis,yes,,Basis of the evidence
+outputs/english_variant_review,10,effect_on_text,yes,,Effect on the text
+outputs/english_variant_counts,1,form,yes,,Form
+outputs/english_variant_counts,2,raw_count,yes,,Occurrences in the text as it stands
+outputs/english_variant_counts,3,count_if_candidates_were_accepted,yes,,Preview only; not applied
+outputs/english_variant_counts,4,status,yes,,State
+outputs/track_a_import_report,1,file,yes,,File name in Track A
+outputs/track_a_import_report,2,rows_now,yes,,Rows after the import
+outputs/track_a_import_report,3,sha256_before,yes,,Fingerprint recorded in RUN-C004
+outputs/track_a_import_report,4,sha256_after,yes,,Fingerprint after the import
+outputs/track_a_import_report,5,result,yes,,What changed
+outputs/track_a_new_records,1,example_record_id,yes,,ID of the new record
+outputs/track_a_new_records,2,example_number,yes,,Number in the dissertation
+outputs/track_a_new_records,3,reconstruction_status,yes,,Status of the whole example
+outputs/track_a_new_records,4,dissertation_page,yes,,Printed pages
+outputs/track_a_new_records,5,addition_id,yes,,Entry in the additions log
+outputs/track_a_new_records,6,same_as_approved_proposal,yes,,Field by field comparison with RUN-C004
+outputs/track_a_new_records,7,note_added,yes,,A marked note stands in evidence_location
+outputs/single_word_evidence,1,example_number,yes,,Number in the dissertation
+outputs/single_word_evidence,2,element,yes,,Word or image
+outputs/single_word_evidence,3,language,yes,,"zh, en or both"
+outputs/single_word_evidence,4,analysis_level,yes,expression; passage; not analysed,"Whether the dissertation speaks about the element itself, only about the passage or group, or not at all"
+outputs/single_word_evidence,5,evidence_level,yes,,Kind of evidence for this element
+outputs/single_word_evidence,6,scope,yes,,This example or a group
+outputs/single_word_evidence,7,printed_page,yes,,Page of the wording
+outputs/single_word_evidence,8,wording,yes,,Exact wording of the dissertation or its quotation
+outputs/single_word_evidence,9,note,yes,,Limits
+outputs/single_word_evidence,10,basis,yes,,"Read one by one, or taken from a dictionary entry"
+outputs/search_dictionary_for_decision,1,term_id,yes,,Same ID as in RUN-C004
+outputs/search_dictionary_for_decision,2,term,yes,,Proposed term
+outputs/search_dictionary_for_decision,3,language,yes,,zh or en
+outputs/search_dictionary_for_decision,4,category_code,yes,,Possible category; not a metaphor type
+outputs/search_dictionary_for_decision,5,category,yes,,Name of the category
+outputs/search_dictionary_for_decision,6,evidence_class,yes,direct_lexical_evidence; indirect_conceptual_evidence; quoted_not_analysed; new_computational_candidate,Four classes; see the workbook
+outputs/search_dictionary_for_decision,7,evidence_caution,yes,,Why the evidence is weaker than its class suggests
+outputs/search_dictionary_for_decision,8,keyword_status,yes,,Existing keyword or new candidate
+outputs/search_dictionary_for_decision,9,lexicon_id,yes,,ID of the existing keyword
+outputs/search_dictionary_for_decision,10,dissertation_page,yes,,Page of the support
+outputs/search_dictionary_for_decision,11,supporting_quotation,yes,,Exact wording
+outputs/search_dictionary_for_decision,12,term_in_dissertation,yes,,Where the term occurs
+outputs/search_dictionary_for_decision,13,source_version,yes,,Quoted text and edition
+outputs/search_dictionary_for_decision,14,examples,yes,,Examples
+outputs/search_dictionary_for_decision,15,reason,yes,,Why it is proposed
+outputs/search_dictionary_for_decision,16,proposed_variants,yes,,Other forms
+outputs/search_dictionary_for_decision,17,unresolved_issues,yes,,Open points
+outputs/search_dictionary_for_decision,18,active_in_search,yes,no,no until the author decides
+outputs/dictionary_by_category,1,category_code,yes,,Category
+outputs/dictionary_by_category,2,category,yes,,Name
+outputs/dictionary_by_category,3,entries,yes,,Entries
+outputs/dictionary_by_category,4,zh,yes,,Chinese entries
+outputs/dictionary_by_category,5,en,yes,,English entries
+outputs/dictionary_by_category,6,direct_lexical_evidence,yes,,Entries of this class
+outputs/dictionary_by_category,7,indirect_conceptual_evidence,yes,,Entries of this class
+outputs/dictionary_by_category,8,quoted_not_analysed,yes,,Entries of this class
+outputs/dictionary_by_category,9,new_computational_candidate,yes,,Entries of this class
+outputs/madness_evidence,1,note_id,yes,,ID
+outputs/madness_evidence,2,printed_page,yes,,Page
+outputs/madness_evidence,3,kind,yes,,Kind of passage
+outputs/madness_evidence,4,evidence_group,yes,,Main evidence or other mention
+outputs/madness_evidence,5,wording,yes,,Exact wording
+outputs/madness_evidence,6,note,yes,,Limits
+outputs/name_variant_normalisation,1,rule_id,yes,,Search rule
+outputs/name_variant_normalisation,2,source_id,yes,,File
+outputs/name_variant_normalisation,3,original_form,yes,,Form in the file
+outputs/name_variant_normalisation,4,search_form,yes,,Form used for search
+outputs/name_variant_normalisation,5,page_reference,yes,,Page of the file
+outputs/name_variant_normalisation,6,character_position,yes,,Position in the text
+outputs/name_variant_normalisation,7,passage_id,yes,,Passage
+outputs/name_variant_normalisation,8,context,yes,,Surrounding text
+outputs/name_variant_normalisation,9,status,yes,confirmed_search_variant; approved_search_variant,State of the variant
+outputs/name_variant_normalisation,10,evidence_basis,yes,,What was checked
+outputs/name_variant_normalisation,11,word_text,yes,,Whether the Word files have the place
+outputs/name_variant_normalisation,12,review_id,yes,,ID in the review of RUN-C004
+outputs/name_variant_normalisation,13,change_to_the_text,yes,none,Always none
+outputs/name_variant_effect,1,source_id,yes,,File
+outputs/name_variant_effect,2,unit,yes,,Unit of counting
+outputs/name_variant_effect,3,form,yes,,Form
+outputs/name_variant_effect,4,raw_count,yes,,Raw count
+outputs/name_variant_effect,5,normalised_in_RUN_C003,yes,,Normalised count before the approval
+outputs/name_variant_effect,6,normalised_now,yes,,Normalised count with the approved rules
+outputs/name_variant_effect,7,normalised_denominator_now,yes,,Size of the text after normalisation
+outputs/raw_matches,1,match_id,yes,,ID of the match in this run
+outputs/raw_matches,2,run_id,yes,,Run
+outputs/raw_matches,3,match_status,yes,raw_match,Always raw_match
+outputs/raw_matches,4,source_id,yes,,File record; the six records stay separate
+outputs/raw_matches,5,source_version,yes,,"Work, text and edition"
+outputs/raw_matches,6,source_fingerprint,yes,,SHA-256 of the original file
+outputs/raw_matches,7,term_id,yes,,First entry that lists the form
+outputs/raw_matches,8,shared_with_term_ids,yes,,Other entries with the same words; the match counts once
+outputs/raw_matches,9,term,yes,,Term of the entry
+outputs/raw_matches,10,language,yes,,zh or en
+outputs/raw_matches,11,listed_form,yes,,Form in Dictionary V1
+outputs/raw_matches,12,form_role,yes,,"Approved form, approved addition or form listed separately"
+outputs/raw_matches,13,surface_form,yes,,Exact wording in the text
+outputs/raw_matches,14,normalised_form,yes,,"Searched form if it differs, otherwise same"
+outputs/raw_matches,15,possible_category,yes,,Category or old keyword group of the entry; not a classification of the match
+outputs/raw_matches,16,category_level,yes,,How the category is meant
+outputs/raw_matches,17,evidence_class,yes,,Evidence class of the searched form
+outputs/raw_matches,18,reporting_group,yes,dissertation_derived; quoted_only; legacy_keyword,Group for separate reporting
+outputs/raw_matches,19,keyword_status,yes,,Status in the approved workbook
+outputs/raw_matches,20,paragraph_id,yes,,Paragraph of RUN-C002
+outputs/raw_matches,21,sentence_id,yes,,Sentence of RUN-C002
+outputs/raw_matches,22,start_offset,yes,,First character in the extracted text; for YN-DOCX in the chapter
+outputs/raw_matches,23,end_offset,yes,,Position after the last character
+outputs/raw_matches,24,position,yes,,As in Stage 5C; chapter first for YN-DOCX
+outputs/raw_matches,25,raw_sentence_start,yes,,Page or chapter and position of the sentence in the raw extraction
+outputs/raw_matches,26,page_reference,yes,,Page of the file
+outputs/raw_matches,27,chapter_reference,yes,,Chapter
+outputs/raw_matches,28,research_scene,yes,,Research scene
+outputs/raw_matches,29,context_before,no,,Short context
+outputs/raw_matches,30,context_after,no,,Short context
+outputs/raw_matches,31,matching_rules,yes,,Rules R-01 to R-12 that applied
+outputs/raw_matches,32,overlap_status,yes,independent; contained; partial_overlap,"independent, contained or partial_overlap"
+outputs/raw_matches,33,contained_in,yes,,Longer match or listed compound
+outputs/raw_matches,34,word_segmentation,yes,,Extra information; not used for matching
+outputs/raw_matches,35,segmented_words,yes,,Words that touch the match
+outputs/raw_matches,36,false_positive_risk,yes,,Risk of the entry from the audit
+outputs/term_frequency_by_source,1,source_id,yes,,File record; the six records stay separate
+outputs/term_frequency_by_source,2,term_id,yes,,Dictionary entry
+outputs/term_frequency_by_source,3,term,yes,,Term of the entry
+outputs/term_frequency_by_source,4,language,yes,,zh or en
+outputs/term_frequency_by_source,5,possible_category,yes,,Of the entry
+outputs/term_frequency_by_source,6,reporting_group,yes,,Group for separate reporting
+outputs/term_frequency_by_source,7,searched,yes,,no if the entry is limited to other sources
+outputs/term_frequency_by_source,8,raw_matches,yes,,All matches
+outputs/term_frequency_by_source,9,independent_matches,yes,,Without contained matches
+outputs/term_frequency_by_source,10,contained_matches,yes,,Inside a longer form or a listed compound
+outputs/term_frequency_by_source,11,independent_approved_forms,yes,,Independent matches of approved forms
+outputs/term_frequency_by_source,12,independent_additions,yes,,Independent matches of added forms
+outputs/term_frequency_by_source,13,independent_separate_forms,yes,,Independent matches of forms listed separately
+outputs/term_frequency_by_source,14,shared_with,yes,,Entries with the same matches; do not add them
+outputs/term_frequency_by_source,15,denominator,yes,,Size of the text
+outputs/term_frequency_by_source,16,denominator_unit,yes,,Chinese characters or English words
+outputs/term_frequency_by_source,17,independent_per_10000,yes,,Rate for this unit only
+outputs/term_frequency_by_version,1,text_group,yes,,One distinct text
+outputs/term_frequency_by_version,2,source_ids,yes,,File records with this text
+outputs/term_frequency_by_version,3,term_id,yes,,Dictionary entry
+outputs/term_frequency_by_version,4,term,yes,,Term of the entry
+outputs/term_frequency_by_version,5,language,yes,,zh or en
+outputs/term_frequency_by_version,6,possible_category,yes,,Of the entry
+outputs/term_frequency_by_version,7,reporting_group,yes,,Group for separate reporting
+outputs/term_frequency_by_version,8,searched,yes,,no if the entry is limited to other sources
+outputs/term_frequency_by_version,9,raw_matches,yes,,All matches
+outputs/term_frequency_by_version,10,independent_matches,yes,,Without contained matches
+outputs/term_frequency_by_version,11,contained_matches,yes,,Inside a longer form or a listed compound
+outputs/term_frequency_by_version,12,shared_with,yes,,Entries with the same matches; do not add them
+outputs/term_frequency_by_version,13,denominator,yes,,Size of the text
+outputs/term_frequency_by_version,14,denominator_unit,yes,,Chinese characters or English words
+outputs/term_frequency_by_version,15,independent_per_10000,yes,,Rate for this unit only
+outputs/overlap_review,1,match_id,yes,,Match
+outputs/overlap_review,2,source_id,yes,,File record; the six records stay separate
+outputs/overlap_review,3,sentence_id,yes,,Sentence
+outputs/overlap_review,4,term_id,yes,,Dictionary entry
+outputs/overlap_review,5,surface_form,yes,,Matched words
+outputs/overlap_review,6,overlap_status,yes,,contained or partial_overlap
+outputs/overlap_review,7,other_match_ids,yes,,The longer or neighbouring match
+outputs/overlap_review,8,other_term_ids,yes,,Its entries
+outputs/overlap_review,9,other_form,yes,,Its wording or the compound
+outputs/overlap_review,10,reason,yes,,Why it is listed
+outputs/overlap_review,11,counted,yes,,Whether it is an independent match
+outputs/normalisation_log,1,match_id,yes,,Match
+outputs/normalisation_log,2,source_id,yes,,File record; the six records stay separate
+outputs/normalisation_log,3,passage_id,yes,,Sentence
+outputs/normalisation_log,4,position,yes,,Position
+outputs/normalisation_log,5,original_form,yes,,As printed in the file
+outputs/normalisation_log,6,normalised_form,yes,,As searched
+outputs/normalisation_log,7,rule,yes,,Approved rule
+outputs/normalisation_log,8,change_to_the_text,yes,none,Always none
+outputs/false_positive_review_candidates,1,match_id,yes,,Match
+outputs/false_positive_review_candidates,2,source_id,yes,,File record; the six records stay separate
+outputs/false_positive_review_candidates,3,term_id,yes,,Dictionary entry
+outputs/false_positive_review_candidates,4,term,yes,,Term of the entry
+outputs/false_positive_review_candidates,5,surface_form,yes,,Matched words
+outputs/false_positive_review_candidates,6,sentence_id,yes,,Sentence
+outputs/false_positive_review_candidates,7,context_before,no,,Short context
+outputs/false_positive_review_candidates,8,context_after,no,,Short context
+outputs/false_positive_review_candidates,9,overlap_status,yes,,Overlap
+outputs/false_positive_review_candidates,10,word_segmentation,yes,,Extra information
+outputs/false_positive_review_candidates,11,reason_codes,yes,,Formal reasons to look first
+outputs/false_positive_review_candidates,12,look,yes,,"first, or later if medium risk is the only reason"
+outputs/false_positive_review_candidates,13,reviewer_decision,no,,Empty; for the author
+outputs/false_positive_review_candidates,14,reviewer_note,no,,Empty; for the author
+outputs/matches_by_group,1,reporting_group,yes,,Group
+outputs/matches_by_group,2,source_id,yes,,File record; the six records stay separate
+outputs/matches_by_group,3,raw_matches,yes,,All matches
+outputs/matches_by_group,4,independent_matches,yes,,Without contained matches
+outputs/matches_by_group,5,contained_matches,yes,,Contained
+outputs/matches_by_category,1,possible_category,yes,,Category of the entry
+outputs/matches_by_category,2,source_id,yes,,File record; the six records stay separate
+outputs/matches_by_category,3,raw_matches,yes,,All matches
+outputs/matches_by_category,4,independent_matches,yes,,Without contained matches
+outputs/matches_by_category,5,contained_matches,yes,,Contained
+outputs/source_processing_status,1,source_id,yes,,File record; the six records stay separate
+outputs/source_processing_status,2,files,yes,,Original files
+outputs/source_processing_status,3,text_group,yes,,Distinct text
+outputs/source_processing_status,4,counted_in_unique_texts,yes,,Whether the text counts once
+outputs/source_processing_status,5,status,yes,processed; SKIPPED,processed or SKIPPED
+outputs/source_processing_status,6,sentences,yes,,Sentences searched
+outputs/source_processing_status,7,raw_matches,yes,,All matches
+outputs/source_processing_status,8,independent_matches,yes,,Without contained matches
+outputs/source_processing_status,9,contained_matches,yes,,Contained
+outputs/source_processing_status,10,source_warning,yes,,Known defects
+outputs/match_details,1,match_id,yes,,Match
+outputs/match_details,2,source_id,yes,,File record
+outputs/match_details,3,term_id,yes,,Entry
+outputs/match_details,4,surface_form,yes,,Matched words
+outputs/match_details,5,complete_phrase,yes,,"For 笑道 with the word before it, such as 冷笑道"
+outputs/match_details,6,construction,yes,speech_reporting_verb; saying_verb_in_sentence; smile_only; not_applicable,Formal type for smile words
+outputs/match_details,7,possible_sense,yes,,Proposal from reading; not decided
+outputs/match_details,8,possible_sense_status,yes,,State of the proposal
+outputs/source_quality_issues,1,match_id,yes,,Match
+outputs/source_quality_issues,2,source_id,yes,,File record
+outputs/source_quality_issues,3,sentence_id,yes,,Sentence
+outputs/source_quality_issues,4,surface_form,yes,,Matched words
+outputs/source_quality_issues,5,match_readable,yes,yes; no,Whether the matched words are intact
+outputs/source_quality_issues,6,damage_signs,yes,,Signs that certainly stand for damage: □ * and unusable codes
+outputs/source_quality_issues,7,first_damage_after_match,yes,,Characters between the match and the next damage
+outputs/source_quality_issues,8,page_reference,yes,,Page of the file
+outputs/source_quality_issues,9,issue,yes,,Description
+outputs/source_quality_issues,10,action,yes,,The text is never changed
+outputs/excluded_matches,1,source_id,yes,,File record
+outputs/excluded_matches,2,sentence_id,yes,,Sentence
+outputs/excluded_matches,3,start_offset,yes,,Position
+outputs/excluded_matches,4,term_id,yes,,Entry
+outputs/excluded_matches,5,surface_form,yes,,Words
+outputs/excluded_matches,6,reason,yes,,Why the place is taken out
+outputs/excluded_matches,7,basis,yes,,Decision of the author
+outputs/excluded_matches,8,read_by,yes,,Who read the place
+outputs/excluded_matches,9,context_before,no,,Short context
+outputs/excluded_matches,10,context_after,no,,Short context
+outputs/run_differences,1,change,yes,added; removed; moved_to_other_entry; overlap_changed; entry_details_changed,Kind of change
+outputs/run_differences,2,match_id,yes,,Match; the same in both runs
+outputs/run_differences,3,source_id,yes,,File record
+outputs/run_differences,4,sentence_id,yes,,Sentence
+outputs/run_differences,5,start_offset,yes,,Position
+outputs/run_differences,6,end_offset,yes,,Position
+outputs/run_differences,7,surface_form,yes,,Matched words
+outputs/run_differences,8,context_before,no,,Short context
+outputs/run_differences,9,context_after,no,,Short context
+outputs/run_differences,10,old_term_id,yes,,Entries in the earlier run
+outputs/run_differences,11,new_term_id,yes,,Entries in this run
+outputs/run_differences,12,old_overlap,yes,,Overlap in the earlier run
+outputs/run_differences,13,new_overlap,yes,,Overlap in this run
+outputs/run_differences,14,contained_in,yes,,Longer form in this run
+outputs/run_differences,15,basis,yes,,Decision that explains the change
+outputs/difference_by_entry,1,source_id,yes,,File record
+outputs/difference_by_entry,2,term_id,yes,,Entry
+outputs/difference_by_entry,3,term,yes,,Term
+outputs/difference_by_entry,4,raw_before,yes,,Raw matches in the earlier run
+outputs/difference_by_entry,5,raw_now,yes,,Raw matches in this run
+outputs/difference_by_entry,6,independent_before,yes,,Independent matches in the earlier run
+outputs/difference_by_entry,7,independent_now,yes,,Independent matches in this run
+outputs/difference_by_entry,8,basis,yes,,Decisions for this entry
+outputs/match_types,1,match_id,yes,,Match
+outputs/match_types,2,source_id,yes,,File record
+outputs/match_types,3,term_id,yes,,Entry
+outputs/match_types,4,surface_form,yes,,Matched words
+outputs/match_types,5,match_type,yes,exact_independent; approved_compound; contained_in_longer_expression,Kind of match for 恨
+outputs/match_types,6,longer_expression,yes,,Longer words around the match
+outputs/match_types,7,counted,yes,yes; no,Whether the match counts as independent
+outputs/evidence_places,1,term_id,yes,,Entry
+outputs/evidence_places,2,place,yes,,Number of the place in the text
+outputs/evidence_places,3,source_id,yes,,File record
+outputs/evidence_places,4,sentence_id,yes,,Sentence
+outputs/evidence_places,5,start_offset,yes,,Position
+outputs/evidence_places,6,end_offset,yes,,Position
+outputs/evidence_places,7,page_reference,yes,,Page of the file
+outputs/evidence_places,8,match_id,yes,,Match; the same as in RUN-C006
+outputs/evidence_places,9,evidence_scope,yes,source_verified_in_registered_PDFs; extracted_text_only,What was checked
+outputs/evidence_places,10,edition_independently_verified,yes,false,Check against a printed edition
+outputs/evidence_places,11,checked,yes,,Who checked and how

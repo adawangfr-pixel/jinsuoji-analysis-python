@@ -1,0 +1,24 @@
+﻿file_id,source_id,relative_path,format,language,version,edition,research_role,analytical_text_id,use_in_stage4,sha256,access
+F-01,JSJ-PDF,金锁记 张爱玲.pdf,pdf,zh,JSJ,not_available,Working copy with original markings,AT-JSJ-1,text,a946759498a676f85acd002b181b65ecd66653c346cdf85ef2b4eb5a12f84285,read_only
+F-02,JSJ-RTF,金锁记 张爱玲.rtf,rtf,zh,JSJ,not_available,Text copy,AT-JSJ-1,text,0d5e653baca96da241343f65191cb6b5f0cf8b6eb6b402f412a78d1cb0c9f831,read_only
+F-03,JSJ-V2,张爱玲文集卷二 by 张爱玲 (z-lib.org).pdf,pdf,zh,JSJ,"Collected works, vol. 2",Additional reference source,AT-JSJ-2,text,875436af2e58934c06393f6f4219f6305ee7525c8c90e2bb3c0d8dba4a556446,read_only
+F-04,GC-PDF,The Golden Cangue.pdf,pdf,en,GC,not_available,English text with original markings,AT-GC-1,text,acacc997bcec3527f83b49df33969059e67b4f18e062d636cd313ef2d68a8a12,read_only
+F-05,YN-DOCX,怨女/场景一：结婚前【C1-C3】/第一章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第一章,text,27d9e018b13d680badc5d6c50b24569eeaecce3829d811342212a7f3a146e622,read_only
+F-06,YN-DOCX,怨女/场景一：结婚前【C1-C3】/第二章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第二章,text,3bf086f87fb5b632d9f8919a33fa2f3ef41c2e09285d4cc5e289b5ff44cc0fbf,read_only
+F-07,YN-DOCX,怨女/场景一：结婚前【C1-C3】/第三章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第三章,text,29893a98d43905d164ef1a397fc1753321d28c066bca45b84fb6de6b3e765257,read_only
+F-08,YN-DOCX,怨女/场景二：姑嫂聊天【C4-C5】/第四章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第四章,text,2d7fe48fc45f5e9009d77eba26fbd8a373a2184e618d587a8aabe9f46c12ff89,read_only
+F-09,YN-DOCX,怨女/场景二：姑嫂聊天【C4-C5】/第五章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第五章,text,40e55cfe9eabdd1db5d7776976062657884367b213592fe267cf6553a3986fe9,read_only
+F-10,YN-DOCX,怨女/场景三：玉佛寺调情【C6-C7】/第六章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第六章,text,7fdb1f0c57a1c26bb85561022b4b1f24d8e26bfa6a4c7acab091c48c1c641951,read_only
+F-11,YN-DOCX,怨女/场景三：玉佛寺调情【C6-C7】/第七章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第七章,text,6bd16460197cef849c09cf2801b0d26bdf5baa9ddb90781307fa64bbffd33d0d,read_only
+F-12,YN-DOCX,怨女/场景四：分家【C8-C9】/第八章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第八章,text,e795525448b1d5d8d0e278645e07410d8b220e626b180950b1899a9fb5093d67,read_only
+F-13,YN-DOCX,怨女/场景四：分家【C8-C9】/第九章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第九章,text,1fa1473c35c30b6a9e30dc8c04bc38bacca032268bd56059fd45cca3bdd88be1,read_only
+F-14,YN-DOCX,怨女/场景五：借钱【C10-C12】/第十章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第十章,text,35bd8b5965dc473f5c7af88b42ead01a56dff55f1d0f1cc4c3686e47f5834e6d,read_only
+F-15,YN-DOCX,怨女/场景五：借钱【C10-C12】/第十一章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第十一章,text,8e9b7cdcb6e7f6187d6b6419ea008c10b556e24193c35c838faf8fd903864b96,read_only
+F-16,YN-DOCX,怨女/场景五：借钱【C10-C12】/第十二章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第十二章,text,0e51fae16117aa943331c99836ede2c5fc58be3e0c1ea8d1747b1089fb019900,read_only
+F-17,YN-DOCX,怨女/场景六：折磨儿媳【C13-C15】/第十三章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第十三章,text,5210934ba4df002b9885c9730bbcdda907d041245c7ef33edb29176419adb2e1,read_only
+F-18,YN-DOCX,怨女/场景六：折磨儿媳【C13-C15】/第十四章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第十四章,text,58cde6e9e3dbe6df590f8838c9789456c11752c810caaf31cd61796d466dba33,read_only
+F-19,YN-DOCX,怨女/场景六：折磨儿媳【C13-C15】/第十五章.docx,docx,zh,YN,not_available,Chapter file with scene folder and markings,AT-YN-第十五章,text,1e83f6db0a26b6f2f6484a1535820ec50a43ef8ebf5773dd4b94b5ac127bcf7e,read_only
+F-20,YN-PDF,怨女_11483179.pdf,pdf,zh,YN,"Huacheng, 1997",Page authority for the cited edition,AT-YN-PDF,register_only,fa96d1d36782692b0c095973a5ff03db66a632994cf8822e7da7a50194237a91,read_only
+F-21,REF-HSIA,中国现代小说史 by 夏志清 (z-lib.org).pdf,pdf,zh,not_available,not_available,Literary history; background only,not_available,register_only,0c205efc22df11145fef5c252b51e2e0e2aa0febc9a01fd4eadc6bb437e52807,read_only
+F-22,REF-IMG,golden-cangue-01.jpg,jpg,not_available,not_available,not_available,Stage-production image; background only,not_available,register_only,9b575284ce8db171f62eafb3c9d465273558c4041d48302ba5dede051cf91606,read_only
+F-23,DISS,dissertation/03_03_Dissertation_details.pdf,pdf,en,not_available,"BISU, 2022",Track A authority,not_available,register_only,eb7fa8ba3cb6dea38887be7bbe6c04991c50fe41407529f31afec249ad00ded3,read_only

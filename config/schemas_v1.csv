@@ -1,0 +1,297 @@
+﻿table,position,column,required,allowed_values,description
+version_overview,1,comparison,yes,,Texts that were considered
+version_overview,2,kind,yes,,Kind of record
+version_overview,3,state,yes,,State of the comparison or decision
+version_overview,4,reason,yes,,Reason
+chinese_text_summary,1,work,yes,,Work: JSJ (Jinsuo ji) or YN (Yuannü)
+chinese_text_summary,2,source_a,yes,,First source record
+chinese_text_summary,3,source_b,yes,,Second source record
+chinese_text_summary,4,characters_a,yes,,Chinese characters in the first text or stretch
+chinese_text_summary,5,characters_b,yes,,Chinese characters in the second text or stretch
+chinese_text_summary,6,shared_characters,yes,,Characters in shared stretches
+chinese_text_summary,7,share_of_a,yes,,Shared part of the first text
+chinese_text_summary,8,share_of_b,yes,,Shared part of the second text
+chinese_text_summary,9,differences,yes,,Stretches that differ
+chinese_text_differences,1,difference_id,yes,,ID of the difference in this run
+chinese_text_differences,2,work,yes,,Work: JSJ (Jinsuo ji) or YN (Yuannü)
+chinese_text_differences,3,chapter,yes,,"Chapter, if the text has chapters"
+chinese_text_differences,4,source_a,yes,,First source record
+chinese_text_differences,5,source_b,yes,,Second source record
+chinese_text_differences,6,difference,yes,,"only_in_a, only_in_b or different_characters"
+chinese_text_differences,7,characters_a,yes,,Chinese characters in the first text or stretch
+chinese_text_differences,8,characters_b,yes,,Chinese characters in the second text or stretch
+chinese_text_differences,9,text_a,no,,"Differing characters, shortened to 40"
+chinese_text_differences,10,text_b,no,,"Differing characters, shortened to 40"
+chinese_text_differences,11,sentence_a,yes,,Sentence at the place
+chinese_text_differences,12,sentence_b,yes,,Sentence at the place
+chinese_text_differences,13,cause,yes,,Never decided by the programme
+chinese_position_comparison,1,work,yes,,Work: JSJ (Jinsuo ji) or YN (Yuannü)
+chinese_position_comparison,2,text_position_id,yes,,Text version and character offsets
+chinese_position_comparison,3,source_id,yes,,Source record
+chinese_position_comparison,4,other_source_id,yes,,Source record compared with
+chinese_position_comparison,5,matched_form,yes,,Matched words
+chinese_position_comparison,6,term_id,yes,,Dictionary entry
+chinese_position_comparison,7,counting_status,yes,,"counted, contained, second_form_of_same_entry or added_by_hand"
+chinese_position_comparison,8,sentence_id,yes,,Sentence
+chinese_position_comparison,9,result,yes,,Result
+chinese_position_comparison,10,other_position_id,yes,,Position in the other text
+chinese_position_comparison,11,other_sentence_id,yes,,Sentence in the other text
+chinese_position_comparison,12,text_in_other_version,yes,,"What stands at the place, shortened to 40"
+chinese_position_comparison,13,evidence,no,,"Basis of the result, or evidence given by the reviewer"
+chinese_position_summary,1,work,yes,,Work: JSJ (Jinsuo ji) or YN (Yuannü)
+chinese_position_summary,2,source_id,yes,,Source record
+chinese_position_summary,3,other_source_id,yes,,Source record compared with
+chinese_position_summary,4,result,yes,,Result
+chinese_position_summary,5,positions,yes,,Number of textual positions
+chinese_position_summary,6,counting_unit,yes,,What is counted
+english_sentence_proposals,1,source_id,yes,,Source record
+english_sentence_proposals,2,sentence_id,yes,,Sentence
+english_sentence_proposals,3,sentences_in_group,yes,,Chinese sentences aligned together
+english_sentence_proposals,4,english_sentence_ids,yes,,Proposed English sentences
+english_sentence_proposals,5,evidence_grade,yes,strong; medium; weak; insufficient,"strong, medium, weak or insufficient"
+english_sentence_proposals,6,shared_names,yes,,Names on both sides
+english_sentence_proposals,7,other_chinese_copy,yes,,Sentences with shared wording in the other Chinese text
+english_sentence_proposals,8,status,yes,,Status of the record
+english_proposal_grades,1,evidence_grade,yes,strong; medium; weak; insufficient,"strong, medium, weak or insufficient"
+english_proposal_grades,2,meaning,yes,,Explanation
+english_proposal_grades,3,sentences_jsj_pdf,yes,,Sentences of JSJ-PDF with this grade
+english_proposal_grades,4,sentences_jsj_v2,yes,,Sentences of JSJ-V2 with this grade
+english_proposal_grades,5,example_sentences_tested,yes,,Sentences from dissertation examples
+english_proposal_grades,6,inside_the_english_quotation,yes,,"Of these, led into the English quotation"
+english_proposal_example_check,1,example_number,yes,,Dissertation example
+english_proposal_example_check,2,source_id,yes,,Source record
+english_proposal_example_check,3,sentence_id,yes,,Sentence
+english_proposal_example_check,4,evidence_grade,yes,strong; medium; weak; insufficient,"strong, medium, weak or insufficient"
+english_proposal_example_check,5,proposed_english_sentences,yes,,Proposed English sentences
+english_proposal_example_check,6,result,yes,,Result
+expression_comparison_zh_en,1,text_position_id,yes,,Text version and character offsets
+expression_comparison_zh_en,2,source_id,yes,,Source record
+expression_comparison_zh_en,3,matched_form,yes,,Matched words
+expression_comparison_zh_en,4,term_id,yes,,Dictionary entry
+expression_comparison_zh_en,5,sentence_id,yes,,Sentence
+expression_comparison_zh_en,6,evidence_grade,yes,strong; medium; weak; insufficient,"strong, medium, weak or insufficient"
+expression_comparison_zh_en,7,proposed_english_sentences,yes,,Proposed English sentences
+expression_comparison_zh_en,8,listed_english_forms_there,yes,,Matches of RUN-C008 in these sentences
+expression_comparison_zh_en,9,result,yes,,Result
+expression_comparison_zh_en,10,status,yes,,Status of the record
+expression_comparison_summary,1,source_id,yes,,Source record
+expression_comparison_summary,2,evidence_grade,yes,strong; medium; weak; insufficient,"strong, medium, weak or insufficient"
+expression_comparison_summary,3,result,yes,,Result
+expression_comparison_summary,4,positions,yes,,Number of textual positions
+expression_comparison_summary,5,counting_unit,yes,,What is counted
+alignment_references,1,reference_id,yes,,ID of the existing reference
+alignment_references,2,origin,yes,,Where the record comes from
+alignment_references,3,side_a,yes,,Passage or sentences
+alignment_references,4,side_b,yes,,Passage or sentences
+alignment_references,5,recorded_result,yes,,Result as recorded
+alignment_references,6,source_condition,yes,,Condition of the source as recorded
+alignment_references,7,status,yes,,Status of the record
+lexical_frequency,1,text_group,yes,,One unique text
+lexical_frequency,2,source_ids,yes,,Source records with this text
+lexical_frequency,3,term_id,yes,,Dictionary entry
+lexical_frequency,4,term,yes,,Term of the entry
+lexical_frequency,5,language,yes,,zh or en
+lexical_frequency,6,searched,yes,,"no, if the entry is limited to other sources"
+lexical_frequency,7,all_matches,yes,,All matches with contained ones
+lexical_frequency,8,counted_matches,yes,,Matches that count
+lexical_frequency,9,contained_matches,yes,,Matches inside a longer form
+lexical_frequency,10,also_counted_under,yes,,Entries with the same matches
+lexical_frequency,11,text_size,yes,,Size of the text
+lexical_frequency,12,size_unit,yes,,Unit of the size
+lexical_frequency,13,counted_per_10000,yes,,Rate for this unit only
+lexical_frequency,14,counting_unit,yes,,What is counted
+lexical_frequency,15,source_population,yes,,Records the figure refers to
+review_progress,1,text_version,yes,,Text version; the 15 Word chapters are one
+review_progress,2,language,yes,,zh or en
+review_progress,3,origin,yes,,Where the record comes from
+review_progress,4,positions,yes,,Number of textual positions
+review_progress,5,not_reviewed,yes,,Without a decision
+review_progress,6,unresolved,yes,,Looked at and still open
+review_progress,7,provisional,yes,,With provisional decisions
+review_progress,8,verified,yes,,All decisions verified by the reviewer
+review_progress,9,rejected_candidate,yes,,Lexical validation says not_valid
+review_progress,10,counting_unit,yes,,What is counted
+review_progress,11,source_population,yes,,Records the figure refers to
+validated_occurrences,1,text_version,yes,,Text version; the 15 Word chapters are one
+validated_occurrences,2,term_id,yes,,Dictionary entry
+validated_occurrences,3,term,yes,,Term of the entry
+validated_occurrences,4,candidates,yes,,Matches of the entry
+validated_occurrences,5,valid_verified,yes,,"Valid, verified"
+validated_occurrences,6,valid_provisional,yes,,"Valid, provisional"
+validated_occurrences,7,not_valid_verified,yes,,"Rejected, verified"
+validated_occurrences,8,not_valid_provisional,yes,,"Rejected, provisional"
+validated_occurrences,9,unresolved,yes,,Looked at and still open
+validated_occurrences,10,not_reviewed,yes,,Without a decision
+validated_occurrences,11,counting_unit,yes,,What is counted
+validated_occurrences,12,source_population,yes,,Records the figure refers to
+figurative_statistics,1,text_version,yes,,Text version; the 15 Word chapters are one
+figurative_statistics,2,decision,yes,,Decision
+figurative_statistics,3,verified,yes,,All decisions verified by the reviewer
+figurative_statistics,4,provisional,yes,,With provisional decisions
+figurative_statistics,5,unresolved,yes,,Looked at and still open
+figurative_statistics,6,counting_unit,yes,,What is counted
+figurative_statistics,7,source_population,yes,,Records the figure refers to
+mechanism_statistics,1,text_version,yes,,Text version; the 15 Word chapters are one
+mechanism_statistics,2,decision,yes,,Decision
+mechanism_statistics,3,verified,yes,,All decisions verified by the reviewer
+mechanism_statistics,4,provisional,yes,,With provisional decisions
+mechanism_statistics,5,unresolved,yes,,Looked at and still open
+mechanism_statistics,6,counting_unit,yes,,What is counted
+mechanism_statistics,7,source_population,yes,,Records the figure refers to
+semantic_category_statistics,1,text_version,yes,,Text version; the 15 Word chapters are one
+semantic_category_statistics,2,category_code,yes,,Semantic category
+semantic_category_statistics,3,decision,yes,,Decision
+semantic_category_statistics,4,verified,yes,,All decisions verified by the reviewer
+semantic_category_statistics,5,provisional,yes,,With provisional decisions
+semantic_category_statistics,6,unresolved,yes,,Looked at and still open
+semantic_category_statistics,7,counting_unit,yes,,What is counted
+semantic_category_statistics,8,source_population,yes,,Records the figure refers to
+cross_version_statistics,1,text_version,yes,,Text version; the 15 Word chapters are one
+cross_version_statistics,2,other_version,yes,,Text version compared with
+cross_version_statistics,3,decision,yes,,Decision
+cross_version_statistics,4,verified,yes,,All decisions verified by the reviewer
+cross_version_statistics,5,provisional,yes,,With provisional decisions
+cross_version_statistics,6,unresolved,yes,,Looked at and still open
+cross_version_statistics,7,counting_unit,yes,,What is counted
+cross_version_statistics,8,source_population,yes,,Records the figure refers to
+theoretical_interpretations,1,text_version,yes,,Text version; the 15 Word chapters are one
+theoretical_interpretations,2,framework,yes,,Theoretical framework
+theoretical_interpretations,3,state,yes,,State of the comparison or decision
+theoretical_interpretations,4,decisions,yes,,Number of decisions
+theoretical_interpretations,5,counting_unit,yes,,What is counted
+theoretical_interpretations,6,source_population,yes,,Records the figure refers to
+sample_expressions,1,scope,yes,,Scope
+sample_expressions,2,source_id,yes,,Source record
+sample_expressions,3,group,yes,,Old keyword group
+sample_expressions,4,expressions,yes,,Expressions
+sample_expressions,5,verified_metaphorical,yes,,Verified as metaphorical
+sample_expressions,6,verified_literal,yes,,Verified as literal
+sample_expressions,7,verified_false_match,yes,,Verified as false match
+sample_expressions,8,provisional,yes,,With provisional decisions
+sample_expressions,9,undecided,yes,,Undecided
+sample_expressions,10,counting_unit,yes,,What is counted
+sample_expressions,11,source_population,yes,,Records the figure refers to
+unresolved_cases,1,kind,yes,,Kind of record
+unresolved_cases,2,reference,yes,,ID or name
+unresolved_cases,3,cases,yes,,Number of cases
+unresolved_cases,4,what_is_open,yes,,What is missing
+unresolved_cases,5,where_to_decide,yes,,Where to answer
+source_quality,1,source_id,yes,,Source record
+source_quality,2,kind,yes,,Kind of record
+source_quality,3,place,yes,,Place
+source_quality,4,detail,no,,Detail
+source_quality,5,recorded_in,yes,,File with the record
+provenance,1,kind,yes,,Kind of record
+provenance,2,record,yes,,ID of the record
+provenance,3,date,yes,,Date
+provenance,4,by,yes,,Person or programme
+provenance,5,detail,no,,Detail
+audit,1,file,yes,,File
+audit,2,rule,yes,fixed; grows,fixed or grows
+audit,3,result,yes,,Result
+statistic_definitions,1,table_name,yes,,Table
+statistic_definitions,2,counting_unit,yes,,What is counted
+statistic_definitions,3,source_population,yes,,Records the figure refers to
+statistic_definitions,4,meaning,yes,,Explanation
+imp002_field_mapping,1,sheet,yes,,Sheet
+imp002_field_mapping,2,column,yes,,Column
+imp002_field_mapping,3,role,yes,,"key, answer, evidence, reference, control or check"
+imp002_field_mapping,4,target,yes,,Table and column that receive the answer
+imp002_field_mapping,5,filled_cells,yes,,Cells with a value
+imp002_answers,1,sheet,yes,,Sheet
+imp002_answers,2,row,yes,,Excel row
+imp002_answers,3,expression_id,yes,,Expression of the sample
+imp002_answers,4,column,yes,,Column
+imp002_answers,5,value,no,,Value
+imp002_answers,6,origin,yes,,Where the record comes from
+imp002_answers,7,target,yes,,Table and column that receive the answer
+imp002_issues,1,sheet,yes,,Sheet
+imp002_issues,2,row,yes,,Excel row
+imp002_issues,3,column,yes,,Column
+imp002_issues,4,issue,yes,,Issue
+imp002_issues,5,blocks_import,yes,yes; no,yes or no
+data/annotations/v1/units,1,unit_id,yes,,ID of the annotated place: AU- and the text position
+data/annotations/v1/units,2,unit_kind,yes,,"accepted_match, expression, phrase or passage"
+data/annotations/v1/units,3,text_position_id,yes,,Text version and character offsets
+data/annotations/v1/units,4,text_version_id,yes,,Registered text version
+data/annotations/v1/units,5,language,yes,,zh or en
+data/annotations/v1/units,6,source_ids,yes,,Source records with this text
+data/annotations/v1/units,7,sentence_id,yes,,Sentence
+data/annotations/v1/units,8,start_offset,yes,,First character
+data/annotations/v1/units,9,end_offset,yes,,Position after the last character
+data/annotations/v1/units,10,expression,yes,,Words at the place
+data/annotations/v1/units,11,term_ids,yes,,"Dictionary entries, or none"
+data/annotations/v1/units,12,counting_status,yes,,"counted, contained, second_form_of_same_entry or added_by_hand"
+data/annotations/v1/units,13,contained_in_position,yes,,Longer form around it
+data/annotations/v1/units,14,dictionary_category,yes,,Possible category of the entry; no decision about the place
+data/annotations/v1/units,15,match_ids,yes,,Matches of RUN-C008
+data/annotations/v1/units,16,sample_expression_ids,yes,,Same place in the validation sample
+data/annotations/v1/units,17,added_by,yes,,RUN-C008 or the reviewer
+data/annotations/v1/units,18,added_on,yes,,Date
+data/annotations/v1/units,19,note,no,,Note
+data/annotations/v1/manual_units,1,unit_id,yes,,ID of the annotated place: AU- and the text position
+data/annotations/v1/manual_units,2,unit_kind,yes,,"accepted_match, expression, phrase or passage"
+data/annotations/v1/manual_units,3,text_position_id,yes,,Text version and character offsets
+data/annotations/v1/manual_units,4,text_version_id,yes,,Registered text version
+data/annotations/v1/manual_units,5,language,yes,,zh or en
+data/annotations/v1/manual_units,6,source_ids,yes,,Source records with this text
+data/annotations/v1/manual_units,7,sentence_id,yes,,Sentence
+data/annotations/v1/manual_units,8,start_offset,yes,,First character
+data/annotations/v1/manual_units,9,end_offset,yes,,Position after the last character
+data/annotations/v1/manual_units,10,expression,yes,,Words at the place
+data/annotations/v1/manual_units,11,term_ids,yes,,"Dictionary entries, or none"
+data/annotations/v1/manual_units,12,counting_status,yes,,"counted, contained, second_form_of_same_entry or added_by_hand"
+data/annotations/v1/manual_units,13,contained_in_position,yes,,Longer form around it
+data/annotations/v1/manual_units,14,dictionary_category,yes,,Possible category of the entry; no decision about the place
+data/annotations/v1/manual_units,15,match_ids,yes,,Matches of RUN-C008
+data/annotations/v1/manual_units,16,sample_expression_ids,yes,,Same place in the validation sample
+data/annotations/v1/manual_units,17,added_by,yes,,RUN-C008 or the reviewer
+data/annotations/v1/manual_units,18,added_on,yes,,Date
+data/annotations/v1/manual_units,19,note,no,,Note
+data/annotations/v1/annotation_events,1,event_id,yes,,ID of the decision
+data/annotations/v1/annotation_events,2,batch_id,yes,,Import
+data/annotations/v1/annotation_events,3,unit_id,yes,,ID of the annotated place: AU- and the text position
+data/annotations/v1/annotation_events,4,dimension,yes,lexical_validation; contextual_sense; literal_figurative; figurative_mechanism; semantic_category; cross_version; theoretical_interpretation,What was decided
+data/annotations/v1/annotation_events,5,slot,no,,"Category, text version or framework; blank for the other dimensions"
+data/annotations/v1/annotation_events,6,sequence,yes,,Number of the decision for this place and dimension
+data/annotations/v1/annotation_events,7,value,no,,Value
+data/annotations/v1/annotation_events,8,decision_state,yes,provisional; verified,provisional or verified
+data/annotations/v1/annotation_events,9,evidence,no,,"Basis of the result, or evidence given by the reviewer"
+data/annotations/v1/annotation_events,10,note,no,,Note
+data/annotations/v1/annotation_events,11,decided_by,yes,,Reviewer
+data/annotations/v1/annotation_events,12,decided_on,no,,Date
+data/annotations/v1/annotation_events,13,supersedes,no,,Earlier decision that this one replaces
+data/annotations/v1/annotation_batches,1,batch_id,yes,,Import
+data/annotations/v1/annotation_batches,2,kind,yes,,Kind of record
+data/annotations/v1/annotation_batches,3,workbook_name,yes,,Name of the workbook
+data/annotations/v1/annotation_batches,4,workbook_sha256,yes,,Fingerprint of the workbook
+data/annotations/v1/annotation_batches,5,reviewer,yes,,Reviewer
+data/annotations/v1/annotation_batches,6,decided_on,no,,Date
+data/annotations/v1/annotation_batches,7,events_added,yes,,Decisions added
+data/annotations/v1/annotation_batches,8,units_added,yes,,Places added
+data/annotations/v1/annotation_batches,9,rows_with_problems,yes,,Rows not imported
+data/annotations/v1/annotation_batches,10,programme_version,yes,,Programme version
+data/annotations/v1/annotation_batches,11,events_bytes_after,yes,,Size of the event table after the import
+data/annotations/v1/annotation_batches,12,events_sha256_after,yes,,Fingerprint of the event table after the import
+data/annotations/v1/annotation_batches,13,manual_units_bytes_after,yes,,Size of the table of added places
+data/annotations/v1/annotation_batches,14,manual_units_sha256_after,yes,,Fingerprint of that table
+config/annotation_schema_v1,1,dimension,yes,lexical_validation; contextual_sense; literal_figurative; figurative_mechanism; semantic_category; cross_version; theoretical_interpretation,What was decided
+config/annotation_schema_v1,2,value,no,,Value
+config/annotation_schema_v1,3,kind,yes,,Kind of record
+config/annotation_schema_v1,4,meaning,yes,,Explanation
+config/annotation_schema_v1,5,needs,no,,Decision that must exist first
+config/alignment_names_v1,1,pair_id,yes,,ID
+config/alignment_names_v1,2,name_zh,yes,,Chinese name
+config/alignment_names_v1,3,name_en,yes,,English name
+config/alignment_names_v1,4,basis,yes,,Basis
+config/alignment_names_v1,5,note,no,,Note
+config/imp002_field_map_v1,1,sheet,yes,,Sheet
+config/imp002_field_map_v1,2,column,yes,,Column
+config/imp002_field_map_v1,3,role,yes,,"key, answer, evidence, reference, control or check"
+config/imp002_field_map_v1,4,target,yes,,Table and column that receive the answer
+data/integrity/protected_files_v1,1,file,yes,,File
+data/integrity/protected_files_v1,2,rule,yes,fixed; grows,fixed or grows
+data/integrity/protected_files_v1,3,bytes,yes,,Registered size
+data/integrity/protected_files_v1,4,sha256,yes,,Registered fingerprint
+data/integrity/test_state_v1,1,file,yes,,File
+data/integrity/test_state_v1,2,bytes,yes,,Size of the registered beginning; used by the tests only

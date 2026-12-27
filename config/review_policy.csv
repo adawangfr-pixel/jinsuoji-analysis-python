@@ -1,0 +1,5 @@
+﻿policy_id,rule,applies_to,set_by,set_on
+PL-01,A decision counts as verified only after the reviewer confirms that individual decision. The verified_by_author values in IMP-001 are kept in the history but counted as unverified.,All 35 metaphor decisions,Ada Wang,2026-12-26
+PL-02,false_match applies only to expressions found by dictionary search.,"Manual entries E-005, E-016, E-028 and any later ones",Ada Wang,2026-12-26
+PL-03,"Evidence about a passage is not transferred automatically to a single expression. Each evidence note states its level: expression, passage or general.",Categories and interpretation links,Ada Wang,2026-12-26
+PL-04,A revision workbook is imported only after the reviewer approves it. Blank rows add no event.,IMP-002,Ada Wang,2026-12-26
