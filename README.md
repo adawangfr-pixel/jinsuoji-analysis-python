@@ -69,4 +69,4 @@ python -m pytest
 python -m pytest tests/test_21_workbooks_and_reports.py
 ```
 
-Tests work on temporary copies. They never change your data. To use a debugger, start `run.py` with the arguments of the command.
+Tests work on temporary copies. To use a debugger, start `run.py` with the arguments of the command.
