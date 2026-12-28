@@ -1,6 +1,6 @@
 # Jinsuo Ji: computational research project
 
-This project reconstructs your 2022 dissertation (Track A) and supports the new computational study (Track B). It finds places, compares versions, records your decisions and counts them. **It never decides what is a metaphor.**
+This project reconstructs my 2022 dissertation (Track A) and supports the new computational study (Track B). It finds places, compares versions, records my decisions and counts them.
 
 ## Install
 
